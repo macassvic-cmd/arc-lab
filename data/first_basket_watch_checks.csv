@@ -69,3 +69,7 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-11-29,401910054,MIA@CLE,2026-11-29T20:30:00Z,3,2026-11-29T20:27:00Z,2026-11-29T20:28:03Z,63,0,confirmed_already_logged,2026-11-29T20:08:21Z,the last confirmed row has the same ten
 2026-11-29,401910051,LAL@MEM,2026-11-29T21:00:00Z,22,2026-11-29T20:38:00Z,2026-11-29T20:38:03Z,3,0,confirmed_row_appended,2026-11-29T20:38:03Z,"LAL: out Quentin Grimes, in Jake LaRavia; MEM: out Cam Spencer, in Lawson Lovering; top pick Luka Doncic"
 2026-11-29,401910052,BOS@SA,2026-11-29T21:00:00Z,22,2026-11-29T20:38:00Z,2026-11-29T20:38:03Z,3,0,not_confirmed,,"BOS: 5 with a position, Confirmed/Expected; SA: 5 with a position, Confirmed/Expected"
+2026-11-29,401910051,LAL@MEM,2026-11-29T21:00:00Z,15,2026-11-29T20:45:00Z,2026-11-29T20:46:04Z,64,0,confirmed_already_logged,2026-11-29T20:38:03Z,the last confirmed row has the same ten
+2026-11-29,401910052,BOS@SA,2026-11-29T21:00:00Z,15,2026-11-29T20:45:00Z,2026-11-29T20:46:04Z,64,0,not_confirmed,,"BOS: 5 with a position, Confirmed/Expected; SA: 5 with a position, Confirmed"
+2026-11-29,401910051,LAL@MEM,2026-11-29T21:00:00Z,8,2026-11-29T20:52:00Z,2026-11-29T20:52:04Z,4,0,confirmed_already_logged,2026-11-29T20:38:03Z,the last confirmed row has the same ten
+2026-11-29,401910052,BOS@SA,2026-11-29T21:00:00Z,8,2026-11-29T20:52:00Z,2026-11-29T20:52:04Z,4,0,confirmed_row_appended,2026-11-29T20:52:04Z,"BOS: out Sam Hauser, in Hugo Gonzalez; top pick Victor Wembanyama"
