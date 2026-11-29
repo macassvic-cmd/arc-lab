@@ -73,3 +73,6 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-11-29,401910052,BOS@SA,2026-11-29T21:00:00Z,15,2026-11-29T20:45:00Z,2026-11-29T20:46:04Z,64,0,not_confirmed,,"BOS: 5 with a position, Confirmed/Expected; SA: 5 with a position, Confirmed"
 2026-11-29,401910051,LAL@MEM,2026-11-29T21:00:00Z,8,2026-11-29T20:52:00Z,2026-11-29T20:52:04Z,4,0,confirmed_already_logged,2026-11-29T20:38:03Z,the last confirmed row has the same ten
 2026-11-29,401910052,BOS@SA,2026-11-29T21:00:00Z,8,2026-11-29T20:52:00Z,2026-11-29T20:52:04Z,4,0,confirmed_row_appended,2026-11-29T20:52:04Z,"BOS: out Sam Hauser, in Hugo Gonzalez; top pick Victor Wembanyama"
+2026-11-29,401910051,LAL@MEM,2026-11-29T21:00:00Z,3,2026-11-29T20:57:00Z,2026-11-29T20:58:04Z,64,0,confirmed_already_logged,2026-11-29T20:38:03Z,the last confirmed row has the same ten
+2026-11-29,401910052,BOS@SA,2026-11-29T21:00:00Z,3,2026-11-29T20:57:00Z,2026-11-29T20:58:04Z,64,0,confirmed_already_logged,2026-11-29T20:52:04Z,the last confirmed row has the same ten
+2026-11-29,401910053,PHX@UTAH,2026-11-29T22:00:00Z,22,2026-11-29T21:38:00Z,2026-11-29T21:38:05Z,5,0,confirmed_row_appended,2026-11-29T21:38:05Z,confirmed ten = the previous snapshot's ten; top pick Ace Bailey
