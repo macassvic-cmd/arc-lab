@@ -76,3 +76,10 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-11-29,401910051,LAL@MEM,2026-11-29T21:00:00Z,3,2026-11-29T20:57:00Z,2026-11-29T20:58:04Z,64,0,confirmed_already_logged,2026-11-29T20:38:03Z,the last confirmed row has the same ten
 2026-11-29,401910052,BOS@SA,2026-11-29T21:00:00Z,3,2026-11-29T20:57:00Z,2026-11-29T20:58:04Z,64,0,confirmed_already_logged,2026-11-29T20:52:04Z,the last confirmed row has the same ten
 2026-11-29,401910053,PHX@UTAH,2026-11-29T22:00:00Z,22,2026-11-29T21:38:00Z,2026-11-29T21:38:05Z,5,0,confirmed_row_appended,2026-11-29T21:38:05Z,confirmed ten = the previous snapshot's ten; top pick Ace Bailey
+2026-11-29,401910053,PHX@UTAH,2026-11-29T22:00:00Z,15,2026-11-29T21:45:00Z,2026-11-29T21:46:04Z,64,0,confirmed_already_logged,2026-11-29T21:38:05Z,the last confirmed row has the same ten
+2026-11-29,401910053,PHX@UTAH,2026-11-29T22:00:00Z,8,2026-11-29T21:52:00Z,2026-11-29T21:52:07Z,7,0,confirmed_already_logged,2026-11-29T21:38:05Z,the last confirmed row has the same ten
+2026-11-29,401910053,PHX@UTAH,2026-11-29T22:00:00Z,3,2026-11-29T21:57:00Z,2026-11-29T21:58:05Z,65,0,confirmed_already_logged,2026-11-29T21:38:05Z,the last confirmed row has the same ten
+2026-11-29,401910055,ORL@DET,2026-11-29T23:00:00Z,22,2026-11-29T22:38:00Z,2026-11-29T22:38:05Z,5,0,confirmed_row_appended,2026-11-29T22:38:05Z,"ORL: out Anthony Black, in Goga Bitadze; top pick Wendell Carter Jr."
+2026-11-29,401910056,ATL@NY,2026-11-29T23:00:00Z,22,2026-11-29T22:38:00Z,2026-11-29T22:38:05Z,5,0,confirmed_row_appended,2026-11-29T22:38:11Z,confirmed ten = the previous snapshot's ten; top pick Jalen Brunson
+2026-11-29,401910057,DEN@TOR,2026-11-29T23:00:00Z,22,2026-11-29T22:38:00Z,2026-11-29T22:38:05Z,5,0,confirmed_row_appended,2026-11-29T22:38:11Z,confirmed ten = the previous snapshot's ten; top pick Jamal Murray
+2026-11-29,401910058,NO@POR,2026-11-29T23:00:00Z,22,2026-11-29T22:38:00Z,2026-11-29T22:38:05Z,5,0,confirmed_row_appended,2026-11-29T22:38:11Z,"NO: out Zion Williamson, in Saddiq Bey; top pick Deni Avdija"
