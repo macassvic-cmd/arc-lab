@@ -109,3 +109,9 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-11-30,401910062,DEN@DET,2026-12-01T00:00:00Z,15,2026-11-30T23:45:00Z,2026-11-30T23:46:05Z,65,0,confirmed_row_appended,2026-11-30T23:46:05Z,"DET: out Isaac Jones, in Isaiah Joe; top pick Ryan Nembhard"
 2026-11-30,401910061,WSH@CHA,2026-12-01T00:00:00Z,8,2026-11-30T23:52:00Z,2026-11-30T23:52:03Z,3,0,confirmed_row_appended,2026-11-30T23:52:03Z,"CHA: out Sion James, in Grayson Allen; top pick Anthony Davis"
 2026-11-30,401910062,DEN@DET,2026-12-01T00:00:00Z,8,2026-11-30T23:52:00Z,2026-11-30T23:52:03Z,3,0,confirmed_already_logged,2026-11-30T23:46:05Z,the last confirmed row has the same ten
+2026-11-30,401910061,WSH@CHA,2026-12-01T00:00:00Z,3,2026-11-30T23:57:00Z,2026-11-30T23:58:03Z,63,0,confirmed_already_logged,2026-11-30T23:52:03Z,the last confirmed row has the same ten
+2026-11-30,401910062,DEN@DET,2026-12-01T00:00:00Z,3,2026-11-30T23:57:00Z,2026-11-30T23:58:03Z,63,0,confirmed_already_logged,2026-11-30T23:46:05Z,the last confirmed row has the same ten
+2026-11-30,401910063,OKC@BKN,2026-12-01T00:30:00Z,22,2026-12-01T00:08:00Z,2026-12-01T00:08:05Z,5,0,not_confirmed,,"OKC: 5 with a position, Confirmed/Expected; BKN: 5 with a position, Confirmed/Expected"
+2026-11-30,401910064,LAL@HOU,2026-12-01T00:30:00Z,22,2026-12-01T00:08:00Z,2026-12-01T00:08:05Z,5,0,confirmed_already_logged,2026-12-01T00:06:58Z,the last confirmed row has the same ten
+2026-11-30,401910063,OKC@BKN,2026-12-01T00:30:00Z,15,2026-12-01T00:15:00Z,2026-12-01T00:16:03Z,63,0,confirmed_row_appended,2026-12-01T00:16:03Z,"OKC: out Jared McCain, in Bennett Stirtz; top pick Day'Ron Sharpe"
+2026-11-30,401910064,LAL@HOU,2026-12-01T00:30:00Z,15,2026-12-01T00:15:00Z,2026-12-01T00:16:03Z,63,0,confirmed_already_logged,2026-12-01T00:06:58Z,the last confirmed row has the same ten
