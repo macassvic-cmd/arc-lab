@@ -2929,73 +2929,73 @@ date,event_id,tip,away,home,team,player_id,player,pos,rank,top_pick,p_first_bask
 2026-11-29,401910060,2026-11-30T02:00:00Z,MIN,SAC,SAC,5142620,Darius Acuff Jr.,PG,8,0,0.0898,0.0777,1,hit,Darius Acuff Jr.,1,0,2026-11-30T01:58:05Z,confirmed_lineup_rule,confirmed
 2026-11-29,401910060,2026-11-30T02:00:00Z,MIN,SAC,MIN,3032976,Rudy Gobert,C,9,0,0.0889,0.0857,1,miss,Darius Acuff Jr.,1,0,2026-11-30T01:58:05Z,confirmed_lineup_rule,confirmed
 2026-11-29,401910060,2026-11-30T02:00:00Z,MIN,SAC,SAC,4594327,Keegan Murray,SF,10,0,0.0793,0.0699,1,miss,Darius Acuff Jr.,1,0,2026-11-30T01:58:05Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,WSH,6583,Anthony Davis,PF,1,1,0.1923,0.1889,,pending,,,,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,WSH,5174563,Kyshawn George,SF,2,0,0.1382,0.1534,,pending,,,,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,CHA,4433287,Brandon Miller,SF,3,0,0.1103,0.1132,,pending,,,,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,CHA,4433249,Moussa Diabate,PF,4,0,0.0984,0.0808,,pending,,,,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,CHA,4396971,Naz Reid,C,5,0,0.0928,0.0912,,pending,,,,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,CHA,3135045,Grayson Allen,SG,6,0,0.0921,0.0968,,pending,,,,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,WSH,5160992,Alex Sarr,C,7,0,0.0921,0.0934,,pending,,,,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,CHA,4395651,Coby White,PG,8,0,0.0816,0.078,,pending,,,,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,WSH,4277905,Trae Young,PG,9,0,0.0645,0.0685,,pending,,,,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,WSH,5142718,AJ Dybantsa,PF,10,0,0.0369,0.0358,,pending,,,,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DEN,4433629,Ryan Nembhard,SG,1,1,0.164,0.1973,,pending,,,,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DEN,4432181,Julian Strawther,SG,2,0,0.1524,0.1795,,pending,,,,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DET,5107199,Daniss Jenkins,PG,3,0,0.1319,0.1027,,pending,,,,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DEN,3112335,Nikola Jokic,C,4,0,0.1195,0.1343,,pending,,,,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DET,4395702,Isaiah Joe,SG,5,0,0.1072,0.0914,,pending,,,,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DET,4684742,Ausar Thompson,SG,6,0,0.0995,0.0699,,pending,,,,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DEN,3138196,Cameron Johnson,SF,7,0,0.092,0.1133,,pending,,,,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DET,3908845,John Collins,SF,8,0,0.0841,0.0687,,pending,,,,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DET,3157465,Duncan Robinson,SF,9,0,0.0485,0.0431,,pending,,,,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DEN,4698719,Trevon Brazile,PF,10,0,0.0,0.0,,pending,,,,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,BKN,4432194,Day'Ron Sharpe,C,1,1,0.1748,0.1483,,pending,,,,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,BKN,3064514,Julius Randle,SF,2,0,0.1475,0.1456,,pending,,,,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,OKC,4900671,Ajay Mitchell,SG,3,0,0.1431,0.1566,,pending,,,,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,OKC,5241364,Bennett Stirtz,SG,4,0,0.1309,0.1445,,pending,,,,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,BKN,5101761,Mikel Brown Jr.,SG,5,0,0.1017,0.097,,pending,,,,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,OKC,4278073,Shai Gilgeous-Alexander,PG,6,0,0.0945,0.0985,,pending,,,,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,OKC,4432185,Micah Peavy,SG,7,0,0.0802,0.0888,,pending,,,,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,OKC,4222252,Isaiah Hartenstein,C,8,0,0.0622,0.0579,,pending,,,,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,BKN,4278104,Michael Porter Jr.,PF,9,0,0.0566,0.0557,,pending,,,,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,BKN,5107173,Danny Wolf,PF,10,0,0.0076,0.007,,pending,,,,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,LAL,3945274,Luka Doncic,PG,1,1,0.2242,0.2683,,pending,,,,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,HOU,4871144,Alperen Sengun,C,2,0,0.1624,0.1183,,pending,,,,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,HOU,4684740,Amen Thompson,SG,3,0,0.1213,0.09,,pending,,,,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,LAL,4066457,Austin Reaves,SG,4,0,0.1099,0.1363,,pending,,,,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,HOU,3202,Kevin Durant,SF,5,0,0.0884,0.0772,,pending,,,,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,LAL,4433136,Walker Kessler,C,6,0,0.0698,0.0752,,pending,,,,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,LAL,3907498,Matisse Thybulle,SG,7,0,0.0638,0.0766,,pending,,,,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,HOU,2991230,Fred VanVleet,PG,8,0,0.059,0.0528,,pending,,,,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,LAL,4592691,Jake LaRavia,SF,9,0,0.0552,0.0657,,pending,,,,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,HOU,4432639,Jabari Smith Jr.,SF,10,0,0.0451,0.0395,,pending,,,,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,DAL,5041939,Cooper Flagg,SF,1,1,0.1481,0.1401,,pending,,,,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,BOS,4397424,Neemias Queta,C,2,0,0.1312,0.1144,,pending,,,,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,DAL,5211175,Zaccharie Risacher,SF,3,0,0.1243,0.1243,,pending,,,,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,BOS,4593841,Baylor Scheierman,SG,4,0,0.1189,0.1316,,pending,,,,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,BOS,3078576,Derrick White,PG,5,0,0.1027,0.1156,,pending,,,,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,DAL,6442,Kyrie Irving,PG,6,0,0.0993,0.0997,,pending,,,,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,BOS,4683689,Jordan Walsh,SG,7,0,0.0878,0.0997,,pending,,,,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,DAL,4278049,Daniel Gafford,C,8,0,0.0679,0.0563,,pending,,,,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,DAL,4432582,Max Christie,SG,9,0,0.0603,0.0588,,pending,,,,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,BOS,4065648,Jayson Tatum,PF,10,0,0.0588,0.0596,,pending,,,,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,SA,4395630,Devin Vassell,SG,1,1,0.1407,0.1557,,pending,,,,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,MIL,4591725,Ryan Rollins,PG,2,0,0.1333,0.1343,,pending,,,,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,MIL,4395725,Tyler Herro,SG,3,0,0.1163,0.1162,,pending,,,,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,SA,3064560,Luke Kornet,C,4,0,0.0991,0.0871,,pending,,,,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,SA,4592479,Julian Champagnie,SF,5,0,0.0978,0.1063,,pending,,,,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,SA,4845367,Stephon Castle,PG,6,0,0.0937,0.0955,,pending,,,,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,MIL,5164559,Nate Ament,SF,7,0,0.0892,0.0863,,pending,,,,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,SA,4066259,De'Aaron Fox,PG,8,0,0.0817,0.0846,,pending,,,,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,MIL,3134907,Kyle Kuzma,SF,9,0,0.0811,0.0787,,pending,,,,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,MIL,5105623,Kel'el Ware,C,10,0,0.0665,0.0553,,pending,,,,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,NO,5144091,Jeremiah Fears,SG,1,1,0.1831,0.2098,,pending,,,,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,SAC,4065732,De'Andre Hunter,SF,2,0,0.1219,0.1149,,pending,,,,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,NO,4431675,Trendon Watford,SF,3,0,0.1141,0.1193,,pending,,,,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,SAC,4594327,Keegan Murray,SF,4,0,0.1038,0.0977,,pending,,,,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,SAC,5142620,Darius Acuff Jr.,PG,5,0,0.0972,0.0913,,pending,,,,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,NO,4395628,Zion Williamson,PF,6,0,0.0895,0.0866,,pending,,,,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,SAC,3155942,Domantas Sabonis,PF,7,0,0.082,0.0671,,pending,,,,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,NO,3442,DeAndre Jordan,C,8,0,0.0789,0.0803,,pending,,,,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,NO,4576086,Bryce McGowens,SG,9,0,0.0702,0.0829,,pending,,,,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
-2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,SAC,4431679,Precious Achiuwa,PF,10,0,0.0585,0.0502,,pending,,,,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,WSH,6583,Anthony Davis,PF,1,1,0.1923,0.1889,1,miss,Moussa Diabate,1,0,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,WSH,5174563,Kyshawn George,SF,2,0,0.1382,0.1534,1,miss,Moussa Diabate,1,0,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,CHA,4433287,Brandon Miller,SF,3,0,0.1103,0.1132,1,miss,Moussa Diabate,1,0,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,CHA,4433249,Moussa Diabate,PF,4,0,0.0984,0.0808,1,hit,Moussa Diabate,1,0,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,CHA,4396971,Naz Reid,C,5,0,0.0928,0.0912,1,miss,Moussa Diabate,1,0,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,CHA,3135045,Grayson Allen,SG,6,0,0.0921,0.0968,1,miss,Moussa Diabate,1,0,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,WSH,5160992,Alex Sarr,C,7,0,0.0921,0.0934,1,miss,Moussa Diabate,1,0,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,CHA,4395651,Coby White,PG,8,0,0.0816,0.078,1,miss,Moussa Diabate,1,0,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,WSH,4277905,Trae Young,PG,9,0,0.0645,0.0685,1,miss,Moussa Diabate,1,0,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910061,2026-12-01T00:00:00Z,WSH,CHA,WSH,5142718,AJ Dybantsa,PF,10,0,0.0369,0.0358,1,miss,Moussa Diabate,1,0,2026-11-30T23:52:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DEN,4433629,Ryan Nembhard,SG,1,1,0.164,0.1973,1,miss,John Collins,1,0,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DEN,4432181,Julian Strawther,SG,2,0,0.1524,0.1795,1,miss,John Collins,1,0,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DET,5107199,Daniss Jenkins,PG,3,0,0.1319,0.1027,1,miss,John Collins,1,0,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DEN,3112335,Nikola Jokic,C,4,0,0.1195,0.1343,1,miss,John Collins,1,0,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DET,4395702,Isaiah Joe,SG,5,0,0.1072,0.0914,1,miss,John Collins,1,0,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DET,4684742,Ausar Thompson,SG,6,0,0.0995,0.0699,1,miss,John Collins,1,0,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DEN,3138196,Cameron Johnson,SF,7,0,0.092,0.1133,1,miss,John Collins,1,0,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DET,3908845,John Collins,SF,8,0,0.0841,0.0687,1,hit,John Collins,1,0,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DET,3157465,Duncan Robinson,SF,9,0,0.0485,0.0431,1,miss,John Collins,1,0,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910062,2026-12-01T00:00:00Z,DEN,DET,DEN,4698719,Trevon Brazile,PF,10,0,0.0,0.0,1,miss,John Collins,1,0,2026-11-30T23:46:05Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,BKN,4432194,Day'Ron Sharpe,C,1,1,0.1748,0.1483,1,miss,Bennett Stirtz,1,0,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,BKN,3064514,Julius Randle,SF,2,0,0.1475,0.1456,1,miss,Bennett Stirtz,1,0,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,OKC,4900671,Ajay Mitchell,SG,3,0,0.1431,0.1566,1,miss,Bennett Stirtz,1,0,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,OKC,5241364,Bennett Stirtz,SG,4,0,0.1309,0.1445,1,hit,Bennett Stirtz,1,0,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,BKN,5101761,Mikel Brown Jr.,SG,5,0,0.1017,0.097,1,miss,Bennett Stirtz,1,0,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,OKC,4278073,Shai Gilgeous-Alexander,PG,6,0,0.0945,0.0985,1,miss,Bennett Stirtz,1,0,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,OKC,4432185,Micah Peavy,SG,7,0,0.0802,0.0888,1,miss,Bennett Stirtz,1,0,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,OKC,4222252,Isaiah Hartenstein,C,8,0,0.0622,0.0579,1,miss,Bennett Stirtz,1,0,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,BKN,4278104,Michael Porter Jr.,PF,9,0,0.0566,0.0557,1,miss,Bennett Stirtz,1,0,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910063,2026-12-01T00:30:00Z,OKC,BKN,BKN,5107173,Danny Wolf,PF,10,0,0.0076,0.007,1,miss,Bennett Stirtz,1,0,2026-12-01T00:16:03Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,LAL,3945274,Luka Doncic,PG,1,1,0.2242,0.2683,1,miss,Austin Reaves,1,0,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,HOU,4871144,Alperen Sengun,C,2,0,0.1624,0.1183,1,miss,Austin Reaves,1,0,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,HOU,4684740,Amen Thompson,SG,3,0,0.1213,0.09,1,miss,Austin Reaves,1,0,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,LAL,4066457,Austin Reaves,SG,4,0,0.1099,0.1363,1,hit,Austin Reaves,1,0,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,HOU,3202,Kevin Durant,SF,5,0,0.0884,0.0772,1,miss,Austin Reaves,1,0,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,LAL,4433136,Walker Kessler,C,6,0,0.0698,0.0752,1,miss,Austin Reaves,1,0,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,LAL,3907498,Matisse Thybulle,SG,7,0,0.0638,0.0766,1,miss,Austin Reaves,1,0,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,HOU,2991230,Fred VanVleet,PG,8,0,0.059,0.0528,1,miss,Austin Reaves,1,0,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,LAL,4592691,Jake LaRavia,SF,9,0,0.0552,0.0657,1,miss,Austin Reaves,1,0,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910064,2026-12-01T00:30:00Z,LAL,HOU,HOU,4432639,Jabari Smith Jr.,SF,10,0,0.0451,0.0395,1,miss,Austin Reaves,1,0,2026-12-01T00:06:58Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,DAL,5041939,Cooper Flagg,SF,1,1,0.1481,0.1401,1,miss,Kyrie Irving,1,0,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,BOS,4397424,Neemias Queta,C,2,0,0.1312,0.1144,1,miss,Kyrie Irving,1,0,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,DAL,5211175,Zaccharie Risacher,SF,3,0,0.1243,0.1243,1,miss,Kyrie Irving,1,0,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,BOS,4593841,Baylor Scheierman,SG,4,0,0.1189,0.1316,1,miss,Kyrie Irving,1,0,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,BOS,3078576,Derrick White,PG,5,0,0.1027,0.1156,1,miss,Kyrie Irving,1,0,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,DAL,6442,Kyrie Irving,PG,6,0,0.0993,0.0997,1,hit,Kyrie Irving,1,0,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,BOS,4683689,Jordan Walsh,SG,7,0,0.0878,0.0997,1,miss,Kyrie Irving,1,0,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,DAL,4278049,Daniel Gafford,C,8,0,0.0679,0.0563,1,miss,Kyrie Irving,1,0,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,DAL,4432582,Max Christie,SG,9,0,0.0603,0.0588,1,miss,Kyrie Irving,1,0,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910065,2026-12-01T01:00:00Z,BOS,DAL,BOS,4065648,Jayson Tatum,PF,10,0,0.0588,0.0596,1,miss,Kyrie Irving,1,0,2026-12-01T00:46:04Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,SA,4395630,Devin Vassell,SG,1,1,0.1407,0.1557,1,miss,Tyler Herro,1,0,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,MIL,4591725,Ryan Rollins,PG,2,0,0.1333,0.1343,1,miss,Tyler Herro,1,0,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,MIL,4395725,Tyler Herro,SG,3,0,0.1163,0.1162,1,hit,Tyler Herro,1,0,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,SA,3064560,Luke Kornet,C,4,0,0.0991,0.0871,1,miss,Tyler Herro,1,0,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,SA,4592479,Julian Champagnie,SF,5,0,0.0978,0.1063,1,miss,Tyler Herro,1,0,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,SA,4845367,Stephon Castle,PG,6,0,0.0937,0.0955,1,miss,Tyler Herro,1,0,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,MIL,5164559,Nate Ament,SF,7,0,0.0892,0.0863,1,miss,Tyler Herro,1,0,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,SA,4066259,De'Aaron Fox,PG,8,0,0.0817,0.0846,1,miss,Tyler Herro,1,0,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,MIL,3134907,Kyle Kuzma,SF,9,0,0.0811,0.0787,1,miss,Tyler Herro,1,0,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910066,2026-12-01T01:00:00Z,SA,MIL,MIL,5105623,Kel'el Ware,C,10,0,0.0665,0.0553,1,miss,Tyler Herro,1,0,2026-12-01T00:46:10Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,NO,5144091,Jeremiah Fears,SG,1,1,0.1831,0.2098,1,miss,Precious Achiuwa,1,0,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,SAC,4065732,De'Andre Hunter,SF,2,0,0.1219,0.1149,1,miss,Precious Achiuwa,1,0,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,NO,4431675,Trendon Watford,SF,3,0,0.1141,0.1193,1,miss,Precious Achiuwa,1,0,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,SAC,4594327,Keegan Murray,SF,4,0,0.1038,0.0977,1,miss,Precious Achiuwa,1,0,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,SAC,5142620,Darius Acuff Jr.,PG,5,0,0.0972,0.0913,1,miss,Precious Achiuwa,1,0,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,NO,4395628,Zion Williamson,PF,6,0,0.0895,0.0866,1,miss,Precious Achiuwa,1,0,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,SAC,3155942,Domantas Sabonis,PF,7,0,0.082,0.0671,1,miss,Precious Achiuwa,1,0,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,NO,3442,DeAndre Jordan,C,8,0,0.0789,0.0803,1,miss,Precious Achiuwa,1,0,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,NO,4576086,Bryce McGowens,SG,9,0,0.0702,0.0829,1,miss,Precious Achiuwa,1,0,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
+2026-11-30,401910067,2026-12-01T03:00:00Z,NO,SAC,SAC,4431679,Precious Achiuwa,PF,10,0,0.0585,0.0502,1,hit,Precious Achiuwa,1,0,2026-12-01T02:38:12Z,confirmed_lineup_rule,confirmed
