@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-01T19:45:18Z",
+ "captured_at": "2026-12-01T20:15:22Z",
  "source": "pick6.draftkings.com, logged out, visible Chrome with its own profile",
  "category": "Quick Hits",
  "markets": {
@@ -1198,7 +1198,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.2
+       "multiplier": 4.3
       }
      ],
      "paused": false,
@@ -1303,7 +1303,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.7
+       "multiplier": 4.6
       }
      ],
      "paused": false,
@@ -1477,6 +1477,48 @@
      "paused": false,
      "locked": false,
      "alt_lines": 0
+    },
+    {
+     "player": "Landry Shamet",
+     "player_short": "L. Shamet",
+     "team": "NYK",
+     "position": "SG",
+     "game": "NYK @ CHI",
+     "start": "2026-12-02T01:10:00.0000000+00:00",
+     "status_tags": [],
+     "market": "1st Point",
+     "dk_market": "1st Points Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 4.5
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Marcus Smart",
+     "player_short": "M. Smart",
+     "team": "HOU",
+     "position": "PG",
+     "game": "TOR @ HOU",
+     "start": "2026-12-02T01:40:00.0000000+00:00",
+     "status_tags": [],
+     "market": "1st Point",
+     "dk_market": "1st Points Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 5.8
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
     }
    ],
    "dk_markets": [
@@ -1486,6 +1528,27 @@
   "Team 1st FG": {
    "listed": true,
    "cards": [
+    {
+     "player": "Landry Shamet",
+     "player_short": "L. Shamet",
+     "team": "NYK",
+     "position": "SG",
+     "game": "NYK @ CHI",
+     "start": "2026-12-02T01:10:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.6
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
     {
      "player": "Ty Jerome",
      "player_short": "Ty Jerome",
@@ -2988,6 +3051,48 @@
    "listed": true,
    "cards": [
     {
+     "player": "Marcus Smart",
+     "player_short": "M. Smart",
+     "team": "HOU",
+     "position": "PG",
+     "game": "TOR @ HOU",
+     "start": "2026-12-02T01:40:00.0000000+00:00",
+     "status_tags": [],
+     "market": "1st Three",
+     "dk_market": "Game 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.9
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Landry Shamet",
+     "player_short": "L. Shamet",
+     "team": "NYK",
+     "position": "SG",
+     "game": "NYK @ CHI",
+     "start": "2026-12-02T01:10:00.0000000+00:00",
+     "status_tags": [],
+     "market": "1st Three",
+     "dk_market": "Game 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 3.1
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Alperen Sengun",
      "player_short": "A. Sengun",
      "team": "HOU",
@@ -3381,7 +3486,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.0
+       "multiplier": 3.9
       }
      ],
      "paused": false,
@@ -3444,7 +3549,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.4
+       "multiplier": 2.5
       }
      ],
      "paused": false,
@@ -3507,7 +3612,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.4
+       "multiplier": 4.0
       }
      ],
      "paused": false,
@@ -3570,7 +3675,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.8
+       "multiplier": 4.6
       }
      ],
      "paused": false,
@@ -3696,7 +3801,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.6
+       "multiplier": 2.5
       }
      ],
      "paused": false,
@@ -3864,7 +3969,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.9
+       "multiplier": 4.1
       }
      ],
      "paused": false,
@@ -3927,7 +4032,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.2
+       "multiplier": 2.1
       }
      ],
      "paused": false,
@@ -3969,7 +4074,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 11.5
+       "multiplier": 14.2
       }
      ],
      "paused": false,
@@ -4011,7 +4116,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.8
+       "multiplier": 2.7
       }
      ],
      "paused": false,
@@ -4362,6 +4467,27 @@
   "Team 1st Three": {
    "listed": true,
    "cards": [
+    {
+     "player": "Landry Shamet",
+     "player_short": "L. Shamet",
+     "team": "NYK",
+     "position": "SG",
+     "game": "NYK @ CHI",
+     "start": "2026-12-02T01:10:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Team 1st Three",
+     "dk_market": "Team 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 1.5
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
     {
      "player": "Jonathan Kuminga",
      "player_short": "J. Kuminga",
@@ -5717,6 +5843,27 @@
    "listed": true,
    "cards": [
     {
+     "player": "Landry Shamet",
+     "player_short": "L. Shamet",
+     "team": "NYK",
+     "position": "SG",
+     "game": "NYK @ CHI",
+     "start": "2026-12-02T01:10:00.0000000+00:00",
+     "status_tags": [],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 14.6
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Cedric Coward",
      "player_short": "C. Coward",
      "team": "MEM",
@@ -6985,6 +7132,48 @@
    "listed": true,
    "cards": [
     {
+     "player": "Landry Shamet",
+     "player_short": "L. Shamet",
+     "team": "NYK",
+     "position": "SG",
+     "game": "NYK @ CHI",
+     "start": "2026-12-02T01:10:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Points 1st 3 Mins",
+     "dk_market": "Points 1st 3 Mins",
+     "line": 0.5,
+     "sides": [
+      {
+       "side": "More",
+       "multiplier": 1.2
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 4
+    },
+    {
+     "player": "Marcus Smart",
+     "player_short": "M. Smart",
+     "team": "HOU",
+     "position": "PG",
+     "game": "TOR @ HOU",
+     "start": "2026-12-02T01:40:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Points 1st 3 Mins",
+     "dk_market": "Points 1st 3 Mins",
+     "line": 0.5,
+     "sides": [
+      {
+       "side": "More",
+       "multiplier": 1.4
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 2
+    },
+    {
      "player": "Immanuel Quickley",
      "player_short": "I. Quickley",
      "team": "TOR",
@@ -7250,7 +7439,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.1
+       "multiplier": 1.2
       }
      ],
      "paused": false,
@@ -7750,7 +7939,7 @@
      "status_tags": [],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
-     "line": 1.5,
+     "line": 0.5,
      "sides": [
       {
        "side": "More",
@@ -7801,7 +7990,7 @@
      ],
      "paused": false,
      "locked": false,
-     "alt_lines": 5
+     "alt_lines": 4
     },
     {
      "player": "Jalen Brunson",
@@ -8340,7 +8529,7 @@
      "status_tags": [],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
-     "line": 0.5,
+     "line": 1.5,
      "sides": [
       {
        "side": "More",
@@ -8464,6 +8653,48 @@
   "Rebounds 1st 3 Mins": {
    "listed": true,
    "cards": [
+    {
+     "player": "Marcus Smart",
+     "player_short": "M. Smart",
+     "team": "HOU",
+     "position": "PG",
+     "game": "TOR @ HOU",
+     "start": "2026-12-02T01:40:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Rebounds 1st 3 Mins",
+     "dk_market": "Rebounds 1st 3 Mins",
+     "line": 0.5,
+     "sides": [
+      {
+       "side": "More",
+       "multiplier": 1.6
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Landry Shamet",
+     "player_short": "L. Shamet",
+     "team": "NYK",
+     "position": "SG",
+     "game": "NYK @ CHI",
+     "start": "2026-12-02T01:10:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Rebounds 1st 3 Mins",
+     "dk_market": "Rebounds 1st 3 Mins",
+     "line": 0.5,
+     "sides": [
+      {
+       "side": "More",
+       "multiplier": 1.9
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
     {
      "player": "Keyonte George",
      "player_short": "K. George",
@@ -9740,7 +9971,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.9
+       "multiplier": 2.0
       }
      ],
      "paused": false,
@@ -9829,7 +10060,7 @@
      ],
      "paused": false,
      "locked": false,
-     "alt_lines": 1
+     "alt_lines": 0
     },
     {
      "player": "Andrew Nembhard",
@@ -9944,6 +10175,48 @@
   "Assists 1st 3 Mins": {
    "listed": true,
    "cards": [
+    {
+     "player": "Marcus Smart",
+     "player_short": "M. Smart",
+     "team": "HOU",
+     "position": "PG",
+     "game": "TOR @ HOU",
+     "start": "2026-12-02T01:40:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Assists 1st 3 Mins",
+     "dk_market": "Assists 1st 3 Mins",
+     "line": 0.5,
+     "sides": [
+      {
+       "side": "More",
+       "multiplier": 1.4
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 1
+    },
+    {
+     "player": "Landry Shamet",
+     "player_short": "L. Shamet",
+     "team": "NYK",
+     "position": "SG",
+     "game": "NYK @ CHI",
+     "start": "2026-12-02T01:10:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Assists 1st 3 Mins",
+     "dk_market": "Assists 1st 3 Mins",
+     "line": 0.5,
+     "sides": [
+      {
+       "side": "More",
+       "multiplier": 1.9
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
     {
      "player": "Ja Morant",
      "player_short": "Ja Morant",
@@ -10819,7 +11092,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 2.5
+       "multiplier": 2.4
       }
      ],
      "paused": false,
@@ -10840,7 +11113,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 2.3
+       "multiplier": 2.4
       }
      ],
      "paused": false,
@@ -11113,7 +11386,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 2.7
+       "multiplier": 2.8
       }
      ],
      "paused": false,
@@ -11155,7 +11428,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 2.3
+       "multiplier": 2.4
       }
      ],
      "paused": false,
@@ -11367,7 +11640,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 2.2
+       "multiplier": 2.1
       }
      ],
      "paused": false,
@@ -11501,8 +11774,8 @@
  "notes": [],
  "summary": {
   "1st Point": {
-   "cards": 70,
-   "open": 70,
+   "cards": 72,
+   "open": 72,
    "paused": 0,
    "locked": 0,
    "sides_offered": [
@@ -11515,8 +11788,8 @@
    "lines": []
   },
   "Team 1st FG": {
-   "cards": 71,
-   "open": 71,
+   "cards": 72,
+   "open": 72,
    "paused": 0,
    "locked": 0,
    "sides_offered": [
@@ -11529,8 +11802,8 @@
    "lines": []
   },
   "1st Three": {
-   "cards": 65,
-   "open": 65,
+   "cards": 67,
+   "open": 67,
    "paused": 0,
    "locked": 0,
    "sides_offered": [
@@ -11543,8 +11816,8 @@
    "lines": []
   },
   "Team 1st Three": {
-   "cards": 64,
-   "open": 64,
+   "cards": 65,
+   "open": 65,
    "paused": 0,
    "locked": 0,
    "sides_offered": [
@@ -11557,8 +11830,8 @@
    "lines": []
   },
   "1st Dunk": {
-   "cards": 60,
-   "open": 60,
+   "cards": 61,
+   "open": 61,
    "paused": 0,
    "locked": 0,
    "sides_offered": [
@@ -11571,8 +11844,8 @@
    "lines": []
   },
   "Points 1st 3 Mins": {
-   "cards": 70,
-   "open": 70,
+   "cards": 72,
+   "open": 72,
    "paused": 0,
    "locked": 0,
    "sides_offered": [
@@ -11589,8 +11862,8 @@
    ]
   },
   "Rebounds 1st 3 Mins": {
-   "cards": 70,
-   "open": 70,
+   "cards": 72,
+   "open": 72,
    "paused": 0,
    "locked": 0,
    "sides_offered": [
@@ -11598,7 +11871,7 @@
    ],
    "cards_with_less": 0,
    "multiplier_min": 0.7,
-   "multiplier_max": 1.9,
+   "multiplier_max": 2.0,
    "games": 8,
    "lines": [
     0.5,
@@ -11606,8 +11879,8 @@
    ]
   },
   "Assists 1st 3 Mins": {
-   "cards": 70,
-   "open": 70,
+   "cards": 72,
+   "open": 72,
    "paused": 0,
    "locked": 0,
    "sides_offered": [
