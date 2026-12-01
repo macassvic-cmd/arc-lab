@@ -131,3 +131,5 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-11-30,401910067,NO@SAC,2026-12-01T03:00:00Z,15,2026-12-01T02:45:00Z,2026-12-01T02:46:05Z,65,0,confirmed_already_logged,2026-12-01T02:38:12Z,the last confirmed row has the same ten
 2026-11-30,401910067,NO@SAC,2026-12-01T03:00:00Z,8,2026-12-01T02:52:00Z,2026-12-01T02:52:04Z,4,0,confirmed_already_logged,2026-12-01T02:38:12Z,the last confirmed row has the same ten
 2026-11-30,401910067,NO@SAC,2026-12-01T03:00:00Z,3,2026-12-01T02:57:00Z,2026-12-01T02:58:04Z,64,0,confirmed_already_logged,2026-12-01T02:38:12Z,the last confirmed row has the same ten
+2026-12-01,401910068,IND@CLE,2026-12-02T00:00:00Z,22,2026-12-01T23:38:00Z,2026-12-01T23:38:24Z,24,0,confirmed_row_appended,2026-12-01T23:38:24Z,"CLE: out James Harden, in Sam Merrill; IND: out Kelly Oubre Jr., in Tyrese Haliburton; top pick Ivica Zubac"
+2026-12-01,401910069,MEM@PHI,2026-12-02T00:00:00Z,22,2026-12-01T23:38:00Z,2026-12-01T23:38:24Z,24,0,confirmed_row_appended,2026-12-01T23:38:30Z,"MEM: out Cam Spencer, in Isaiah Stewart; PHI: out Jabari Walker, in Dominick Barlow; top pick Joel Embiid"
