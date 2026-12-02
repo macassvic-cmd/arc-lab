@@ -140,3 +140,5 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-01,401910068,IND@CLE,2026-12-02T00:00:00Z,3,2026-12-01T23:57:00Z,2026-12-01T23:58:03Z,63,0,confirmed_already_logged,2026-12-01T23:38:24Z,the last confirmed row has the same ten
 2026-12-01,401910069,MEM@PHI,2026-12-02T00:00:00Z,3,2026-12-01T23:57:00Z,2026-12-01T23:58:03Z,63,0,confirmed_already_logged,2026-12-01T23:38:30Z,the last confirmed row has the same ten
 2026-12-01,401910070,ATL@MIA,2026-12-02T00:30:00Z,22,2026-12-02T00:08:00Z,2026-12-02T00:08:03Z,3,0,confirmed_row_appended,2026-12-02T00:08:03Z,"ATL: out Nickeil Alexander-Walker, in Aaron Wiggins; top pick Bam Adebayo"
+2026-12-01,401910070,ATL@MIA,2026-12-02T00:30:00Z,15,2026-12-02T00:15:00Z,2026-12-02T00:16:03Z,63,0,confirmed_already_logged,2026-12-02T00:08:03Z,the last confirmed row has the same ten
+2026-12-01,401910070,ATL@MIA,2026-12-02T00:30:00Z,8,2026-12-02T00:22:00Z,2026-12-02T00:22:04Z,4,0,confirmed_row_appended,2026-12-02T00:22:04Z,"ATL: out Aaron Wiggins, in Nickeil Alexander-Walker; top pick Bam Adebayo"
