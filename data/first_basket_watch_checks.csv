@@ -160,3 +160,6 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-01,401910075,UTAH@GS,2026-12-02T03:00:00Z,8,2026-12-02T02:52:00Z,2026-12-02T02:52:05Z,5,0,confirmed_already_logged,2026-12-02T02:46:04Z,the last confirmed row has the same ten
 2026-12-01,401910075,UTAH@GS,2026-12-02T03:00:00Z,3,2026-12-02T02:57:00Z,2026-12-02T02:58:03Z,63,0,confirmed_already_logged,2026-12-02T02:46:04Z,the last confirmed row has the same ten
 2026-12-01,401910074,MIN@POR,2026-12-02T04:00:00Z,22,2026-12-02T03:38:00Z,2026-12-02T03:38:10Z,10,0,confirmed_row_appended,2026-12-02T03:38:10Z,"POR: out Jrue Holiday, in Ja Morant; top pick Deni Avdija"
+2026-12-01,401910074,MIN@POR,2026-12-02T04:00:00Z,15,2026-12-02T03:45:00Z,2026-12-02T03:46:03Z,63,0,confirmed_already_logged,2026-12-02T03:38:10Z,the last confirmed row has the same ten
+2026-12-01,401910074,MIN@POR,2026-12-02T04:00:00Z,8,2026-12-02T03:52:00Z,2026-12-02T03:52:03Z,3,0,confirmed_already_logged,2026-12-02T03:38:10Z,the last confirmed row has the same ten
+2026-12-01,401910074,MIN@POR,2026-12-02T04:00:00Z,3,2026-12-02T03:57:00Z,2026-12-02T03:58:03Z,63,0,confirmed_already_logged,2026-12-02T03:38:10Z,the last confirmed row has the same ten
