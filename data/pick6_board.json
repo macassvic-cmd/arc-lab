@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-02T01:18:23Z",
+ "captured_at": "2026-12-02T01:48:36Z",
  "source": "pick6.draftkings.com, logged out, visible Chrome with its own profile",
  "category": "Quick Hits",
  "markets": {
@@ -12,7 +12,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -35,7 +35,7 @@
      "team": "PHX",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -58,7 +58,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -81,7 +81,7 @@
      "team": "PHX",
      "position": "C",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -104,7 +104,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -127,8 +127,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -148,8 +150,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -169,8 +173,10 @@
      "team": "LAC",
      "position": "C",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -190,8 +196,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -211,28 +219,7 @@
      "team": "LAC",
      "position": "PG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "1st Point",
-     "dk_market": "1st Points Scorer",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 3.9
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Jabari Smith Jr.",
-     "player_short": "J. Smith Jr.",
-     "team": "HOU",
-     "position": "PF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -242,7 +229,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.6
+       "multiplier": 3.9
       }
      ],
      "paused": false,
@@ -284,7 +271,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.2
+       "multiplier": 3.3
       }
      ],
      "paused": false,
@@ -397,52 +384,6 @@
      "alt_lines": 0
     },
     {
-     "player": "Amen Thompson",
-     "player_short": "A. Thompson",
-     "team": "HOU",
-     "position": "PG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Point",
-     "dk_market": "1st Points Scorer",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 4.3
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Jakob Poeltl",
-     "player_short": "J. Poeltl",
-     "team": "TOR",
-     "position": "C",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Point",
-     "dk_market": "1st Points Scorer",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 4.1
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Sidy Cissoko",
      "player_short": "S. Cissoko",
      "team": "POR",
@@ -506,29 +447,6 @@
      "alt_lines": 0
     },
     {
-     "player": "Immanuel Quickley",
-     "player_short": "I. Quickley",
-     "team": "TOR",
-     "position": "SG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Point",
-     "dk_market": "1st Points Scorer",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 3.5
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Josh Green",
      "player_short": "J. Green",
      "team": "UTA",
@@ -563,30 +481,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.7
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Alperen Sengun",
-     "player_short": "A. Sengun",
-     "team": "HOU",
-     "position": "C",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Point",
-     "dk_market": "1st Points Scorer",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 2.6
+       "multiplier": 4.6
       }
      ],
      "paused": false,
@@ -615,75 +510,6 @@
      "alt_lines": 0
     },
     {
-     "player": "Ja'Kobe Walter",
-     "player_short": "J. Walter",
-     "team": "TOR",
-     "position": "SG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Point",
-     "dk_market": "1st Points Scorer",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 4.4
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Scottie Barnes",
-     "player_short": "S. Barnes",
-     "team": "TOR",
-     "position": "SF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Point",
-     "dk_market": "1st Points Scorer",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 3.2
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Kevin Durant",
-     "player_short": "K. Durant",
-     "team": "HOU",
-     "position": "SF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Point",
-     "dk_market": "1st Points Scorer",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 3.8
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Ja Morant",
      "player_short": "Ja Morant",
      "team": "POR",
@@ -697,7 +523,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.6
+       "multiplier": 3.7
       }
      ],
      "paused": false,
@@ -718,7 +544,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.9
+       "multiplier": 4
       }
      ],
      "paused": false,
@@ -739,7 +565,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.3
+       "multiplier": 3.2
       }
      ],
      "paused": false,
@@ -766,29 +592,6 @@
      "paused": false,
      "locked": false,
      "alt_lines": 0
-    },
-    {
-     "player": "Marcus Smart",
-     "player_short": "M. Smart",
-     "team": "HOU",
-     "position": "PG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Point",
-     "dk_market": "1st Points Scorer",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 5.3
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
     }
    ],
    "dk_markets": [
@@ -804,8 +607,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -825,7 +630,7 @@
      "team": "PHX",
      "position": "C",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -885,29 +690,6 @@
      "alt_lines": 0
     },
     {
-     "player": "Jakob Poeltl",
-     "player_short": "J. Poeltl",
-     "team": "TOR",
-     "position": "C",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Team 1st FG",
-     "dk_market": "Team 1st FG",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 2.3
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Keyonte George",
      "player_short": "K. George",
      "team": "UTA",
@@ -950,36 +732,15 @@
      "alt_lines": 0
     },
     {
-     "player": "Jabari Smith Jr.",
-     "player_short": "J. Smith Jr.",
-     "team": "HOU",
-     "position": "PF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Team 1st FG",
-     "dk_market": "Team 1st FG",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 2.6
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Darius Garland",
      "player_short": "D. Garland",
      "team": "LAC",
      "position": "PG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -1020,7 +781,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -1031,29 +792,6 @@
       {
        "side": "Yes",
        "multiplier": 1.6
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Amen Thompson",
-     "player_short": "A. Thompson",
-     "team": "HOU",
-     "position": "PG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Team 1st FG",
-     "dk_market": "Team 1st FG",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 2.0
       }
      ],
      "paused": false,
@@ -1124,29 +862,6 @@
      "alt_lines": 0
     },
     {
-     "player": "Alperen Sengun",
-     "player_short": "A. Sengun",
-     "team": "HOU",
-     "position": "C",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Team 1st FG",
-     "dk_market": "Team 1st FG",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 1.6
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Charles Bassey",
      "player_short": "C. Bassey",
      "team": "GSW",
@@ -1173,8 +888,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -1194,8 +911,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -1273,29 +992,6 @@
      "alt_lines": 0
     },
     {
-     "player": "Ja'Kobe Walter",
-     "player_short": "J. Walter",
-     "team": "TOR",
-     "position": "SG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Team 1st FG",
-     "dk_market": "Team 1st FG",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 2.2
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Jusuf Nurkic",
      "player_short": "J. Nurkic",
      "team": "UTA",
@@ -1343,8 +1039,10 @@
      "team": "LAC",
      "position": "C",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -1385,7 +1083,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -1403,58 +1101,12 @@
      "alt_lines": 0
     },
     {
-     "player": "Immanuel Quickley",
-     "player_short": "I. Quickley",
-     "team": "TOR",
-     "position": "SG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Team 1st FG",
-     "dk_market": "Team 1st FG",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 2.1
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Scottie Barnes",
-     "player_short": "S. Barnes",
-     "team": "TOR",
-     "position": "SF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Team 1st FG",
-     "dk_market": "Team 1st FG",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 1.5
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Miles Bridges",
      "player_short": "M. Bridges",
      "team": "PHX",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -1498,7 +1150,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -1509,29 +1161,6 @@
       {
        "side": "Yes",
        "multiplier": 2.3
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Kevin Durant",
-     "player_short": "K. Durant",
-     "team": "HOU",
-     "position": "SF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Team 1st FG",
-     "dk_market": "Team 1st FG",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 1.9
       }
      ],
      "paused": false,
@@ -1568,75 +1197,6 @@
    "listed": true,
    "cards": [
     {
-     "player": "Marcus Smart",
-     "player_short": "M. Smart",
-     "team": "HOU",
-     "position": "PG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 3.0
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Alperen Sengun",
-     "player_short": "A. Sengun",
-     "team": "HOU",
-     "position": "C",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 6.7
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Jabari Smith Jr.",
-     "player_short": "J. Smith Jr.",
-     "team": "HOU",
-     "position": "PF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 2.5
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Darryn Peterson",
      "player_short": "D. Peterson",
      "team": "UTA",
@@ -1658,35 +1218,12 @@
      "alt_lines": 0
     },
     {
-     "player": "Ja'Kobe Walter",
-     "player_short": "J. Walter",
-     "team": "TOR",
-     "position": "SG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 2.6
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Devin Booker",
      "player_short": "D. Booker",
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -1697,29 +1234,6 @@
       {
        "side": "Yes",
        "multiplier": 3.4
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Scottie Barnes",
-     "player_short": "S. Barnes",
-     "team": "TOR",
-     "position": "SF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 4.6
       }
      ],
      "paused": false,
@@ -1753,7 +1267,7 @@
      "team": "PHX",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -1818,8 +1332,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -1860,8 +1376,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -1902,8 +1420,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -1939,75 +1459,6 @@
      "alt_lines": 0
     },
     {
-     "player": "Kevin Durant",
-     "player_short": "K. Durant",
-     "team": "HOU",
-     "position": "SF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 3.4
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Amen Thompson",
-     "player_short": "A. Thompson",
-     "team": "HOU",
-     "position": "PG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 13.1
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Immanuel Quickley",
-     "player_short": "I. Quickley",
-     "team": "TOR",
-     "position": "SG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 3.0
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Ja Morant",
      "player_short": "Ja Morant",
      "team": "POR",
@@ -2034,8 +1485,10 @@
      "team": "LAC",
      "position": "PG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -2118,7 +1571,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -2183,7 +1636,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -2206,8 +1659,10 @@
      "team": "LAC",
      "position": "C",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -2235,7 +1690,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 5.6
+       "multiplier": 5.7
       }
      ],
      "paused": false,
@@ -2256,7 +1711,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.9
+       "multiplier": 4.3
       }
      ],
      "paused": false,
@@ -2382,8 +1837,10 @@
      "team": "LAC",
      "position": "C",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -2424,7 +1881,7 @@
      "team": "PHX",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -2447,8 +1904,10 @@
      "team": "LAC",
      "position": "PG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -2477,29 +1936,6 @@
       {
        "side": "Yes",
        "multiplier": 2.7
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Immanuel Quickley",
-     "player_short": "I. Quickley",
-     "team": "TOR",
-     "position": "SG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Team 1st Three",
-     "dk_market": "Team 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 1.6
       }
      ],
      "paused": false,
@@ -2591,29 +2027,6 @@
      "alt_lines": 0
     },
     {
-     "player": "Scottie Barnes",
-     "player_short": "S. Barnes",
-     "team": "TOR",
-     "position": "SF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Team 1st Three",
-     "dk_market": "Team 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 2.9
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Jusuf Nurkic",
      "player_short": "J. Nurkic",
      "team": "UTA",
@@ -2661,7 +2074,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -2700,36 +2113,15 @@
      "alt_lines": 0
     },
     {
-     "player": "Ja'Kobe Walter",
-     "player_short": "J. Walter",
-     "team": "TOR",
-     "position": "SG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Team 1st Three",
-     "dk_market": "Team 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 1.2
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Derrick Jones Jr.",
      "player_short": "D. Jones Jr.",
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -2749,7 +2141,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -2772,8 +2164,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -2814,7 +2208,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -2837,8 +2231,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -2929,7 +2325,7 @@
      "team": "PHX",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -3015,7 +2411,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -3059,8 +2455,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Dunk",
      "dk_market": "1st Dunk Scorer",
      "line": null,
@@ -3101,8 +2499,10 @@
      "team": "LAC",
      "position": "C",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Dunk",
      "dk_market": "1st Dunk Scorer",
      "line": null,
@@ -3185,8 +2585,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Dunk",
      "dk_market": "1st Dunk Scorer",
      "line": null,
@@ -3206,7 +2608,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -3250,7 +2652,7 @@
      "team": "PHX",
      "position": "C",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -3273,8 +2675,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Dunk",
      "dk_market": "1st Dunk Scorer",
      "line": null,
@@ -3357,7 +2761,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -3404,59 +2808,15 @@
    "listed": true,
    "cards": [
     {
-     "player": "Marcus Smart",
-     "player_short": "M. Smart",
-     "team": "HOU",
-     "position": "PG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Points 1st 3 Mins",
-     "dk_market": "Points 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.3
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 3
-    },
-    {
-     "player": "Immanuel Quickley",
-     "player_short": "I. Quickley",
-     "team": "TOR",
-     "position": "SG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Points 1st 3 Mins",
-     "dk_market": "Points 1st 3 Mins",
-     "line": 1.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.0
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 4
-    },
-    {
      "player": "Brook Lopez",
      "player_short": "B. Lopez",
      "team": "LAC",
      "position": "C",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3510,7 +2870,7 @@
      ],
      "paused": false,
      "locked": false,
-     "alt_lines": 3
+     "alt_lines": 4
     },
     {
      "player": "Keyonte George",
@@ -3522,7 +2882,7 @@
      "status_tags": [],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
-     "line": 1.5,
+     "line": 0.5,
      "sides": [
       {
        "side": "More",
@@ -3543,7 +2903,7 @@
      "status_tags": [],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
-     "line": 1.5,
+     "line": 0.5,
      "sides": [
       {
        "side": "More",
@@ -3581,8 +2941,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 1.5,
@@ -3623,8 +2985,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3665,8 +3029,10 @@
      "team": "LAC",
      "position": "PG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3762,7 +3128,7 @@
      ],
      "paused": false,
      "locked": false,
-     "alt_lines": 5
+     "alt_lines": 4
     },
     {
      "player": "Devin Booker",
@@ -3770,7 +3136,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -3793,7 +3159,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -3804,75 +3170,6 @@
       {
        "side": "More",
        "multiplier": 1.0
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 4
-    },
-    {
-     "player": "Scottie Barnes",
-     "player_short": "S. Barnes",
-     "team": "TOR",
-     "position": "SF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Points 1st 3 Mins",
-     "dk_market": "Points 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 0.7
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 5
-    },
-    {
-     "player": "Jabari Smith Jr.",
-     "player_short": "J. Smith Jr.",
-     "team": "HOU",
-     "position": "PF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Points 1st 3 Mins",
-     "dk_market": "Points 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.0
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 4
-    },
-    {
-     "player": "Ja'Kobe Walter",
-     "player_short": "J. Walter",
-     "team": "TOR",
-     "position": "SG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Points 1st 3 Mins",
-     "dk_market": "Points 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.1
       }
      ],
      "paused": false,
@@ -3906,7 +3203,7 @@
      "team": "PHX",
      "position": "C",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -3934,52 +3231,6 @@
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 0.9
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 4
-    },
-    {
-     "player": "Kevin Durant",
-     "player_short": "K. Durant",
-     "team": "HOU",
-     "position": "SF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Points 1st 3 Mins",
-     "dk_market": "Points 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 0.8
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 5
-    },
-    {
-     "player": "Alperen Sengun",
-     "player_short": "A. Sengun",
-     "team": "HOU",
-     "position": "C",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Points 1st 3 Mins",
-     "dk_market": "Points 1st 3 Mins",
-     "line": 1.5,
      "sides": [
       {
        "side": "More",
@@ -4033,35 +3284,12 @@
      "alt_lines": 3
     },
     {
-     "player": "Amen Thompson",
-     "player_short": "A. Thompson",
-     "team": "HOU",
-     "position": "PG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Points 1st 3 Mins",
-     "dk_market": "Points 1st 3 Mins",
-     "line": 1.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.0
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 3
-    },
-    {
      "player": "Miles Bridges",
      "player_short": "M. Bridges",
      "team": "PHX",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -4079,35 +3307,12 @@
      "alt_lines": 4
     },
     {
-     "player": "Jakob Poeltl",
-     "player_short": "J. Poeltl",
-     "team": "TOR",
-     "position": "C",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Points 1st 3 Mins",
-     "dk_market": "Points 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.1
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 3
-    },
-    {
      "player": "Dillon Brooks",
      "player_short": "D. Brooks",
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -4138,7 +3343,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.8
+       "multiplier": 1.9
       }
      ],
      "paused": false,
@@ -4151,15 +3356,17 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.2
+       "multiplier": 1.3
       }
      ],
      "paused": false,
@@ -4196,29 +3403,6 @@
    "listed": true,
    "cards": [
     {
-     "player": "Marcus Smart",
-     "player_short": "M. Smart",
-     "team": "HOU",
-     "position": "PG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Rebounds 1st 3 Mins",
-     "dk_market": "Rebounds 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.5
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Keyonte George",
      "player_short": "K. George",
      "team": "UTA",
@@ -4233,29 +3417,6 @@
       {
        "side": "More",
        "multiplier": 1.4
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 1
-    },
-    {
-     "player": "Amen Thompson",
-     "player_short": "A. Thompson",
-     "team": "HOU",
-     "position": "PG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Rebounds 1st 3 Mins",
-     "dk_market": "Rebounds 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 0.9
       }
      ],
      "paused": false,
@@ -4310,7 +3471,7 @@
      "team": "PHX",
      "position": "C",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -4375,28 +3536,7 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "Rebounds 1st 3 Mins",
-     "dk_market": "Rebounds 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.1
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 1
-    },
-    {
-     "player": "Alperen Sengun",
-     "player_short": "A. Sengun",
-     "team": "HOU",
-     "position": "C",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -4406,12 +3546,12 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 0.8
+       "multiplier": 1.0
       }
      ],
      "paused": false,
      "locked": false,
-     "alt_lines": 2
+     "alt_lines": 1
     },
     {
      "player": "Yaxel Lendeborg",
@@ -4435,36 +3575,15 @@
      "alt_lines": 1
     },
     {
-     "player": "Kevin Durant",
-     "player_short": "K. Durant",
-     "team": "HOU",
-     "position": "SF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Rebounds 1st 3 Mins",
-     "dk_market": "Rebounds 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.1
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 1
-    },
-    {
      "player": "Derrick Jones Jr.",
      "player_short": "D. Jones Jr.",
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -4547,7 +3666,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -4557,7 +3676,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.2
+       "multiplier": 1.1
       }
      ],
      "paused": false,
@@ -4565,35 +3684,12 @@
      "alt_lines": 1
     },
     {
-     "player": "Jakob Poeltl",
-     "player_short": "J. Poeltl",
-     "team": "TOR",
-     "position": "C",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Rebounds 1st 3 Mins",
-     "dk_market": "Rebounds 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 0.8
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 2
-    },
-    {
      "player": "Miles Bridges",
      "player_short": "M. Bridges",
      "team": "PHX",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -4637,28 +3733,7 @@
      "team": "LAC",
      "position": "C",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "Rebounds 1st 3 Mins",
-     "dk_market": "Rebounds 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.0
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 1
-    },
-    {
-     "player": "Scottie Barnes",
-     "player_short": "S. Barnes",
-     "team": "TOR",
-     "position": "SF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -4668,7 +3743,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.1
+       "multiplier": 1.0
       }
      ],
      "paused": false,
@@ -4744,8 +3819,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -4786,7 +3863,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -4797,29 +3874,6 @@
       {
        "side": "More",
        "multiplier": 1.3
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 1
-    },
-    {
-     "player": "Jabari Smith Jr.",
-     "player_short": "J. Smith Jr.",
-     "team": "HOU",
-     "position": "PF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Rebounds 1st 3 Mins",
-     "dk_market": "Rebounds 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 0.9
       }
      ],
      "paused": false,
@@ -4840,7 +3894,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.1
+       "multiplier": 1.0
       }
      ],
      "paused": false,
@@ -4869,58 +3923,12 @@
      "alt_lines": 1
     },
     {
-     "player": "Immanuel Quickley",
-     "player_short": "I. Quickley",
-     "team": "TOR",
-     "position": "SG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Rebounds 1st 3 Mins",
-     "dk_market": "Rebounds 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.5
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Ja'Kobe Walter",
-     "player_short": "J. Walter",
-     "team": "TOR",
-     "position": "SG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Rebounds 1st 3 Mins",
-     "dk_market": "Rebounds 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.5
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 1
-    },
-    {
      "player": "Devin Booker",
      "player_short": "D. Booker",
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -4943,8 +3951,10 @@
      "team": "LAC",
      "position": "PG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -4988,29 +3998,6 @@
    "listed": true,
    "cards": [
     {
-     "player": "Marcus Smart",
-     "player_short": "M. Smart",
-     "team": "HOU",
-     "position": "PG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Assists 1st 3 Mins",
-     "dk_market": "Assists 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.3
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 1
-    },
-    {
      "player": "Ja Morant",
      "player_short": "Ja Morant",
      "team": "POR",
@@ -5018,29 +4005,6 @@
      "game": "MIN @ POR",
      "start": "2026-12-02T04:10:00.0000000+00:00",
      "status_tags": [],
-     "market": "Assists 1st 3 Mins",
-     "dk_market": "Assists 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 0.9
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 1
-    },
-    {
-     "player": "Immanuel Quickley",
-     "player_short": "I. Quickley",
-     "team": "TOR",
-     "position": "SG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -5081,8 +4045,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -5123,8 +4089,10 @@
      "team": "LAC",
      "position": "PG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -5160,52 +4128,6 @@
      "alt_lines": 1
     },
     {
-     "player": "Kevin Durant",
-     "player_short": "K. Durant",
-     "team": "HOU",
-     "position": "SF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Assists 1st 3 Mins",
-     "dk_market": "Assists 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.5
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Amen Thompson",
-     "player_short": "A. Thompson",
-     "team": "HOU",
-     "position": "PG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Assists 1st 3 Mins",
-     "dk_market": "Assists 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.4
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 1
-    },
-    {
      "player": "Terrence Shannon Jr.",
      "player_short": "T. Shannon Jr.",
      "team": "MIN",
@@ -5232,7 +4154,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -5243,52 +4165,6 @@
       {
        "side": "More",
        "multiplier": 1.1
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 1
-    },
-    {
-     "player": "Scottie Barnes",
-     "player_short": "S. Barnes",
-     "team": "TOR",
-     "position": "SF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Assists 1st 3 Mins",
-     "dk_market": "Assists 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.1
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 1
-    },
-    {
-     "player": "Alperen Sengun",
-     "player_short": "A. Sengun",
-     "team": "HOU",
-     "position": "C",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Assists 1st 3 Mins",
-     "dk_market": "Assists 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 0.9
       }
      ],
      "paused": false,
@@ -5317,35 +4193,12 @@
      "alt_lines": 0
     },
     {
-     "player": "Jabari Smith Jr.",
-     "player_short": "J. Smith Jr.",
-     "team": "HOU",
-     "position": "PF",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Assists 1st 3 Mins",
-     "dk_market": "Assists 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 2.5
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Oso Ighodaro",
      "player_short": "O. Ighodaro",
      "team": "PHX",
      "position": "C",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -5389,8 +4242,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -5460,7 +4315,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 2.5
+       "multiplier": 2.4
       }
      ],
      "paused": false,
@@ -5473,7 +4328,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -5496,7 +4351,7 @@
      "team": "PHX",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -5507,29 +4362,6 @@
       {
        "side": "More",
        "multiplier": 1.7
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Jakob Poeltl",
-     "player_short": "J. Poeltl",
-     "team": "TOR",
-     "position": "C",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Assists 1st 3 Mins",
-     "dk_market": "Assists 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 2.1
       }
      ],
      "paused": false,
@@ -5550,7 +4382,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 3.1
+       "multiplier": 3.0
       }
      ],
      "paused": false,
@@ -5605,8 +4437,10 @@
      "team": "LAC",
      "position": "SF",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -5684,36 +4518,15 @@
      "alt_lines": 0
     },
     {
-     "player": "Ja'Kobe Walter",
-     "player_short": "J. Walter",
-     "team": "TOR",
-     "position": "SG",
-     "game": "TOR @ HOU",
-     "start": "2026-12-02T01:40:00.0000000+00:00",
-     "status_tags": [
-      null
-     ],
-     "market": "Assists 1st 3 Mins",
-     "dk_market": "Assists 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 2.4
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Brook Lopez",
      "player_short": "B. Lopez",
      "team": "LAC",
      "position": "C",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-02T02:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -5754,7 +4567,7 @@
      "team": "PHX",
      "position": "SG",
      "game": "LAC @ PHX",
-     "start": "2026-12-02T02:10:00.0000000+00:00",
+     "start": "2026-12-02T02:15:00.0000000+00:00",
      "status_tags": [
       null
      ],
@@ -5856,48 +4669,6 @@
  "notes": [],
  "summary": {
   "1st Point": {
-   "cards": 36,
-   "open": 36,
-   "paused": 0,
-   "locked": 0,
-   "sides_offered": [
-    "Yes"
-   ],
-   "cards_with_less": 0,
-   "multiplier_min": 2.6,
-   "multiplier_max": 6.5,
-   "games": 4,
-   "lines": []
-  },
-  "Team 1st FG": {
-   "cards": 35,
-   "open": 35,
-   "paused": 0,
-   "locked": 0,
-   "sides_offered": [
-    "Yes"
-   ],
-   "cards_with_less": 0,
-   "multiplier_min": 1.5,
-   "multiplier_max": 3.5,
-   "games": 4,
-   "lines": []
-  },
-  "1st Three": {
-   "cards": 32,
-   "open": 32,
-   "paused": 0,
-   "locked": 0,
-   "sides_offered": [
-    "Yes"
-   ],
-   "cards_with_less": 0,
-   "multiplier_min": 2.5,
-   "multiplier_max": 13.1,
-   "games": 4,
-   "lines": []
-  },
-  "Team 1st Three": {
    "cards": 27,
    "open": 27,
    "paused": 0,
@@ -5906,9 +4677,51 @@
     "Yes"
    ],
    "cards_with_less": 0,
+   "multiplier_min": 2.6,
+   "multiplier_max": 6.5,
+   "games": 3,
+   "lines": []
+  },
+  "Team 1st FG": {
+   "cards": 27,
+   "open": 27,
+   "paused": 0,
+   "locked": 0,
+   "sides_offered": [
+    "Yes"
+   ],
+   "cards_with_less": 0,
+   "multiplier_min": 1.6,
+   "multiplier_max": 3.5,
+   "games": 3,
+   "lines": []
+  },
+  "1st Three": {
+   "cards": 24,
+   "open": 24,
+   "paused": 0,
+   "locked": 0,
+   "sides_offered": [
+    "Yes"
+   ],
+   "cards_with_less": 0,
+   "multiplier_min": 2.7,
+   "multiplier_max": 5.7,
+   "games": 3,
+   "lines": []
+  },
+  "Team 1st Three": {
+   "cards": 24,
+   "open": 24,
+   "paused": 0,
+   "locked": 0,
+   "sides_offered": [
+    "Yes"
+   ],
+   "cards_with_less": 0,
    "multiplier_min": 1.2,
    "multiplier_max": 3.0,
-   "games": 4,
+   "games": 3,
    "lines": []
   },
   "1st Dunk": {
@@ -5926,42 +4739,8 @@
    "lines": []
   },
   "Points 1st 3 Mins": {
-   "cards": 36,
-   "open": 36,
-   "paused": 0,
-   "locked": 0,
-   "sides_offered": [
-    "More"
-   ],
-   "cards_with_less": 0,
-   "multiplier_min": 0.7,
-   "multiplier_max": 1.8,
-   "games": 4,
-   "lines": [
-    0.5,
-    1.5
-   ]
-  },
-  "Rebounds 1st 3 Mins": {
-   "cards": 36,
-   "open": 36,
-   "paused": 0,
-   "locked": 0,
-   "sides_offered": [
-    "More"
-   ],
-   "cards_with_less": 0,
-   "multiplier_min": 0.7,
-   "multiplier_max": 1.8,
-   "games": 4,
-   "lines": [
-    0.5,
-    1.5
-   ]
-  },
-  "Assists 1st 3 Mins": {
-   "cards": 36,
-   "open": 36,
+   "cards": 27,
+   "open": 27,
    "paused": 0,
    "locked": 0,
    "sides_offered": [
@@ -5969,8 +4748,42 @@
    ],
    "cards_with_less": 0,
    "multiplier_min": 0.8,
-   "multiplier_max": 3.1,
-   "games": 4,
+   "multiplier_max": 1.9,
+   "games": 3,
+   "lines": [
+    0.5,
+    1.5
+   ]
+  },
+  "Rebounds 1st 3 Mins": {
+   "cards": 27,
+   "open": 27,
+   "paused": 0,
+   "locked": 0,
+   "sides_offered": [
+    "More"
+   ],
+   "cards_with_less": 0,
+   "multiplier_min": 0.7,
+   "multiplier_max": 1.8,
+   "games": 3,
+   "lines": [
+    0.5,
+    1.5
+   ]
+  },
+  "Assists 1st 3 Mins": {
+   "cards": 27,
+   "open": 27,
+   "paused": 0,
+   "locked": 0,
+   "sides_offered": [
+    "More"
+   ],
+   "cards_with_less": 0,
+   "multiplier_min": 0.8,
+   "multiplier_max": 3.0,
+   "games": 3,
    "lines": [
     0.5
    ]
