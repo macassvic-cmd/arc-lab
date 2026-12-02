@@ -148,3 +148,7 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-01,401910071,NY@CHI,2026-12-02T01:00:00Z,8,2026-12-02T00:52:00Z,2026-12-02T00:52:04Z,4,0,confirmed_already_logged,2026-12-02T00:46:03Z,the last confirmed row has the same ten
 2026-12-01,401910071,NY@CHI,2026-12-02T01:00:00Z,3,2026-12-02T00:57:00Z,2026-12-02T00:58:03Z,63,0,confirmed_already_logged,2026-12-02T00:46:03Z,the last confirmed row has the same ten
 2026-12-01,401910072,TOR@HOU,2026-12-02T01:30:00Z,22,2026-12-02T01:08:00Z,2026-12-02T01:08:03Z,3,0,confirmed_row_appended,2026-12-02T01:08:03Z,"HOU: out Steven Adams, in Marcus Smart; top pick Alperen Sengun"
+2026-12-01,401910072,TOR@HOU,2026-12-02T01:30:00Z,15,2026-12-02T01:15:00Z,2026-12-02T01:16:03Z,63,0,confirmed_already_logged,2026-12-02T01:08:03Z,the last confirmed row has the same ten
+2026-12-01,401910072,TOR@HOU,2026-12-02T01:30:00Z,8,2026-12-02T01:22:00Z,2026-12-02T01:22:04Z,4,0,confirmed_already_logged,2026-12-02T01:08:03Z,the last confirmed row has the same ten
+2026-12-01,401910072,TOR@HOU,2026-12-02T01:30:00Z,3,2026-12-02T01:27:00Z,2026-12-02T01:28:03Z,63,0,confirmed_already_logged,2026-12-02T01:08:03Z,the last confirmed row has the same ten
+2026-12-01,401910073,LAC@PHX,2026-12-02T02:00:00Z,22,2026-12-02T01:38:00Z,2026-12-02T01:38:03Z,3,0,confirmed_row_appended,2026-12-02T01:38:03Z,confirmed ten = the previous snapshot's ten; top pick Brandon Ingram
