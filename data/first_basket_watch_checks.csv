@@ -163,3 +163,5 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-01,401910074,MIN@POR,2026-12-02T04:00:00Z,15,2026-12-02T03:45:00Z,2026-12-02T03:46:03Z,63,0,confirmed_already_logged,2026-12-02T03:38:10Z,the last confirmed row has the same ten
 2026-12-01,401910074,MIN@POR,2026-12-02T04:00:00Z,8,2026-12-02T03:52:00Z,2026-12-02T03:52:03Z,3,0,confirmed_already_logged,2026-12-02T03:38:10Z,the last confirmed row has the same ten
 2026-12-01,401910074,MIN@POR,2026-12-02T04:00:00Z,3,2026-12-02T03:57:00Z,2026-12-02T03:58:03Z,63,0,confirmed_already_logged,2026-12-02T03:38:10Z,the last confirmed row has the same ten
+2026-12-02,401910076,MEM@DET,2026-12-03T00:00:00Z,22,2026-12-02T23:38:00Z,2026-12-02T23:38:18Z,18,0,confirmed_row_appended,2026-12-02T23:38:19Z,"DET: out Kevin Huerter, in Isaiah Joe; MEM: out Isaiah Stewart, in Zach Edey; top pick Ty Jerome"
+2026-12-02,401910077,DEN@PHI,2026-12-03T00:00:00Z,22,2026-12-02T23:38:00Z,2026-12-02T23:38:18Z,18,0,confirmed_row_appended,2026-12-02T23:38:25Z,"PHI: out Anfernee Simons, in Adem Bona; top pick Jamal Murray"
