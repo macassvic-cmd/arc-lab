@@ -145,3 +145,6 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-01,401910070,ATL@MIA,2026-12-02T00:30:00Z,3,2026-12-02T00:27:00Z,2026-12-02T00:28:03Z,63,0,confirmed_already_logged,2026-12-02T00:22:04Z,the last confirmed row has the same ten
 2026-12-01,401910071,NY@CHI,2026-12-02T01:00:00Z,22,2026-12-02T00:38:00Z,2026-12-02T00:38:03Z,3,0,not_confirmed,,"NY: 5 with a position, Confirmed/Expected; CHI: 5 with a position, Confirmed/Expected"
 2026-12-01,401910071,NY@CHI,2026-12-02T01:00:00Z,15,2026-12-02T00:45:00Z,2026-12-02T00:46:03Z,63,0,confirmed_row_appended,2026-12-02T00:46:03Z,confirmed ten = the previous snapshot's ten; top pick Jalen Brunson
+2026-12-01,401910071,NY@CHI,2026-12-02T01:00:00Z,8,2026-12-02T00:52:00Z,2026-12-02T00:52:04Z,4,0,confirmed_already_logged,2026-12-02T00:46:03Z,the last confirmed row has the same ten
+2026-12-01,401910071,NY@CHI,2026-12-02T01:00:00Z,3,2026-12-02T00:57:00Z,2026-12-02T00:58:03Z,63,0,confirmed_already_logged,2026-12-02T00:46:03Z,the last confirmed row has the same ten
+2026-12-01,401910072,TOR@HOU,2026-12-02T01:30:00Z,22,2026-12-02T01:08:00Z,2026-12-02T01:08:03Z,3,0,confirmed_row_appended,2026-12-02T01:08:03Z,"HOU: out Steven Adams, in Marcus Smart; top pick Alperen Sengun"
