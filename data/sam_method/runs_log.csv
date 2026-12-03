@@ -79,3 +79,7 @@ date,run_id,stat,off_schedule,decision_ts,capture_at,markets,tipped_excluded,sid
 2026-12-02,2026-12-02-REB,REB,0,2026-12-02T21:00:48Z,2026-12-02T21:00:41Z,552,0,1104,372,156,35,181,30,11,1,0,3,4,,sam_v1+guard_v1,live_published_p,10,0
 2026-12-02,2026-12-02-AST,AST,0,2026-12-02T21:00:48Z,2026-12-02T21:00:41Z,430,0,860,304,91,22,191,41,17,1,5,3,4,,sam_v1+guard_v1,live_published_p,10,0
 2026-12-02,2026-12-02-3PM,3PM,0,2026-12-02T21:00:48Z,2026-12-02T21:00:41Z,582,0,1164,432,158,24,250,45,23,7,3,3,3,,sam_v1+guard_v1,live_published_p,6,0
+2026-12-03,2026-12-03-PTS,PTS,0,2026-12-03T21:00:26Z,2026-12-03T21:00:24Z,161,0,322,148,12,12,124,34,16,1,1,3,4,,sam_v1+guard_v1,live_published_p,9,0
+2026-12-03,2026-12-03-REB,REB,0,2026-12-03T21:00:26Z,2026-12-03T21:00:24Z,164,0,328,95,42,5,48,9,8,0,0,0,0,"every candidate failed the outlier guard, eligibility, base rate or the tail flag",sam_v1+guard_v1,live_published_p,1,0
+2026-12-03,2026-12-03-AST,AST,0,2026-12-03T21:00:26Z,2026-12-03T21:00:24Z,136,0,272,100,24,4,72,21,12,1,0,3,3,,sam_v1+guard_v1,live_published_p,3,0
+2026-12-03,2026-12-03-3PM,3PM,0,2026-12-03T21:00:26Z,2026-12-03T21:00:24Z,200,0,400,157,60,14,83,10,6,0,0,3,4,,sam_v1+guard_v1,live_published_p,0,0
