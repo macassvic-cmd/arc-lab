@@ -187,3 +187,17 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-02,401910082,BKN@OKC,2026-12-03T01:00:00Z,15,2026-12-03T00:45:00Z,2026-12-03T00:46:03Z,63,0,confirmed_already_logged,2026-12-03T00:38:10Z,the last confirmed row has the same ten
 2026-12-02,401910085,IND@ATL,2026-12-03T01:00:00Z,15,2026-12-03T00:45:00Z,2026-12-03T00:46:03Z,63,0,confirmed_already_logged,2026-12-03T00:38:10Z,the last confirmed row has the same ten
 2026-12-02,401910088,TOR@SA,2026-12-03T01:00:00Z,15,2026-12-03T00:45:00Z,2026-12-03T00:46:03Z,63,0,confirmed_row_appended,2026-12-03T00:46:09Z,"TOR: out Jaden Bradley, in Jamison Battle; top pick Victor Wembanyama"
+2026-12-02,401910079,ORL@DAL,2026-12-03T01:00:00Z,8,2026-12-03T00:52:00Z,2026-12-03T00:52:03Z,3,0,confirmed_already_logged,2026-12-03T00:46:03Z,the last confirmed row has the same ten
+2026-12-02,401910080,NY@MIL,2026-12-03T01:00:00Z,8,2026-12-03T00:52:00Z,2026-12-03T00:52:03Z,3,0,confirmed_already_logged,2026-12-03T00:46:09Z,the last confirmed row has the same ten
+2026-12-02,401910081,LAL@NO,2026-12-03T01:00:00Z,8,2026-12-03T00:52:00Z,2026-12-03T00:52:03Z,3,0,confirmed_already_logged,2026-12-03T00:46:09Z,the last confirmed row has the same ten
+2026-12-02,401910082,BKN@OKC,2026-12-03T01:00:00Z,8,2026-12-03T00:52:00Z,2026-12-03T00:52:03Z,3,0,confirmed_already_logged,2026-12-03T00:38:10Z,the last confirmed row has the same ten
+2026-12-02,401910085,IND@ATL,2026-12-03T01:00:00Z,8,2026-12-03T00:52:00Z,2026-12-03T00:52:03Z,3,0,confirmed_already_logged,2026-12-03T00:38:10Z,the last confirmed row has the same ten
+2026-12-02,401910088,TOR@SA,2026-12-03T01:00:00Z,8,2026-12-03T00:52:00Z,2026-12-03T00:52:03Z,3,0,confirmed_already_logged,2026-12-03T00:46:09Z,the last confirmed row has the same ten
+2026-12-02,401910079,ORL@DAL,2026-12-03T01:00:00Z,3,2026-12-03T00:57:00Z,2026-12-03T00:58:03Z,63,0,confirmed_already_logged,2026-12-03T00:46:03Z,the last confirmed row has the same ten
+2026-12-02,401910080,NY@MIL,2026-12-03T01:00:00Z,3,2026-12-03T00:57:00Z,2026-12-03T00:58:03Z,63,0,confirmed_already_logged,2026-12-03T00:46:09Z,the last confirmed row has the same ten
+2026-12-02,401910081,LAL@NO,2026-12-03T01:00:00Z,3,2026-12-03T00:57:00Z,2026-12-03T00:58:03Z,63,0,confirmed_already_logged,2026-12-03T00:46:09Z,the last confirmed row has the same ten
+2026-12-02,401910082,BKN@OKC,2026-12-03T01:00:00Z,3,2026-12-03T00:57:00Z,2026-12-03T00:58:03Z,63,0,confirmed_already_logged,2026-12-03T00:38:10Z,the last confirmed row has the same ten
+2026-12-02,401910085,IND@ATL,2026-12-03T01:00:00Z,3,2026-12-03T00:57:00Z,2026-12-03T00:58:03Z,63,0,confirmed_already_logged,2026-12-03T00:38:10Z,the last confirmed row has the same ten
+2026-12-02,401910088,TOR@SA,2026-12-03T01:00:00Z,3,2026-12-03T00:57:00Z,2026-12-03T00:58:03Z,63,0,confirmed_already_logged,2026-12-03T00:46:09Z,the last confirmed row has the same ten
+2026-12-02,401910083,SAC@PHX,2026-12-03T02:00:00Z,22,2026-12-03T01:38:00Z,2026-12-03T01:38:05Z,5,0,not_confirmed,,"SAC: 5 with a position, Confirmed/Expected; PHX: 5 with a position, Confirmed/Expected"
+2026-12-02,401910083,SAC@PHX,2026-12-03T02:00:00Z,15,2026-12-03T01:45:00Z,2026-12-03T01:46:04Z,64,0,confirmed_row_appended,2026-12-03T01:46:04Z,"PHX: out Jalen Green, Oso Ighodaro, in Collin Gillespie, Khaman Maluach; SAC: out Maxime Raynaud, in Emanuel Sharp; top pick Miles Bridges"
