@@ -212,3 +212,8 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-03,401910086,WSH@MIA,2026-12-04T00:30:00Z,8,2026-12-04T00:22:00Z,2026-12-04T00:22:03Z,3,0,confirmed_already_logged,2026-12-04T00:08:22Z,the last confirmed row has the same ten
 2026-12-03,401910086,WSH@MIA,2026-12-04T00:30:00Z,3,2026-12-04T00:27:00Z,2026-12-04T00:28:03Z,63,0,confirmed_already_logged,2026-12-04T00:08:22Z,the last confirmed row has the same ten
 2026-12-03,401910087,CLE@CHI,2026-12-04T01:00:00Z,22,2026-12-04T00:38:00Z,2026-12-04T00:38:04Z,4,0,confirmed_row_appended,2026-12-04T00:38:04Z,confirmed ten = the previous snapshot's ten; top pick Peyton Watson
+2026-12-03,401910087,CLE@CHI,2026-12-04T01:00:00Z,15,2026-12-04T00:45:00Z,2026-12-04T00:46:04Z,64,0,confirmed_already_logged,2026-12-04T00:38:04Z,the last confirmed row has the same ten
+2026-12-03,401910087,CLE@CHI,2026-12-04T01:00:00Z,8,2026-12-04T00:52:00Z,2026-12-04T00:52:04Z,4,0,confirmed_already_logged,2026-12-04T00:38:04Z,the last confirmed row has the same ten
+2026-12-03,401910087,CLE@CHI,2026-12-04T01:00:00Z,3,2026-12-04T00:57:00Z,2026-12-04T00:58:04Z,64,0,confirmed_already_logged,2026-12-04T00:38:04Z,the last confirmed row has the same ten
+2026-12-03,401910089,UTAH@POR,2026-12-04T03:00:00Z,22,2026-12-04T02:38:00Z,2026-12-04T02:38:05Z,5,0,not_confirmed,,"UTAH: 5 with a position, Confirmed/Expected; POR: 5 with a position, Confirmed/Expected"
+2026-12-03,401910089,UTAH@POR,2026-12-04T03:00:00Z,15,2026-12-04T02:45:00Z,2026-12-04T02:46:05Z,65,0,confirmed_row_appended,2026-12-04T02:46:05Z,"POR: out Jrue Holiday, in Ja Morant; UTAH: out Jaxson Hayes, in Brice Sensabaugh; top pick Ace Bailey"
