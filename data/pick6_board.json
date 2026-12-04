@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-04T19:57:13Z",
+ "captured_at": "2026-12-04T20:27:33Z",
  "source": "pick6.draftkings.com, logged out, visible Chrome with its own profile",
  "category": "Quick Hits",
  "markets": {
@@ -2093,11 +2093,11 @@
      "status_tags": [],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
-     "line": 1.5,
+     "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 0.8
+       "multiplier": 0.7
       }
      ],
      "paused": false,
@@ -2249,7 +2249,7 @@
      ],
      "paused": false,
      "locked": false,
-     "alt_lines": 5
+     "alt_lines": 4
     },
     {
      "player": "LeBron James",
@@ -3480,7 +3480,7 @@
     "More"
    ],
    "cards_with_less": 0,
-   "multiplier_min": 0.8,
+   "multiplier_min": 0.7,
    "multiplier_max": 1.4,
    "games": 2,
    "lines": [
