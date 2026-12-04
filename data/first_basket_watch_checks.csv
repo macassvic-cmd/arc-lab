@@ -217,3 +217,5 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-03,401910087,CLE@CHI,2026-12-04T01:00:00Z,3,2026-12-04T00:57:00Z,2026-12-04T00:58:04Z,64,0,confirmed_already_logged,2026-12-04T00:38:04Z,the last confirmed row has the same ten
 2026-12-03,401910089,UTAH@POR,2026-12-04T03:00:00Z,22,2026-12-04T02:38:00Z,2026-12-04T02:38:05Z,5,0,not_confirmed,,"UTAH: 5 with a position, Confirmed/Expected; POR: 5 with a position, Confirmed/Expected"
 2026-12-03,401910089,UTAH@POR,2026-12-04T03:00:00Z,15,2026-12-04T02:45:00Z,2026-12-04T02:46:05Z,65,0,confirmed_row_appended,2026-12-04T02:46:05Z,"POR: out Jrue Holiday, in Ja Morant; UTAH: out Jaxson Hayes, in Brice Sensabaugh; top pick Ace Bailey"
+2026-12-03,401910089,UTAH@POR,2026-12-04T03:00:00Z,8,2026-12-04T02:52:00Z,2026-12-04T02:52:04Z,4,0,confirmed_already_logged,2026-12-04T02:46:37Z,the last confirmed row has the same ten
+2026-12-03,401910089,UTAH@POR,2026-12-04T03:00:00Z,3,2026-12-04T02:57:00Z,2026-12-04T02:58:03Z,63,0,confirmed_already_logged,2026-12-04T02:46:37Z,the last confirmed row has the same ten
