@@ -240,3 +240,8 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-06,401937096,PHX@HOU,2026-12-06T20:30:00Z,8,2026-12-06T20:22:00Z,2026-12-06T20:22:03Z,3,0,confirmed_already_logged,2026-12-06T20:08:17Z,the last confirmed row has the same ten
 2026-12-06,401937096,PHX@HOU,2026-12-06T20:30:00Z,3,2026-12-06T20:27:00Z,2026-12-06T20:28:03Z,63,0,confirmed_already_logged,2026-12-06T20:08:17Z,the last confirmed row has the same ten
 2026-12-06,401937097,MIL@UTAH,2026-12-06T22:00:00Z,22,2026-12-06T21:38:00Z,2026-12-06T21:38:09Z,9,0,confirmed_row_appended,2026-12-06T21:38:10Z,confirmed ten = the previous snapshot's ten; top pick Ace Bailey
+2026-12-06,401937097,MIL@UTAH,2026-12-06T22:00:00Z,15,2026-12-06T21:45:00Z,2026-12-06T21:46:03Z,63,0,confirmed_already_logged,2026-12-06T21:38:10Z,the last confirmed row has the same ten
+2026-12-06,401937097,MIL@UTAH,2026-12-06T22:00:00Z,8,2026-12-06T21:52:00Z,2026-12-06T21:52:06Z,6,0,confirmed_already_logged,2026-12-06T21:38:10Z,the last confirmed row has the same ten
+2026-12-06,401937097,MIL@UTAH,2026-12-06T22:00:00Z,3,2026-12-06T21:57:00Z,2026-12-06T21:58:03Z,63,0,confirmed_already_logged,2026-12-06T21:38:10Z,the last confirmed row has the same ten
+2026-12-06,401937098,ORL@CLE,2026-12-06T23:00:00Z,22,2026-12-06T22:38:00Z,2026-12-06T22:38:04Z,4,0,confirmed_row_appended,2026-12-06T22:38:04Z,"ORL: out Kevin Porter Jr., in Goga Bitadze; top pick Peyton Watson"
+2026-12-06,401937099,WSH@NY,2026-12-06T23:00:00Z,22,2026-12-06T22:38:00Z,2026-12-06T22:38:04Z,4,0,not_confirmed,,"WSH: 5 with a position, Confirmed; NY: 5 with a position, Confirmed/Expected"
