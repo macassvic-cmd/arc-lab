@@ -232,3 +232,6 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-05,401909452,BOS@DET,2026-12-06T00:30:00Z,8,2026-12-06T00:22:00Z,2026-12-06T00:22:03Z,3,0,confirmed_already_logged,2026-12-06T00:13:44Z,the last confirmed row has the same ten
 2026-12-05,401909452,BOS@DET,2026-12-06T00:30:00Z,3,2026-12-06T00:27:00Z,2026-12-06T00:28:03Z,63,0,confirmed_already_logged,2026-12-06T00:13:44Z,the last confirmed row has the same ten
 2026-12-05,401909453,MEM@POR,2026-12-06T03:00:00Z,22,2026-12-06T02:38:00Z,2026-12-06T02:38:05Z,5,0,confirmed_row_appended,2026-12-06T02:38:05Z,"POR: out Scoot Henderson, in Ja Morant; top pick Ty Jerome"
+2026-12-05,401909453,MEM@POR,2026-12-06T03:00:00Z,15,2026-12-06T02:45:00Z,2026-12-06T02:46:04Z,64,0,confirmed_already_logged,2026-12-06T02:38:05Z,the last confirmed row has the same ten
+2026-12-05,401909453,MEM@POR,2026-12-06T03:00:00Z,8,2026-12-06T02:52:00Z,2026-12-06T02:52:06Z,6,0,confirmed_already_logged,2026-12-06T02:47:15Z,the last confirmed row has the same ten
+2026-12-05,401909453,MEM@POR,2026-12-06T03:00:00Z,3,2026-12-06T02:57:00Z,2026-12-06T02:58:03Z,63,0,confirmed_already_logged,2026-12-06T02:47:15Z,the last confirmed row has the same ten
