@@ -236,3 +236,7 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-05,401909453,MEM@POR,2026-12-06T03:00:00Z,8,2026-12-06T02:52:00Z,2026-12-06T02:52:06Z,6,0,confirmed_already_logged,2026-12-06T02:47:15Z,the last confirmed row has the same ten
 2026-12-05,401909453,MEM@POR,2026-12-06T03:00:00Z,3,2026-12-06T02:57:00Z,2026-12-06T02:58:03Z,63,0,confirmed_already_logged,2026-12-06T02:47:15Z,the last confirmed row has the same ten
 2026-12-06,401937096,PHX@HOU,2026-12-06T20:30:00Z,22,2026-12-06T20:08:00Z,2026-12-06T20:08:17Z,17,0,confirmed_row_appended,2026-12-06T20:08:17Z,"PHX: out Oso Ighodaro, in Khaman Maluach; top pick Alperen Sengun"
+2026-12-06,401937096,PHX@HOU,2026-12-06T20:30:00Z,15,2026-12-06T20:15:00Z,2026-12-06T20:16:03Z,63,0,confirmed_already_logged,2026-12-06T20:08:17Z,the last confirmed row has the same ten
+2026-12-06,401937096,PHX@HOU,2026-12-06T20:30:00Z,8,2026-12-06T20:22:00Z,2026-12-06T20:22:03Z,3,0,confirmed_already_logged,2026-12-06T20:08:17Z,the last confirmed row has the same ten
+2026-12-06,401937096,PHX@HOU,2026-12-06T20:30:00Z,3,2026-12-06T20:27:00Z,2026-12-06T20:28:03Z,63,0,confirmed_already_logged,2026-12-06T20:08:17Z,the last confirmed row has the same ten
+2026-12-06,401937097,MIL@UTAH,2026-12-06T22:00:00Z,22,2026-12-06T21:38:00Z,2026-12-06T21:38:09Z,9,0,confirmed_row_appended,2026-12-06T21:38:10Z,confirmed ten = the previous snapshot's ten; top pick Ace Bailey
