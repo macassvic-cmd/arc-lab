@@ -245,3 +245,5 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-06,401937097,MIL@UTAH,2026-12-06T22:00:00Z,3,2026-12-06T21:57:00Z,2026-12-06T21:58:03Z,63,0,confirmed_already_logged,2026-12-06T21:38:10Z,the last confirmed row has the same ten
 2026-12-06,401937098,ORL@CLE,2026-12-06T23:00:00Z,22,2026-12-06T22:38:00Z,2026-12-06T22:38:04Z,4,0,confirmed_row_appended,2026-12-06T22:38:04Z,"ORL: out Kevin Porter Jr., in Goga Bitadze; top pick Peyton Watson"
 2026-12-06,401937099,WSH@NY,2026-12-06T23:00:00Z,22,2026-12-06T22:38:00Z,2026-12-06T22:38:04Z,4,0,not_confirmed,,"WSH: 5 with a position, Confirmed; NY: 5 with a position, Confirmed/Expected"
+2026-12-06,401937098,ORL@CLE,2026-12-06T23:00:00Z,15,2026-12-06T22:45:00Z,2026-12-06T22:46:04Z,64,0,confirmed_already_logged,2026-12-06T22:38:04Z,the last confirmed row has the same ten
+2026-12-06,401937099,WSH@NY,2026-12-06T23:00:00Z,15,2026-12-06T22:45:00Z,2026-12-06T22:46:04Z,64,0,confirmed_row_appended,2026-12-06T22:46:04Z,"NY: out Landry Shamet, in Mohamed Diawara; top pick Jalen Brunson"
