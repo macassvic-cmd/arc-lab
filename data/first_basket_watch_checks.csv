@@ -247,3 +247,9 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-06,401937099,WSH@NY,2026-12-06T23:00:00Z,22,2026-12-06T22:38:00Z,2026-12-06T22:38:04Z,4,0,not_confirmed,,"WSH: 5 with a position, Confirmed; NY: 5 with a position, Confirmed/Expected"
 2026-12-06,401937098,ORL@CLE,2026-12-06T23:00:00Z,15,2026-12-06T22:45:00Z,2026-12-06T22:46:04Z,64,0,confirmed_already_logged,2026-12-06T22:38:04Z,the last confirmed row has the same ten
 2026-12-06,401937099,WSH@NY,2026-12-06T23:00:00Z,15,2026-12-06T22:45:00Z,2026-12-06T22:46:04Z,64,0,confirmed_row_appended,2026-12-06T22:46:04Z,"NY: out Landry Shamet, in Mohamed Diawara; top pick Jalen Brunson"
+2026-12-06,401937098,ORL@CLE,2026-12-06T23:00:00Z,8,2026-12-06T22:52:00Z,2026-12-06T22:52:04Z,4,0,confirmed_already_logged,2026-12-06T22:38:04Z,the last confirmed row has the same ten
+2026-12-06,401937099,WSH@NY,2026-12-06T23:00:00Z,8,2026-12-06T22:52:00Z,2026-12-06T22:52:04Z,4,0,confirmed_already_logged,2026-12-06T22:46:04Z,the last confirmed row has the same ten
+2026-12-06,401937098,ORL@CLE,2026-12-06T23:00:00Z,3,2026-12-06T22:57:00Z,2026-12-06T22:58:04Z,64,0,confirmed_already_logged,2026-12-06T22:38:04Z,the last confirmed row has the same ten
+2026-12-06,401937099,WSH@NY,2026-12-06T23:00:00Z,3,2026-12-06T22:57:00Z,2026-12-06T22:58:04Z,64,0,confirmed_already_logged,2026-12-06T22:46:04Z,the last confirmed row has the same ten
+2026-12-06,401937100,LAC@MIN,2026-12-07T00:00:00Z,22,2026-12-06T23:38:00Z,2026-12-06T23:38:03Z,3,0,confirmed_row_appended,2026-12-06T23:38:03Z,"MIN: out Jaden McDaniels, in Trey Lyles; top pick Trey Lyles"
+2026-12-06,401937101,LAL@OKC,2026-12-07T00:00:00Z,22,2026-12-06T23:38:00Z,2026-12-06T23:38:03Z,3,0,confirmed_row_appended,2026-12-06T23:38:09Z,"OKC: out Aday Mara, in Alex Caruso; top pick Luka Doncic"
