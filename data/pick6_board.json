@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-08T23:22:49Z",
+ "captured_at": "2026-12-08T23:53:01Z",
  "source": "pick6.draftkings.com, logged out, visible Chrome with its own profile",
  "category": "Quick Hits",
  "markets": {
@@ -12,15 +12,17 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.5
+       "multiplier": 2.4
       }
      ],
      "paused": false,
@@ -33,8 +35,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -54,8 +58,10 @@
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -75,15 +81,17 @@
      "team": "ATL",
      "position": "PF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.8
+       "multiplier": 3.7
       }
      ],
      "paused": false,
@@ -96,15 +104,17 @@
      "team": "BOS",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 5
+       "multiplier": 5.2
       }
      ],
      "paused": false,
@@ -117,8 +127,10 @@
      "team": "ATL",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -138,8 +150,10 @@
      "team": "ATL",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -159,8 +173,10 @@
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -180,15 +196,17 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 5.7
+       "multiplier": 5.8
       }
      ],
      "paused": false,
@@ -201,15 +219,17 @@
      "team": "BOS",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.2
+       "multiplier": 3.3
       }
      ],
      "paused": false,
@@ -251,7 +271,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 5.4
+       "multiplier": 5.5
       }
      ],
      "paused": false,
@@ -414,13 +434,57 @@
    "listed": true,
    "cards": [
     {
+     "player": "Stephon Castle",
+     "player_short": "S. Castle",
+     "team": "SAS",
+     "position": "SG",
+     "game": "SAS @ MEM",
+     "start": "2026-12-09T02:40:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.5
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "De'Aaron Fox",
+     "player_short": "D. Fox",
+     "team": "SAS",
+     "position": "PG",
+     "game": "SAS @ MEM",
+     "start": "2026-12-09T02:40:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.2
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Dyson Daniels",
      "player_short": "D. Daniels",
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -440,8 +504,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -461,8 +527,10 @@
      "team": "ATL",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -503,8 +571,10 @@
      "team": "ATL",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -524,8 +594,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -533,6 +605,27 @@
       {
        "side": "Yes",
        "multiplier": 3.3
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Victor Wembanyama",
+     "player_short": "V. Wembanyama",
+     "team": "SAS",
+     "position": "PF",
+     "game": "SAS @ MEM",
+     "start": "2026-12-09T02:40:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 1.4
       }
      ],
      "paused": false,
@@ -566,8 +659,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -587,8 +682,10 @@
      "team": "BOS",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -608,8 +705,10 @@
      "team": "ATL",
      "position": "PF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -645,13 +744,36 @@
      "alt_lines": 0
     },
     {
+     "player": "Devin Vassell",
+     "player_short": "D. Vassell",
+     "team": "SAS",
+     "position": "SF",
+     "game": "SAS @ MEM",
+     "start": "2026-12-09T02:40:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.4
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Derrick White",
      "player_short": "D. White",
      "team": "BOS",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -666,13 +788,36 @@
      "alt_lines": 0
     },
     {
+     "player": "Dylan Harper",
+     "player_short": "D. Harper",
+     "team": "SAS",
+     "position": "PG",
+     "game": "SAS @ MEM",
+     "start": "2026-12-09T02:40:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.5
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Nickeil Alexander-Walker",
      "player_short": "N. Alexander-Walker",
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -721,8 +866,10 @@
      "team": "ATL",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -742,15 +889,17 @@
      "team": "ATL",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 8.3
+       "multiplier": 8.8
       }
      ],
      "paused": false,
@@ -763,15 +912,17 @@
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.4
+       "multiplier": 2.3
       }
      ],
      "paused": false,
@@ -784,15 +935,17 @@
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 9.8
+       "multiplier": 9.6
       }
      ],
      "paused": false,
@@ -805,8 +958,10 @@
      "team": "BOS",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -826,8 +981,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -847,15 +1004,17 @@
      "team": "ATL",
      "position": "PF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.3
+       "multiplier": 4.4
       }
      ],
      "paused": false,
@@ -868,8 +1027,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -889,15 +1050,17 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.4
+       "multiplier": 4.5
       }
      ],
      "paused": false,
@@ -939,7 +1102,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 5.4
+       "multiplier": 5.5
       }
      ],
      "paused": false,
@@ -1023,7 +1186,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.6
+       "multiplier": 4.7
       }
      ],
      "paused": false,
@@ -1086,7 +1249,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 21.9
+       "multiplier": 21.7
       }
      ],
      "paused": true,
@@ -1107,8 +1270,10 @@
      "team": "ATL",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -1128,8 +1293,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -1149,8 +1316,10 @@
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -1254,8 +1423,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -1275,8 +1446,10 @@
      "team": "BOS",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -1317,8 +1490,10 @@
      "team": "ATL",
      "position": "PF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -1338,8 +1513,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -1359,8 +1536,10 @@
      "team": "ATL",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -1380,8 +1559,10 @@
      "team": "BOS",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -1401,8 +1582,10 @@
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -1451,8 +1634,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Dunk",
      "dk_market": "1st Dunk Scorer",
      "line": null,
@@ -1514,8 +1699,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Dunk",
      "dk_market": "1st Dunk Scorer",
      "line": null,
@@ -1535,8 +1722,10 @@
      "team": "BOS",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Dunk",
      "dk_market": "1st Dunk Scorer",
      "line": null,
@@ -1556,8 +1745,10 @@
      "team": "ATL",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Dunk",
      "dk_market": "1st Dunk Scorer",
      "line": null,
@@ -1577,8 +1768,10 @@
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Dunk",
      "dk_market": "1st Dunk Scorer",
      "line": null,
@@ -1598,8 +1791,10 @@
      "team": "ATL",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Dunk",
      "dk_market": "1st Dunk Scorer",
      "line": null,
@@ -1661,8 +1856,10 @@
      "team": "ATL",
      "position": "PF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Dunk",
      "dk_market": "1st Dunk Scorer",
      "line": null,
@@ -1703,8 +1900,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Dunk",
      "dk_market": "1st Dunk Scorer",
      "line": null,
@@ -1753,8 +1952,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -1799,7 +2000,7 @@
      "status_tags": [],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
-     "line": 0.5,
+     "line": 1.5,
      "sides": [
       {
        "side": "More",
@@ -1955,7 +2156,7 @@
      ],
      "paused": false,
      "locked": false,
-     "alt_lines": 5
+     "alt_lines": 4
     },
     {
      "player": "Kingston Flemings",
@@ -1963,15 +2164,17 @@
      "team": "ATL",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.4
+       "multiplier": 1.3
       }
      ],
      "paused": false,
@@ -1984,15 +2187,17 @@
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.5
+       "multiplier": 1.4
       }
      ],
      "paused": false,
@@ -2005,8 +2210,10 @@
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -2026,8 +2233,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 1.5,
@@ -2047,8 +2256,10 @@
      "team": "ATL",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -2068,8 +2279,10 @@
      "team": "ATL",
      "position": "PF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 1.5,
@@ -2089,15 +2302,17 @@
      "team": "BOS",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.1
+       "multiplier": 1.2
       }
      ],
      "paused": false,
@@ -2110,11 +2325,13 @@
      "team": "BOS",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
-     "line": 1.5,
+     "line": 0.5,
      "sides": [
       {
        "side": "More",
@@ -2131,8 +2348,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -2160,8 +2379,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -2181,8 +2402,10 @@
      "team": "ATL",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -2202,8 +2425,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -2223,8 +2448,10 @@
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -2244,8 +2471,10 @@
      "team": "ATL",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -2265,8 +2494,10 @@
      "team": "BOS",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -2475,8 +2706,10 @@
      "team": "BOS",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -2496,8 +2729,10 @@
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -2517,8 +2752,10 @@
      "team": "ATL",
      "position": "PF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -2538,8 +2775,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -2567,8 +2806,10 @@
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -2588,8 +2829,10 @@
      "team": "ATL",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -2609,15 +2852,17 @@
      "team": "ATL",
      "position": "SG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 2.1
+       "multiplier": 2.0
       }
      ],
      "paused": false,
@@ -2630,8 +2875,10 @@
      "team": "ATL",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -2651,8 +2898,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -2672,15 +2921,17 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 3.3
+       "multiplier": 3.5
       }
      ],
      "paused": false,
@@ -2693,15 +2944,17 @@
      "team": "BOS",
      "position": "C",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 2.0
+       "multiplier": 1.9
       }
      ],
      "paused": false,
@@ -2903,8 +3156,10 @@
      "team": "ATL",
      "position": "PF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -2924,8 +3179,10 @@
      "team": "BOS",
      "position": "SF",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -2945,8 +3202,10 @@
      "team": "BOS",
      "position": "PG",
      "game": "BOS @ ATL",
-     "start": "2026-12-09T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-09T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -3059,15 +3318,15 @@
    "lines": []
   },
   "Team 1st FG": {
-   "cards": 14,
-   "open": 14,
+   "cards": 19,
+   "open": 19,
    "paused": 0,
    "locked": 0,
    "sides_offered": [
     "Yes"
    ],
    "cards_with_less": 0,
-   "multiplier_min": 1.6,
+   "multiplier_min": 1.4,
    "multiplier_max": 3.3,
    "games": 2,
    "lines": []
@@ -3081,8 +3340,8 @@
     "Yes"
    ],
    "cards_with_less": 0,
-   "multiplier_min": 2.4,
-   "multiplier_max": 9.8,
+   "multiplier_min": 2.3,
+   "multiplier_max": 9.6,
    "games": 2,
    "lines": []
   },
@@ -3158,7 +3417,7 @@
    ],
    "cards_with_less": 0,
    "multiplier_min": 0.9,
-   "multiplier_max": 3.3,
+   "multiplier_max": 3.5,
    "games": 2,
    "lines": [
     0.5
