@@ -264,3 +264,7 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-06,401937102,SAC@DEN,2026-12-07T02:00:00Z,8,2026-12-07T01:52:00Z,2026-12-07T01:52:04Z,4,0,confirmed_already_logged,2026-12-07T01:38:04Z,the last confirmed row has the same ten
 2026-12-06,401937102,SAC@DEN,2026-12-07T02:00:00Z,3,2026-12-07T01:57:00Z,2026-12-07T01:58:03Z,63,0,confirmed_already_logged,2026-12-07T01:38:04Z,the last confirmed row has the same ten
 2026-12-07,401937103,MIA@IND,2026-12-08T00:00:00Z,22,2026-12-07T23:38:00Z,2026-12-07T23:45:54Z,474,1,confirmed_row_appended,2026-12-07T23:45:55Z,confirmed ten = the previous snapshot's ten; top pick Bam Adebayo
+2026-12-07,401937103,MIA@IND,2026-12-08T00:00:00Z,15,2026-12-07T23:45:00Z,2026-12-07T23:51:47Z,407,1,confirmed_already_logged,2026-12-07T23:45:55Z,the last confirmed row has the same ten
+2026-12-07,401937103,MIA@IND,2026-12-08T00:00:00Z,8,2026-12-07T23:52:00Z,2026-12-07T23:52:03Z,3,0,confirmed_already_logged,2026-12-07T23:45:55Z,the last confirmed row has the same ten
+2026-12-07,401937103,MIA@IND,2026-12-08T00:00:00Z,3,2026-12-07T23:57:00Z,2026-12-07T23:58:03Z,63,0,confirmed_already_logged,2026-12-07T23:45:55Z,the last confirmed row has the same ten
+2026-12-07,401937104,CHA@TOR,2026-12-08T00:30:00Z,22,2026-12-08T00:08:00Z,2026-12-08T00:08:03Z,3,0,confirmed_row_appended,2026-12-08T00:08:03Z,"CHA: out Dennis Schroder, in Grayson Allen; top pick Ja'Kobe Walter"
