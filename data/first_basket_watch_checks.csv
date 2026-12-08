@@ -275,3 +275,7 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-07,401937106,GS@NO,2026-12-08T01:00:00Z,22,2026-12-08T00:38:00Z,2026-12-08T00:38:03Z,3,0,not_confirmed,,"GS: 5 with a position, Confirmed/Expected; NO: 5 with a position, Confirmed/Expected"
 2026-12-07,401937105,BKN@CHI,2026-12-08T01:00:00Z,15,2026-12-08T00:45:00Z,2026-12-08T00:46:04Z,64,0,confirmed_already_logged,2026-12-08T00:38:03Z,the last confirmed row has the same ten
 2026-12-07,401937106,GS@NO,2026-12-08T01:00:00Z,15,2026-12-08T00:45:00Z,2026-12-08T00:46:04Z,64,0,confirmed_row_appended,2026-12-08T00:46:04Z,"GS: out Charles Bassey, De'Anthony Melton, in Gui Santos, Stephen Curry; NO: out Jalen Green, in Yves Missi; top pick Jeremiah Fears"
+2026-12-07,401937105,BKN@CHI,2026-12-08T01:00:00Z,8,2026-12-08T00:52:00Z,2026-12-08T00:52:04Z,4,0,confirmed_already_logged,2026-12-08T00:38:03Z,the last confirmed row has the same ten
+2026-12-07,401937106,GS@NO,2026-12-08T01:00:00Z,8,2026-12-08T00:52:00Z,2026-12-08T00:52:04Z,4,0,confirmed_already_logged,2026-12-08T00:46:04Z,the last confirmed row has the same ten
+2026-12-07,401937105,BKN@CHI,2026-12-08T01:00:00Z,3,2026-12-08T00:57:00Z,2026-12-08T00:58:03Z,63,0,confirmed_already_logged,2026-12-08T00:38:03Z,the last confirmed row has the same ten
+2026-12-07,401937106,GS@NO,2026-12-08T01:00:00Z,3,2026-12-08T00:57:00Z,2026-12-08T00:58:03Z,63,0,confirmed_already_logged,2026-12-08T00:46:04Z,the last confirmed row has the same ten
