@@ -1,40 +1,40 @@
 player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,override,pos
 4871144,Alperen Sengun,C,93,3102,6.92,9.64,2.09,1.1,False,C,,C
-4066261,Bam Adebayo,C,94,3066,3.65,10.72,5.48,0.74,False,C,,C
+4066261,Bam Adebayo,C,95,3100,3.62,10.61,5.43,0.74,False,C,,C
 3112335,Nikola Jokic,C,86,3040,10.48,12.69,4.51,0.84,False,C,,C
 3136195,Karl-Anthony Towns,C,97,3036,3.74,13.98,4.97,0.68,False,C,,C
 3032976,Rudy Gobert,C,98,3030,2.02,13.0,0.11,1.72,False,C,,C
 4277847,Wendell Carter Jr.,C,99,2968,2.28,9.22,3.4,0.8,False,C,,C
 5105565,Donovan Clingan,C,100,2721,2.78,15.2,4.04,2.38,False,C,,C
-4396971,Naz Reid,C,97,2648,2.96,8.63,7.97,1.21,False,C,,C
+4396971,Naz Reid,C,98,2688,2.93,8.69,7.9,1.21,False,C,,C
 5104157,Victor Wembanyama,F,87,2580,3.75,14.11,6.95,3.92,False,C,,C
-4869780,Derik Queen,C,104,2535,4.89,10.49,1.7,1.38,False,C,,C
+4869780,Derik Queen,C,105,2550,4.88,10.49,1.71,1.38,False,C,,C
 4432158,Evan Mobley,C,77,2464,4.05,9.85,3.75,1.86,False,C,,C
 4397424,Neemias Queta,C,98,2442,2.46,11.78,0.25,1.81,False,C,,C
 3133628,Myles Turner,C,90,2407,2.26,7.46,7.0,2.36,False,C,,C
 4278129,Deandre Ayton,C,94,2234,1.18,10.62,0.0,1.22,False,C,,C
 5105623,Kel'el Ware,C,101,2215,1.38,14.22,4.84,1.85,False,C,,C
 3448,Brook Lopez,C,97,2169,2.26,6.52,6.77,1.76,False,C,,C
-4278067,Nic Claxton,C,80,2148,4.47,8.8,0.32,1.49,False,C,,C
+4278067,Nic Claxton,C,81,2166,4.44,8.78,0.32,1.48,False,C,,C
 4066328,Jarrett Allen,C,76,2088,2.36,11.22,0.26,1.26,False,C,,C
 4433255,Chet Holmgren,C,72,2088,2.05,11.07,4.29,2.41,False,C,,C
 6478,Nikola Vucevic,C,82,2047,4.1,10.53,5.42,0.83,False,C,,C
 4433621,Jalen Duren,C,72,2016,2.54,13.43,0.0,1.09,False,C,,C
 4898371,Maxime Raynaud,C,76,1994,1.93,10.11,1.34,0.7,False,C,,C
-4065731,Jay Huff,C,99,1984,2.4,6.73,7.68,2.96,False,C,,C
+4065731,Jay Huff,C,100,1987,2.41,6.76,7.66,2.95,False,C,,C
+4017837,Ivica Zubac,C,66,1899,2.67,13.0,0.0,0.97,False,C,,C
 5160992,Alex Sarr,C,70,1882,3.12,9.43,4.23,2.28,False,C,,C
-4017837,Ivica Zubac,C,65,1875,2.63,12.94,0.0,0.96,False,C,,C
-4576060,Ryan Kalkbrenner,C,88,1821,1.58,9.35,0.1,2.39,False,C,,C
+4576060,Ryan Kalkbrenner,C,89,1832,1.61,9.33,0.1,2.42,False,C,,C
 3064560,Luke Kornet,C,93,1812,3.12,10.15,0.0,1.53,False,C,,C
 4222252,Isaiah Hartenstein,C,70,1750,5.12,14.36,0.21,0.95,False,C,,C
 3059318,Joel Embiid,C,55,1743,4.73,9.23,4.34,1.34,False,C,,C
+4432194,Day'Ron Sharpe,C,84,1706,4.96,12.18,1.27,1.12,False,C,,C
 4278049,Daniel Gafford,F,77,1702,2.22,10.64,0.11,2.16,False,C,,C
 4397077,Jaxson Hayes,C,86,1683,1.97,8.71,0.09,1.58,False,C,,C
-4432194,Day'Ron Sharpe,C,83,1678,4.93,12.19,1.29,1.09,False,C,,C
+3134908,Jakob Poeltl,C,66,1667,2.87,10.21,0.0,1.1,False,C,,C
 3146557,Jock Landale,C,78,1652,2.83,9.39,4.69,0.89,False,C,,C
 4432810,Isaiah Stewart,C,76,1650,1.75,7.9,3.62,2.42,False,C,,C
-3134908,Jakob Poeltl,C,65,1633,2.89,10.21,0.0,1.06,False,C,,C
-5061589,Yves Missi,C,77,1536,2.32,11.27,0.02,2.7,False,C,,C
+5061589,Yves Missi,C,78,1549,2.3,11.3,0.02,2.67,False,C,,C
 4351852,Mitchell Robinson,C,78,1499,1.61,15.2,0.0,2.07,False,C,,C
 6585,Andre Drummond,C,82,1494,2.36,16.17,2.29,1.47,False,C,,C
 5105637,Adem Bona,C,87,1472,1.08,9.32,0.24,2.45,False,C,,C
@@ -43,7 +43,7 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 4277951,Luka Garza,C,92,1399,2.37,8.75,4.53,0.9,False,C,,C
 4593016,Quinten Post,C,82,1322,2.7,8.22,8.41,1.01,False,C,,C
 4066211,Robert Williams III,C,76,1291,2.15,14.61,0.67,2.93,False,C,,C
-3213,Al Horford,C,63,1274,4.3,8.25,7.43,1.95,False,C,,C
+3213,Al Horford,C,64,1281,4.27,8.29,7.42,2.0,False,C,,C
 4348700,Goga Bitadze,C,83,1272,2.8,11.66,0.31,2.29,False,C,,C
 3102530,Jusuf Nurkic,C,46,1184,7.24,14.08,2.43,0.67,False,C,,C
 4433174,Dylan Cardwell,C,59,1121,2.38,12.97,0.16,2.54,False,C,,C
@@ -56,16 +56,16 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 5203685,Khaman Maluach,C,68,829,1.09,11.59,1.26,2.34,False,C,,C
 3102531,Kristaps Porzingis,C,32,770,3.79,7.81,7.48,1.78,False,C,,C
 5279133,Joan Beringer,F,64,746,1.3,11.82,0.0,2.99,False,C,,C
+4278076,Nick Richards,C,55,721,0.85,12.33,0.95,1.65,False,C,,C
 3150844,Moritz Wagner,C,53,717,2.61,8.44,5.12,0.15,False,C,,C
-4278076,Nick Richards,C,54,717,0.85,12.3,0.95,1.61,False,C,,C
 4600663,Zach Edey,C,29,645,1.51,13.73,0.33,2.23,False,C,,C
 4592435,Branden Carlson,C,58,621,1.91,9.1,5.91,1.91,False,C,,C
 4701208,Moussa Cisse,C,49,575,0.63,14.02,0.0,2.94,False,C,,C
 4065673,Tony Bradley,C,49,537,1.61,9.79,0.27,0.54,False,C,,C
 4432827,Oscar Tshiebwe,C,39,531,2.78,14.58,0.0,0.61,False,C,,C
 4871141,Ariel Hukporti,C,54,504,2.07,11.36,0.29,1.86,False,C,,C
+4397886,Charles Bassey,C,33,495,1.82,13.82,0.22,2.11,False,C,,C
 5108024,Yanic Konan Niederhauser,C,45,488,1.03,9.66,0.52,2.51,False,C,,C
-4397886,Charles Bassey,C,32,477,1.81,13.51,0.23,2.11,False,C,,C
 5174983,Aday Mara,C,18,406,2.93,11.97,0.09,2.57,False,C,,C
 5217746,Yang Hansen,C,54,394,2.83,8.31,4.75,1.01,False,C,,C
 4277919,Mo Bamba,C,21,374,1.64,12.22,1.25,2.79,False,C,,C
@@ -98,32 +98,32 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 4997530,Khalifa Diop,C,2,4,0.0,9.0,0.0,0.0,True,C,,C
 4684682,Jonas Aidoo,C,1,1,0.0,36.0,0.0,0.0,True,C,,C
 5106261,Ernest Udeh Jr.,C,1,1,0.0,36.0,0.0,0.0,True,C,,C
-4433134,Scottie Barnes,F,95,3205,6.2,7.85,3.13,1.51,False,PF,,PF
+4433134,Scottie Barnes,F,96,3244,6.2,7.83,3.13,1.49,False,PF,,PF
 4701230,Jalen Johnson,F,91,3183,7.8,10.38,4.72,0.46,False,PF,,PF
 4431680,Onyeka Okongwu,F,96,2978,3.42,8.89,6.06,1.21,False,PF,,PF
 4683021,Deni Avdija,F,87,2886,7.1,7.53,6.36,0.64,False,PF,,PF
 4432573,Paolo Banchero,F,74,2566,5.44,8.66,3.94,0.56,False,PF,,PF
-4395628,Zion Williamson,F,82,2503,3.73,6.73,0.32,0.7,False,PF,,PF
+4395628,Zion Williamson,F,83,2535,3.72,6.77,0.37,0.71,False,PF,,PF
 4395723,Keldon Johnson,F,107,2492,2.38,8.25,4.62,0.17,False,PF,,PF
-4433249,Moussa Diabate,F,90,2419,2.71,12.1,0.03,1.31,False,PF,,PF
-4278104,Michael Porter Jr.,F,72,2361,2.99,7.68,9.96,0.29,False,PF,,PF
+4433249,Moussa Diabate,F,91,2450,2.7,12.11,0.03,1.31,False,PF,,PF
+4278104,Michael Porter Jr.,F,73,2393,2.96,7.67,9.94,0.29,False,PF,,PF
 4278078,P.J. Washington,F,76,2350,1.88,8.12,5.55,1.18,False,PF,,PF
-5106060,Jarace Walker,F,95,2291,3.54,7.5,6.49,0.53,False,PF,,PF
+5106060,Jarace Walker,F,96,2299,3.52,7.52,6.47,0.53,False,PF,,PF
 4601023,Oso Ighodaro,F,102,2283,3.94,8.15,0.02,1.1,False,PF,,PF
 4903027,Cedric Coward,F,85,2267,3.91,8.7,6.42,0.6,False,PF,,PF
 4278580,Sandro Mamukelashvili,F,103,2246,2.98,7.92,6.11,0.87,False,PF,,PF
 4431679,Precious Achiuwa,F,92,2188,2.02,9.79,1.89,1.05,False,PF,,PF
 4433192,Tari Eason,F,83,2096,2.2,8.76,5.74,0.82,False,PF,,PF
-3064482,Bobby Portis,F,88,2014,2.36,9.74,6.79,0.34,False,PF,,PF
+3064482,Bobby Portis,F,89,2031,2.34,9.77,6.77,0.35,False,PF,,PF
 4684793,Kyle Filipowski,F,94,1986,3.92,11.13,4.57,0.74,False,PF,,PF
 4683771,Ronald Holland II,F,97,1851,2.49,7.51,4.69,0.74,False,PF,,PF
 4870562,Dominick Barlow,F,77,1801,1.8,7.52,1.68,1.22,False,PF,,PF
+5093267,Collin Murray-Boyles,F,76,1690,2.9,8.12,1.77,1.58,False,PF,,PF
 3032977,Giannis Antetokounmpo,F,56,1688,6.33,12.99,1.83,1.0,False,PF,,PF
 4888725,Ryan Dunn,F,92,1686,2.69,8.09,4.38,0.85,False,PF,,PF
-5093267,Collin Murray-Boyles,F,75,1676,2.88,8.1,1.74,1.55,False,PF,,PF
+5107173,Danny Wolf,F,74,1590,3.67,8.42,6.38,0.86,False,PF,,PF
+4397189,Jalen Smith,F,72,1578,2.51,11.32,7.39,1.37,False,PF,,PF
 4433247,Jonathan Kuminga,F,59,1565,3.38,7.59,4.51,0.6,False,PF,,PF
-5107173,Danny Wolf,F,73,1564,3.64,8.33,6.31,0.87,False,PF,,PF
-4397189,Jalen Smith,F,71,1560,2.52,11.33,7.36,1.36,False,PF,,PF
 4277848,Marvin Bagley III,F,81,1460,2.32,10.92,1.6,1.31,False,PF,,PF
 4432907,Justin Champagnie,F,72,1451,2.21,10.27,4.29,1.12,False,PF,,PF
 4432823,Jaylin Williams,F,74,1433,4.3,9.77,7.18,1.08,False,PF,,PF
@@ -136,23 +136,23 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 3155942,Domantas Sabonis,F,40,1244,5.41,14.24,1.22,0.17,False,PF,,PF
 4997538,Karlo Matkovic,F,82,1230,1.9,8.72,4.21,1.84,False,PF,,PF
 4712863,Mouhamed Gueye,F,77,1178,2.11,8.4,3.97,1.19,False,PF,,PF
+4431675,Trendon Watford,F,64,1071,4.94,7.36,2.05,0.94,False,PF,,PF
 4432446,Jabari Walker,F,84,1068,1.75,9.57,4.48,0.47,False,PF,,PF
-4431675,Trendon Watford,F,63,1053,4.96,7.32,2.05,0.92,False,PF,,PF
 4017844,Guerschon Yabusele,F,67,1004,2.26,8.39,7.03,0.57,False,PF,,PF
+5044385,Leonard Miller,F,60,910,2.18,8.9,5.18,0.91,False,PF,,PF
 2531367,Dwight Powell,F,62,906,2.7,10.21,0.28,0.83,False,PF,,PF
-5044385,Leonard Miller,F,59,898,2.16,8.94,5.21,0.88,False,PF,,PF
-5211176,Tidjane Salaun,F,55,814,1.37,9.07,5.75,0.57,False,PF,,PF
-4278355,Obi Toppin,F,43,806,3.71,8.0,8.4,0.18,False,PF,,PF
+4278355,Obi Toppin,F,44,830,3.64,8.02,8.37,0.22,False,PF,,PF
+5211176,Tidjane Salaun,F,56,819,1.36,9.1,5.71,0.57,False,PF,,PF
 5214637,Noah Penda,F,58,761,3.31,8.85,4.4,0.85,False,PF,,PF
-5175737,Yaxel Lendeborg,F,21,672,4.02,8.36,6.05,0.86,False,PF,,PF
+5175737,Yaxel Lendeborg,F,22,698,4.07,8.51,5.88,0.83,False,PF,,PF
 4997537,Tristan Vukcevic,F,49,670,2.96,7.9,7.74,1.77,False,PF,,PF
 5142718,AJ Dybantsa,F,19,654,3.19,7.87,3.96,0.44,False,PF,,PF
 4431690,Zeke Nnaji,F,57,645,1.67,7.76,3.07,1.34,False,PF,,PF
 4431684,Trayce Jackson-Davis,F,67,630,2.69,10.74,0.06,1.77,False,PF,,PF
 3449,Kevin Love,F,37,610,3.95,12.69,8.38,0.53,False,PF,,PF
-4398207,Jalen Slawson,F,32,587,3.8,7.73,3.8,1.84,False,PF,,PF
+4398207,Jalen Slawson,F,33,591,3.78,7.74,3.78,1.89,False,PF,,PF
 5174655,Chaney Johnson,F,32,583,3.03,7.16,3.46,0.99,False,PF,,PF
-4431772,Myron Gardner,F,59,563,3.45,9.53,5.69,0.77,False,PF,,PF
+4431772,Myron Gardner,F,60,578,3.36,9.53,5.79,0.81,False,PF,,PF
 3914285,Drew Eubanks,F,42,554,1.23,8.25,0.45,1.69,False,PF,,PF
 4065654,Jonathan Isaac,F,50,520,1.52,9.14,2.63,2.15,False,PF,,PF
 5041935,Cameron Boozer,F,16,492,6.22,10.76,6.51,0.88,False,PF,,PF
@@ -168,11 +168,11 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 4432813,Jeremiah Robinson-Earl,F,22,362,1.49,10.24,4.08,0.1,False,PF,,PF
 3155535,Kevon Looney,F,27,358,3.52,13.68,1.31,1.01,False,PF,,PF
 4698719,Trevon Brazile,F,21,357,0.5,9.58,3.63,1.21,False,PF,,PF
+4066650,Zach Collins,F,24,344,3.24,9.1,4.4,0.94,False,PF,,PF
 4897449,Malevy Leons,F,36,342,2.53,6.95,2.11,1.26,False,PF,,PF
-4066650,Zach Collins,F,23,332,3.36,9.33,4.34,0.98,False,PF,,PF
 5107897,Jonathan Mogbo,F,43,322,3.24,8.83,0.78,1.12,False,PF,,PF
+5242496,Noa Essengue,F,23,288,1.62,8.0,5.88,0.5,False,PF,,PF
 4431786,Keshad Johnson,F,34,283,1.02,8.14,5.6,1.02,False,PF,,PF
-5242496,Noa Essengue,F,22,269,1.61,8.16,5.75,0.54,False,PF,,PF
 5106262,Zuby Ejiofor,F,16,222,3.73,8.59,3.73,0.65,False,PF,,PF
 5060631,Adou Thiero,F,33,209,2.76,6.89,0.86,1.03,False,PF,,PF
 4397882,Tolu Smith,F,27,198,2.73,13.45,0.0,1.82,False,PF,,PF
@@ -191,44 +191,44 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 4591725,Ryan Rollins,G,96,2939,6.23,5.35,6.96,0.47,False,PG,,PG
 3136193,Devin Booker,G,86,2914,6.18,3.82,6.23,0.3,False,PG,,PG
 4066259,De'Aaron Fox,G,94,2887,7.16,4.45,5.87,0.35,False,PG,,PG
+4395724,Immanuel Quickley,G,89,2854,6.96,4.44,7.82,0.08,False,PG,,PG
 4278585,Collin Gillespie,G,102,2834,5.77,5.11,9.07,0.23,False,PG,,PG
-4395724,Immanuel Quickley,G,88,2822,6.91,4.44,7.82,0.08,False,PG,,PG
+4278053,Davion Mitchell,G,92,2788,8.37,3.09,4.39,0.3,False,PG,,PG
 4845367,Stephon Castle,G,92,2781,8.6,6.46,5.06,0.38,False,PG,,PG
-4278053,Davion Mitchell,G,91,2754,8.37,3.1,4.41,0.3,False,PG,,PG
 4432166,Cade Cunningham,G,79,2696,10.14,5.76,6.12,0.89,False,PG,,PG
 3062679,Josh Hart,G,85,2592,5.58,8.57,4.57,0.32,False,PG,,PG
 4433627,Keyonte George,G,77,2574,6.69,4.07,7.19,0.27,False,PG,,PG
 4845374,Bub Carrington,G,101,2565,5.81,4.22,6.51,0.28,False,PG,,PG
 4432816,LaMelo Ball,G,91,2557,8.77,6.05,12.9,0.3,False,PG,,PG
-4395712,Andrew Nembhard,G,75,2375,8.69,3.05,5.99,0.18,False,PG,,PG
-4432241,Jamal Shead,G,103,2338,8.87,2.77,5.11,0.32,False,PG,,PG
+4395712,Andrew Nembhard,G,76,2402,8.68,3.04,5.97,0.18,False,PG,,PG
+4432241,Jamal Shead,G,104,2364,8.89,2.79,5.09,0.32,False,PG,,PG
 4871145,Josh Giddey,G,74,2304,10.58,8.97,5.59,0.62,False,PG,,PG
 4433083,Cam Spencer,G,96,2293,8.42,4.07,6.67,0.24,False,PG,,PG
+4395626,Tre Jones,G,87,2201,7.33,4.24,2.67,0.26,False,PG,,PG
 5037871,Dylan Harper,G,89,2181,5.78,5.58,4.19,0.43,False,PG,,PG
-4395626,Tre Jones,G,86,2177,7.31,4.2,2.66,0.26,False,PG,,PG
 3995,Jrue Holiday,G,75,2176,6.98,5.46,8.12,0.18,False,PG,,PG
 5107199,Daniss Jenkins,G,94,2142,6.29,4.13,5.24,0.29,False,PG,,PG
 4396907,Darius Garland,G,67,2052,7.88,2.68,7.91,0.23,False,PG,,PG
-3032979,Dennis Schroder,G,79,1964,7.04,4.07,4.82,0.22,False,PG,,PG
+3032979,Dennis Schroder,G,80,1980,7.0,4.07,4.82,0.22,False,PG,,PG
 4432165,Jalen Suggs,G,70,1943,6.87,5.34,7.78,0.83,False,PG,,PG
 3468,Russell Westbrook,G,64,1853,8.28,6.76,7.36,0.23,False,PG,,PG
 4683766,Isaiah Collier,G,76,1785,9.9,4.09,2.42,0.42,False,PG,,PG
 4896372,Walter Clayton Jr.,G,90,1775,6.98,3.87,6.29,0.43,False,PG,,PG
-4397040,Brandon Williams,G,80,1684,6.22,4.77,4.06,0.53,False,PG,,PG
+4397040,Brandon Williams,G,81,1699,6.19,4.75,4.05,0.55,False,PG,,PG
+4395651,Coby White,G,64,1587,5.74,4.67,9.48,0.23,False,PG,,PG
 4592492,Bones Hyland,G,94,1579,6.09,3.92,9.71,0.57,False,PG,,PG
 4277869,Jose Alvarado,G,85,1561,6.09,4.38,7.43,0.28,False,PG,,PG
 5279130,Nolan Traore,G,70,1558,5.8,2.82,5.64,0.67,False,PG,,PG
-4395651,Coby White,G,63,1556,5.78,4.72,9.46,0.23,False,PG,,PG
 4701233,Craig Porter Jr.,G,80,1312,6.31,6.94,2.72,1.21,False,PG,,PG
 4397140,Kevin Porter Jr.,G,40,1288,7.97,5.79,4.08,0.53,False,PG,,PG
 5214640,Kasparas Jakucionis,G,72,1269,5.56,5.22,6.18,0.23,False,PG,,PG
 4433629,Ryan Nembhard,G,68,1268,9.54,3.97,4.12,0.09,False,PG,,PG
 4592714,Pat Spencer,G,71,1245,6.85,4.71,4.92,0.2,False,PG,,PG
-4066993,Dru Smith,G,77,1203,5.66,5.36,4.1,0.63,False,PG,,PG
+4066993,Dru Smith,G,78,1206,5.64,5.34,4.09,0.63,False,PG,,PG
 4277905,Trae Young,G,38,1167,10.06,2.78,7.0,0.12,False,PG,,PG
 3135046,Tyus Jones,G,84,1162,5.98,2.73,4.8,0.19,False,PG,,PG
 4781746,Javon Small,G,56,1137,6.87,5.51,6.08,0.35,False,PG,,PG
-2530530,T.J. McConnell,G,65,1088,10.75,4.76,1.72,0.43,False,PG,,PG
+2530530,T.J. McConnell,G,66,1105,10.78,4.72,1.73,0.42,False,PG,,PG
 3195,Mike Conley,G,63,1083,5.68,3.46,6.08,0.5,False,PG,,PG
 4593803,Jalen Williams,G,36,1032,6.66,5.83,3.0,0.38,False,PG,,PG
 4433225,Tyler Kolek,G,80,982,8.95,5.02,5.57,0.18,False,PG,,PG
@@ -252,62 +252,63 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 3064230,Cameron Payne,G,22,375,5.57,4.22,9.31,0.67,False,PG,,PG
 4683935,Blake Wesley,G,33,372,6.0,4.16,3.68,0.48,False,PG,,PG
 4432646,Kennedy Chandler,G,11,354,7.53,3.76,3.86,0.2,False,PG,,PG
-5060701,Christian Anderson,G,19,310,5.92,3.95,8.25,0.58,False,PG,,PG
+5060701,Christian Anderson,G,20,319,5.76,3.84,8.24,0.56,False,PG,,PG
 4431785,Scotty Pippen Jr.,G,15,293,7.13,4.18,5.04,0.61,False,PG,,PG
 4683834,KJ Simpson,G,20,257,6.02,5.18,5.6,0.0,False,PG,,PG
 4431941,RayJ Dennis,G,22,251,6.45,5.16,7.6,0.72,False,PG,,PG
 4066796,DeJon Jarreau,G,11,230,5.63,7.98,4.7,1.25,False,PG,,PG
 2779,Chris Paul,G,16,228,8.37,4.42,4.74,0.0,False,PG,,PG
-5105854,Braden Smith,G,13,224,7.88,3.38,3.38,0.48,False,PG,,PG
+5105854,Braden Smith,G,14,228,7.74,3.32,3.32,0.47,False,PG,,PG
 4576085,JD Davison,G,28,219,5.75,5.59,5.26,0.99,False,PG,,PG
 5159895,Yuki Kawamura,G,18,211,8.02,5.63,6.31,0.0,False,PG,,PG
 5159925,Nikola Topic,G,13,195,8.86,4.25,3.32,0.0,False,PG,,PG
+4396993,Tyrese Haliburton,G,6,169,10.22,4.9,8.31,0.85,False,PG,,PG
 3202,Kevin Durant,F,101,3604,4.58,5.45,5.37,0.88,False,SF,,SF
 4432639,Jabari Smith Jr.,F,100,3454,1.96,7.0,6.43,0.94,False,SF,,SF
 4431736,Toumani Camara,F,105,3443,2.46,5.45,7.82,0.5,False,SF,,SF
-3064514,Julius Randle,F,100,3318,5.37,7.14,4.88,0.23,False,SF,,SF
+3064514,Julius Randle,F,101,3349,5.36,7.16,4.89,0.23,False,SF,,SF
 4431671,Jaden McDaniels,F,96,3091,3.32,5.38,4.08,1.08,False,SF,,SF
 5041939,Cooper Flagg,F,91,3069,5.41,7.06,4.09,0.99,False,SF,,SF
 4066383,Miles Bridges,F,99,3029,3.73,7.19,6.58,0.55,False,SF,,SF
 4592479,Julian Champagnie,F,107,2949,2.05,7.1,8.3,0.67,False,SF,,SF
 3934719,OG Anunoby,F,86,2880,2.34,5.74,6.55,0.84,False,SF,,SF
-4711294,Matas Buzelis,F,98,2852,2.47,6.96,7.79,1.68,False,SF,,SF
-4397688,Trey Murphy III,F,80,2804,3.74,5.73,8.46,0.35,False,SF,,SF
+4711294,Matas Buzelis,F,99,2873,2.49,6.95,7.78,1.68,False,SF,,SF
+4397688,Trey Murphy III,F,81,2834,3.72,5.69,8.43,0.36,False,SF,,SF
 3913176,Brandon Ingram,F,83,2788,4.03,5.99,4.96,0.77,False,SF,,SF
-3149673,Pascal Siakam,F,83,2731,4.1,7.03,5.21,0.37,False,SF,,SF
+3149673,Pascal Siakam,F,84,2756,4.11,6.98,5.24,0.37,False,SF,,SF
 4432848,Jaime Jaquez Jr.,F,97,2725,5.5,6.45,3.69,0.3,False,SF,,SF
 4592691,Jake LaRavia,F,104,2629,2.55,5.79,4.07,0.7,False,SF,,SF
 4278594,Naji Marshall,F,93,2620,4.18,5.44,3.75,0.11,False,SF,,SF
-3059319,Andrew Wiggins,F,89,2595,2.97,5.37,5.72,1.19,False,SF,,SF
+3059319,Andrew Wiggins,F,90,2616,2.97,5.39,5.74,1.18,False,SF,,SF
 1966,LeBron James,F,78,2578,7.71,6.79,4.41,0.63,False,SF,,SF
+4433287,Brandon Miller,F,84,2566,3.79,5.58,10.09,0.8,False,SF,,SF
 2583632,Royce O'Neale,F,96,2563,3.1,6.0,8.34,0.48,False,SF,,SF
 3157465,Duncan Robinson,F,92,2558,2.67,3.25,9.34,0.35,False,SF,,SF
-4433287,Brandon Miller,F,83,2537,3.8,5.59,10.1,0.81,False,SF,,SF
 4066648,Rui Hachimura,F,87,2498,1.33,4.89,5.29,0.37,False,SF,,SF
 4702382,Tristan da Silva,F,96,2465,2.23,5.21,6.94,0.44,False,SF,,SF
 5112087,Jaylen Wells,F,93,2450,2.06,4.38,6.99,0.21,False,SF,,SF
 3908845,John Collins,F,91,2435,1.26,7.16,4.42,1.02,False,SF,,SF
 3134907,Kyle Kuzma,F,91,2415,3.5,6.34,5.34,0.58,False,SF,,SF
 4065804,Sam Hauser,F,101,2413,2.09,5.52,9.35,0.4,False,SF,,SF
+6589,Draymond Green,F,87,2359,7.46,7.11,5.3,0.85,False,SF,,SF
 3155526,Dillon Brooks,F,78,2350,2.31,4.32,7.23,0.17,False,SF,,SF
-6589,Draymond Green,F,86,2333,7.41,7.04,5.35,0.86,False,SF,,SF
 6578,Harrison Barnes,F,99,2306,2.59,3.76,6.46,0.23,False,SF,,SF
+4712896,Noah Clowney,F,88,2272,2.15,5.72,7.56,0.92,False,SF,,SF
 5105839,Brice Sensabaugh,F,98,2250,2.99,5.01,8.88,0.3,False,SF,,SF
-4712896,Noah Clowney,F,87,2245,2.16,5.72,7.58,0.93,False,SF,,SF
-4432822,Isaac Okoro,F,84,2215,2.24,3.71,4.7,0.6,False,SF,,SF
+4432822,Isaac Okoro,F,85,2234,2.26,3.74,4.66,0.6,False,SF,,SF
 4395625,RJ Barrett,F,71,2201,4.09,6.38,5.84,0.43,False,SF,,SF
 3138196,Cameron Johnson,F,72,2170,2.9,4.43,5.97,0.38,False,SF,,SF
 5174563,Kyshawn George,F,71,2168,5.28,5.81,6.74,1.13,False,SF,,SF
+4277813,Herbert Jones,F,78,2139,3.25,4.31,5.57,0.57,False,SF,,SF
 6450,Kawhi Leonard,F,67,2139,3.99,7.2,7.73,0.47,False,SF,,SF
-4277813,Herbert Jones,F,77,2124,3.25,4.29,5.54,0.58,False,SF,,SF
 5211175,Zaccharie Risacher,F,89,2032,1.81,6.41,5.9,0.97,False,SF,,SF
 2991070,Jerami Grant,F,72,2029,2.64,3.96,7.22,0.85,False,SF,,SF
 3936099,Derrick Jones Jr.,F,71,1938,1.73,4.96,4.22,1.26,False,SF,,SF
 4065732,De'Andre Hunter,F,65,1862,2.59,5.39,6.81,0.19,False,SF,,SF
 4566434,Franz Wagner,F,55,1781,5.6,6.57,4.77,0.38,False,SF,,SF
-4431687,Patrick Williams,F,86,1753,2.53,5.28,6.49,0.66,False,SF,,SF
+4431687,Patrick Williams,F,87,1771,2.54,5.24,6.46,0.67,False,SF,,SF
+4997536,Gui Santos,F,87,1763,3.9,7.02,5.41,0.57,False,SF,,SF
 6440,Tobias Harris,F,63,1749,3.23,6.65,4.59,0.54,False,SF,,SF
-4997536,Gui Santos,F,86,1741,3.93,6.95,5.4,0.58,False,SF,,SF
 4433137,Ziaire Williams,F,76,1733,1.89,3.88,6.86,0.5,False,SF,,SF
 3912848,Dean Wade,F,74,1722,2.36,6.54,4.93,0.65,False,SF,,SF
 4251,Paul George,F,56,1709,4.38,6.24,8.45,0.46,False,SF,,SF
@@ -321,9 +322,9 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 4684806,Taylor Hendricks,F,78,1458,1.75,7.16,5.73,0.86,False,SF,,SF
 5105550,GG Jackson,F,66,1358,2.47,7.18,5.94,1.3,False,SF,,SF
 4997526,Ousmane Dieng,F,71,1335,4.64,5.85,6.01,0.51,False,SF,,SF
+3899664,Simone Fontecchio,F,82,1293,3.01,6.49,9.91,0.33,False,SF,,SF
 3416,Nicolas Batum,F,74,1292,1.78,5.13,6.35,0.64,False,SF,,SF
 4280151,Corey Kispert,F,73,1287,3.02,4.62,8.45,0.34,False,SF,,SF
-3899664,Simone Fontecchio,F,81,1276,3.02,6.49,9.96,0.34,False,SF,,SF
 4594327,Keegan Murray,F,38,1267,1.76,5.71,5.0,1.31,False,SF,,SF
 4595400,Olivier-Maxence Prosper,F,69,1191,1.81,6.89,5.29,0.42,False,SF,,SF
 3138160,Caleb Martin,F,73,1190,3.66,5.93,2.96,0.51,False,SF,,SF
@@ -331,29 +332,29 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 5061568,Carter Bryant,F,94,1120,2.09,7.26,7.23,0.96,False,SF,,SF
 4711297,Justin Edwards,F,74,1056,2.73,3.65,6.78,0.38,False,SF,,SF
 5106268,Nae'Qwan Tomlin,F,64,1007,1.89,6.65,4.11,1.22,False,SF,,SF
+4997528,Nikola Jovic,F,59,984,4.76,6.91,7.1,0.88,False,SF,,SF
 2581184,Anthony Gill,F,61,980,2.57,6.02,1.8,0.77,False,SF,,SF
-4997528,Nikola Jovic,F,58,957,4.55,6.92,7.07,0.9,False,SF,,SF
+4431893,Jamison Battle,F,82,956,1.24,5.5,7.0,0.15,False,SF,,SF
 2993874,Kyle Anderson,F,54,938,5.49,6.29,0.42,1.15,False,SF,,SF
-4431893,Jamison Battle,F,81,931,1.2,5.45,7.04,0.15,False,SF,,SF
-4687718,Josh Minott,F,59,907,1.94,6.91,7.07,1.03,False,SF,,SF
-4066218,Grant Williams,F,43,862,2.51,6.81,7.27,0.84,False,SF,,SF
+4687718,Josh Minott,F,60,912,1.97,6.91,7.11,1.03,False,SF,,SF
+4066218,Grant Williams,F,44,881,2.49,6.82,7.27,0.82,False,SF,,SF
 4431714,Jalen Wilson,F,54,861,2.09,4.77,6.36,0.08,False,SF,,SF
 4397233,Pete Nance,F,54,851,2.54,6.13,5.8,0.68,False,SF,,SF
 5289900,Mohamed Diawara,F,81,782,3.13,5.48,7.32,0.51,False,SF,,SF
 4395650,Leaky Black,F,32,745,2.27,6.14,4.98,0.82,False,SF,,SF
+2580365,Larry Nance Jr.,F,57,726,2.28,7.49,5.45,0.5,False,SF,,SF
 5105977,Rasheer Fleming,F,62,721,0.85,6.59,6.89,1.1,False,SF,,SF
 4278572,Jamal Cain,F,54,718,1.7,6.07,5.67,0.25,False,SF,,SF
-2580365,Larry Nance Jr.,F,56,707,2.29,7.49,5.5,0.51,False,SF,,SF
 2578185,Dorian Finney-Smith,F,43,643,2.13,5.49,5.93,0.34,False,SF,,SF
 2990962,Taurean Prince,F,29,634,2.67,4.71,8.18,0.34,False,SF,,SF
 4897943,Dalton Knecht,F,58,584,1.36,5.05,7.27,0.74,False,SF,,SF
 4873201,Asa Newell,F,48,557,2.0,7.04,5.36,1.03,False,SF,,SF
 2528588,Doug McDermott,F,29,439,1.8,3.03,10.09,0.33,False,SF,,SF
 5105553,Julian Phillips,F,48,429,0.84,4.11,5.45,0.59,False,SF,,SF
-5149115,Allen Graves,F,21,409,1.58,7.04,5.28,0.62,False,SF,,SF
+5149115,Allen Graves,F,22,429,1.51,7.05,5.2,0.59,False,SF,,SF
+2990969,Georges Niang,F,22,402,2.42,5.28,8.33,0.27,False,SF,,SF
 5164559,Nate Ament,F,22,398,1.18,5.97,5.25,0.45,False,SF,,SF
 5105592,Cam Whitmore,F,24,378,1.52,5.9,5.71,0.76,False,SF,,SF
-2990969,Georges Niang,F,21,377,2.58,5.25,8.4,0.19,False,SF,,SF
 4277957,Isaiah Livers,F,36,349,2.17,6.29,4.13,0.83,False,SF,,SF
 4432821,E.J. Liddell,F,26,349,2.48,7.12,5.36,1.03,False,SF,,SF
 5095151,Caleb Wilson,F,10,307,2.23,7.27,8.33,1.06,False,SF,,SF
@@ -375,9 +376,9 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 2968436,Joe Ingles,F,22,152,8.05,4.5,3.79,0.47,False,SF,,SF
 3102533,Thanasis Antetokounmpo,F,33,147,3.67,7.35,0.98,1.47,True,SF,,SF
 4702745,Amari Williams,F,21,145,2.48,9.93,0.0,2.48,True,SF,,SF
+4702670,Grant Nelson,F,11,142,4.56,7.61,0.51,2.54,True,SF,,SF
 5075626,Baba Miller,F,17,142,3.55,8.37,2.28,2.54,True,SF,,SF
-4702670,Grant Nelson,F,10,127,4.25,7.65,0.57,2.83,True,SF,,SF
-4703396,Graham Ike,F,13,123,4.1,9.07,3.22,1.76,True,SF,,SF
+4703396,Graham Ike,F,14,125,4.03,9.22,3.17,1.73,True,SF,,SF
 4565698,Bryce Hopkins,F,9,121,0.89,5.06,1.79,0.0,True,SF,,SF
 4431734,Tristan Enaruna,F,12,116,2.48,5.9,4.66,0.0,True,SF,,SF
 5177362,Riley Minix,F,13,114,1.58,4.42,7.26,0.32,True,SF,,SF
@@ -426,6 +427,7 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 4712862,Malik Dia,F,2,9,8.0,4.0,8.0,4.0,True,SF,,SF
 4597865,Tosan Evbuomwan,F,5,8,0.0,9.0,0.0,0.0,True,SF,,SF
 5105841,Felix Okpara,F,3,6,0.0,12.0,0.0,0.0,True,SF,,SF
+5105626,Tyler Bilodeau,F,1,5,0.0,14.4,7.2,0.0,True,SF,,SF
 5165257,Trentyn Flowers,F,2,5,7.2,7.2,7.2,0.0,True,SF,,SF
 4870564,Joshua Jefferson,F,1,4,0.0,0.0,18.0,0.0,True,SF,,SF
 5105337,Maliq Brown,F,2,2,18.0,0.0,0.0,0.0,True,SF,,SF
@@ -435,10 +437,10 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 5124612,VJ Edgecombe,G,98,3410,4.44,5.92,5.63,0.52,False,SG,,SG
 3147657,Mikal Bridges,G,105,3380,3.96,4.26,5.52,0.8,False,SG,,SG
 4278039,Nickeil Alexander-Walker,G,100,3293,3.8,3.73,9.17,0.55,False,SG,,SG
+4709138,Brandin Podziemski,G,102,2994,4.51,6.16,6.69,0.3,False,SG,,SG
 3917376,Jaylen Brown,G,87,2975,5.07,7.12,5.78,0.41,False,SG,,SG
-4709138,Brandin Podziemski,G,101,2957,4.55,6.12,6.67,0.3,False,SG,,SG
-4397136,Saddiq Bey,G,95,2945,2.96,6.19,6.81,0.16,False,SG,,SG
-5144091,Jeremiah Fears,G,105,2831,5.23,5.21,5.11,0.52,False,SG,,SG
+4397136,Saddiq Bey,G,96,2972,2.98,6.17,6.8,0.16,False,SG,,SG
+5144091,Jeremiah Fears,G,106,2856,5.22,5.22,5.13,0.55,False,SG,,SG
 3978,DeMar DeRozan,G,96,2826,4.54,3.39,2.18,0.32,False,SG,,SG
 4397014,Quentin Grimes,G,96,2803,3.93,4.28,6.07,0.44,False,SG,,SG
 2991139,Kris Dunn,G,104,2783,4.9,4.68,3.35,0.31,False,SG,,SG
@@ -454,34 +456,34 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 3934673,Donte DiVincenzo,G,82,2498,4.51,4.84,9.28,0.49,False,SG,,SG
 4712849,Anthony Black,G,81,2454,4.75,4.87,5.47,0.85,False,SG,,SG
 4397020,Luguentz Dort,G,91,2389,1.7,4.7,7.16,0.47,False,SG,,SG
+4601025,Pelle Larsson,G,89,2385,4.5,4.59,3.8,0.27,False,SG,,SG
 4066457,Austin Reaves,G,68,2376,5.41,4.62,6.61,0.36,False,SG,,SG
-4602025,Sion James,G,102,2358,3.34,5.54,4.75,0.31,False,SG,,SG
-4601025,Pelle Larsson,G,88,2356,4.52,4.55,3.8,0.28,False,SG,,SG
+4602025,Sion James,G,103,2371,3.33,5.54,4.72,0.3,False,SG,,SG
 2528210,Tim Hardaway Jr.,G,93,2312,1.82,3.46,9.26,0.22,False,SG,,SG
 4594268,Anthony Edwards,G,65,2269,3.81,5.09,8.87,0.83,False,SG,,SG
+4684272,Ja'Kobe Walter,G,94,2155,2.17,4.49,6.85,0.32,False,SG,,SG
 2990992,Marcus Smart,G,79,2144,3.9,3.61,6.03,0.49,False,SG,,SG
 4576087,Peyton Watson,G,73,2125,2.63,5.91,4.74,1.54,False,SG,,SG
-4684272,Ja'Kobe Walter,G,93,2125,2.19,4.49,6.91,0.32,False,SG,,SG
 4066372,Kevin Huerter,G,90,2123,4.09,5.21,7.09,0.85,False,SG,,SG
 4702384,Nique Clifford,G,95,2120,3.26,5.47,4.33,0.42,False,SG,,SG
 4683747,Jaylon Tyson,G,80,2119,3.04,6.57,6.17,0.54,False,SG,,SG
+3133603,Kelly Oubre Jr.,G,71,2112,1.76,5.56,5.61,0.72,False,SG,,SG
 2595516,Norman Powell,G,71,2103,2.98,4.09,8.52,0.27,False,SG,,SG
 4683692,Cason Wallace,G,80,2097,3.5,4.21,5.12,0.48,False,SG,,SG
 4900671,Ajay Mitchell,G,78,2086,4.99,4.57,4.19,0.43,False,SG,,SG
-3133603,Kelly Oubre Jr.,G,70,2080,1.77,5.56,5.56,0.73,False,SG,,SG
 4431767,Christian Braun,G,64,2067,3.0,5.26,4.06,0.35,False,SG,,SG
 3913174,Luke Kennard,G,99,2043,3.61,3.84,5.81,0.14,False,SG,,SG
 5081727,Sidy Cissoko,G,98,2020,2.69,4.51,5.24,0.61,False,SG,,SG
+6475,Klay Thompson,G,90,2012,2.56,3.24,12.85,0.66,False,SG,,SG
 5104155,Bilal Coulibaly,G,78,2011,2.9,5.91,4.73,1.34,False,SG,,SG
 4277811,Collin Sexton,G,90,1999,4.9,3.53,6.3,0.29,False,SG,,SG
 4065670,Bruce Brown,G,82,1996,3.14,5.74,2.67,0.36,False,SG,,SG
-6475,Klay Thompson,G,89,1993,2.51,3.25,12.9,0.65,False,SG,,SG
 4397183,Aaron Wiggins,G,87,1979,2.91,5.02,7.6,0.62,False,SG,,SG
 4278402,Jordan Goodwin,G,88,1946,3.72,7.79,7.1,0.28,False,SG,,SG
-3135045,Grayson Allen,G,67,1901,4.66,3.94,10.79,0.32,False,SG,,SG
+3135045,Grayson Allen,G,68,1936,4.63,3.94,10.67,0.32,False,SG,,SG
+4396909,Aaron Nesmith,G,65,1899,2.5,4.87,7.18,0.57,False,SG,,SG
 4351851,Anfernee Simons,G,79,1897,3.09,3.26,9.79,0.19,False,SG,,SG
-4702177,Keon Ellis,G,92,1870,2.04,3.29,5.99,1.12,False,SG,,SG
-4396909,Aaron Nesmith,G,64,1869,2.47,4.91,7.22,0.58,False,SG,,SG
+4702177,Keon Ellis,G,93,1888,2.02,3.26,6.01,1.11,False,SG,,SG
 4593841,Baylor Scheierman,G,100,1859,2.87,6.87,6.16,0.14,False,SG,,SG
 2596112,Javonte Green,G,104,1851,1.26,5.72,6.4,0.58,False,SG,,SG
 5238230,Tre Johnson,G,81,1846,2.73,4.04,8.25,0.37,False,SG,,SG
@@ -492,16 +494,16 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 4395702,Isaiah Joe,G,83,1796,2.41,4.15,10.42,0.28,False,SG,,SG
 4066757,Sam Merrill,G,69,1780,3.24,3.64,9.28,0.22,False,SG,,SG
 4065663,Josh Okogie,G,101,1767,1.89,5.28,4.32,0.43,False,SG,,SG
+4897262,Will Richard,G,90,1760,2.43,4.46,5.46,0.25,False,SG,,SG
 3064440,Zach LaVine,G,55,1753,2.69,3.45,7.39,0.35,False,SG,,SG
-4897262,Will Richard,G,89,1751,2.38,4.48,5.47,0.25,False,SG,,SG
 4702352,Kobe Sanders,G,89,1745,3.05,4.15,5.51,0.27,False,SG,,SG
 4395725,Tyler Herro,G,55,1726,4.96,5.26,7.95,0.35,False,SG,,SG
+5175643,Egor Demin,G,68,1667,4.77,4.34,8.98,0.45,False,SG,,SG
 4066262,Malik Monk,G,80,1663,5.35,3.01,8.23,0.58,False,SG,,SG
 2581018,Kentavious Caldwell-Pope,G,75,1659,3.82,4.08,5.47,0.35,False,SG,,SG
-3907823,Terance Mann,G,74,1653,4.36,4.55,3.62,0.35,False,SG,,SG
-5175643,Egor Demin,G,67,1647,4.77,4.33,9.05,0.46,False,SG,,SG
-4066436,De'Anthony Melton,G,70,1614,4.3,5.33,8.12,0.69,False,SG,,SG
-3975,Stephen Curry,G,53,1596,5.46,4.31,13.04,0.41,False,SG,,SG
+3907823,Terance Mann,G,75,1658,4.34,4.54,3.6,0.35,False,SG,,SG
+4066436,De'Anthony Melton,G,71,1636,4.31,5.37,8.05,0.68,False,SG,,SG
+3975,Stephen Curry,G,54,1627,5.42,4.27,13.05,0.4,False,SG,,SG
 3133602,Svi Mykhailiuk,G,70,1554,2.92,4.01,7.6,0.07,False,SG,,SG
 4432171,Moses Moody,G,60,1541,2.29,4.67,8.81,0.79,False,SG,,SG
 4683689,Jordan Walsh,G,89,1525,1.49,7.91,4.15,0.8,False,SG,,SG
@@ -511,29 +513,29 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 2528426,Jordan Clarkson,G,86,1433,2.54,3.74,5.9,0.3,False,SG,,SG
 4431823,Miles McBride,G,61,1428,3.2,3.3,9.15,0.35,False,SG,,SG
 3134903,Gary Payton II,G,92,1410,3.42,7.71,4.09,0.59,False,SG,,SG
+4437244,Jalen Green,G,53,1404,3.9,4.87,8.03,0.41,False,SG,,SG
 5175647,Hugo Gonzalez,G,96,1404,1.49,7.82,4.18,0.74,False,SG,,SG
 4433076,Ben Sheppard,G,66,1403,2.93,5.03,6.0,0.15,False,SG,,SG
 2991350,Alex Caruso,G,73,1385,4.13,5.54,6.32,0.73,False,SG,,SG
-4437244,Jalen Green,G,52,1376,3.95,4.92,8.03,0.42,False,SG,,SG
 3133626,Kenrich Williams,G,79,1358,2.97,7.42,5.73,0.34,False,SG,,SG
 5037873,Drake Powell,G,68,1355,2.58,3.06,4.89,0.37,False,SG,,SG
 4592829,Quenton Jackson,G,70,1339,5.24,4.87,5.0,0.27,False,SG,,SG
+4277956,Jordan Poole,G,57,1337,4.58,2.88,10.02,0.51,False,SG,,SG
 4683678,Scoot Henderson,G,53,1325,4.27,3.83,7.53,0.43,False,SG,,SG
 4396818,Jordan Miller,G,60,1322,3.7,4.96,3.0,0.3,False,SG,,SG
 5106258,Gradey Dick,G,93,1322,1.72,5.26,5.75,0.25,False,SG,,SG
-4277956,Jordan Poole,G,56,1316,4.57,2.9,10.04,0.52,False,SG,,SG
 4432811,Josh Green,G,78,1305,1.82,3.78,5.05,0.3,False,SG,,SG
 2991043,Caris LeVert,G,68,1224,4.85,3.74,5.41,1.24,False,SG,,SG
+2990984,Buddy Hield,G,71,1219,3.31,5.26,9.57,0.35,False,SG,,SG
 4432185,Micah Peavy,G,78,1216,2.07,5.39,4.17,0.38,False,SG,,SG
-2990984,Buddy Hield,G,70,1203,3.35,5.3,9.52,0.36,False,SG,,SG
 3134932,John Konchar,G,56,1116,3.81,7.74,3.19,1.23,False,SG,,SG
 5099752,Rayan Rupert,G,68,1111,2.3,6.51,4.67,0.29,False,SG,,SG
 3133635,Jevon Carter,G,69,1092,3.69,3.59,9.03,0.4,False,SG,,SG
 4431752,Kobe Brown,G,68,1055,2.97,6.79,5.12,0.41,False,SG,,SG
 4432847,Terrence Shannon Jr.,G,64,1054,3.48,3.96,5.19,0.07,False,SG,,SG
 4432247,Jaylen Clark,G,80,1052,1.78,4.96,4.31,0.38,False,SG,,SG
+4576086,Bryce McGowens,G,54,1052,2.5,3.63,4.04,0.38,False,SG,,SG
 4433144,Caleb Love,G,54,1042,4.28,4.04,10.4,0.14,False,SG,,SG
-4576086,Bryce McGowens,G,53,1037,2.53,3.65,3.96,0.38,False,SG,,SG
 3907498,Matisse Thybulle,G,53,1031,1.71,4.02,6.53,1.29,False,SG,,SG
 4606840,Jamir Watkins,G,48,1030,2.34,6.78,5.52,0.87,False,SG,,SG
 4279318,Daeqwon Plowden,G,47,1007,1.64,4.0,7.69,0.29,False,SG,,SG
@@ -544,7 +546,7 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 3137259,Gabe Vincent,G,58,936,3.15,2.15,7.35,0.12,False,SG,,SG
 4432174,Cam Thomas,G,45,932,4.44,2.86,6.88,0.19,False,SG,,SG
 4868423,Jaden Hardy,G,65,926,2.41,3.5,10.61,0.23,False,SG,,SG
-4683750,Jordan Hawkins,G,64,877,2.3,4.39,7.84,0.53,False,SG,,SG
+4683750,Jordan Hawkins,G,65,889,2.39,4.37,7.78,0.53,False,SG,,SG
 5239561,Jase Richardson,G,69,839,3.69,3.65,4.93,0.39,False,SG,,SG
 4398390,Jalen Pickett,G,56,833,5.19,5.1,5.62,0.22,False,SG,,SG
 4683934,Jahmai Mashack,G,42,817,3.75,4.45,3.61,0.79,False,SG,,SG
@@ -574,19 +576,19 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 4433149,LJ Cryer,G,32,451,3.35,2.71,12.13,0.0,False,SG,,SG
 3134916,Jordan McLaughlin,G,60,450,4.8,4.56,4.56,0.32,False,SG,,SG
 5239590,Liam McNeeley,G,40,446,2.34,6.94,6.3,0.24,False,SG,,SG
+5101761,Mikel Brown Jr.,G,18,444,5.35,3.0,8.59,0.16,False,SG,,SG
 5241364,Bennett Stirtz,G,23,443,2.84,3.01,7.96,0.33,False,SG,,SG
 5041951,Meleek Thomas,G,19,433,2.83,4.07,8.31,0.33,False,SG,,SG
 4397251,Ron Harper Jr.,G,42,420,2.23,4.71,8.83,0.86,False,SG,,SG
-5101761,Mikel Brown Jr.,G,17,415,5.47,3.12,8.85,0.17,False,SG,,SG
 4432190,Andre Jackson Jr.,G,46,406,3.81,6.38,5.32,0.35,False,SG,,SG
+4702656,Alijah Martin,G,43,404,2.5,4.99,4.63,0.53,False,SG,,SG
 4683774,Bronny James,G,49,395,4.65,2.1,5.38,0.46,False,SG,,SG
 4397784,Malachi Smith,G,20,391,4.88,5.06,4.51,0.37,False,SG,,SG
-4702656,Alijah Martin,G,42,385,2.52,5.14,4.77,0.56,False,SG,,SG
+5107157,Ryan Conwell,G,20,387,2.79,3.81,8.09,0.28,False,SG,,SG
 5106058,Emanuel Sharp,G,22,383,1.79,2.54,7.14,0.38,False,SG,,SG
 4432887,Tyson Etienne,G,24,380,3.79,2.56,10.23,0.0,False,SG,,SG
 4683686,Nick Smith Jr.,G,30,375,2.98,2.21,8.26,0.19,False,SG,,SG
 4700852,Chaz Lanier,G,44,367,1.96,2.94,9.02,0.0,False,SG,,SG
-5107157,Ryan Conwell,G,19,367,2.84,3.73,8.14,0.29,False,SG,,SG
 2578239,Pat Connaughton,G,42,294,2.2,7.47,6.37,0.12,False,SG,,SG
 4706557,Chris Youngblood,G,40,284,2.28,4.82,10.39,0.51,False,SG,,SG
 4397114,Cormac Ryan,G,11,270,2.53,3.73,7.87,0.4,False,SG,,SG
@@ -600,7 +602,6 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 4702431,Andersson Garcia,G,5,169,2.98,8.95,2.77,0.85,False,SG,,SG
 4703889,Jayson Kent,G,17,159,0.91,4.98,7.47,0.23,False,SG,,SG
 4411057,Kevin McCullar Jr.,G,19,155,4.65,6.5,5.57,0.0,False,SG,,SG
-4396993,Tyrese Haliburton,G,5,148,10.7,4.86,7.54,0.73,True,SG,,SG
 4593034,Alex Morales,G,15,136,2.91,6.09,2.65,0.0,True,SG,,SG
 4397071,Mac McClung,G,11,135,2.67,2.67,8.0,0.8,True,SG,,SG
 4696317,Miles Kelly,G,14,135,3.2,6.4,8.8,0.27,True,SG,,SG
@@ -614,6 +615,7 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 4433246,Patrick Baldwin Jr.,G,9,103,1.75,8.04,4.89,1.75,True,SG,,SG
 4592216,Alondes Williams,G,4,100,4.32,9.0,5.04,1.08,True,SG,,SG
 4703115,Jaron Pierre Jr.,G,7,99,0.36,6.55,9.45,0.36,True,SG,,SG
+4898010,Jaylin Sellers,G,8,95,5.68,2.27,9.85,0.38,True,SG,,SG
 4597259,Javonte Cooke,G,18,94,2.68,7.28,8.81,0.0,True,SG,,SG
 4432817,Johnny Juzang,G,20,87,2.48,7.03,9.93,0.41,True,SG,,SG
 4898369,Curtis Jones,G,10,87,4.14,4.55,7.45,0.0,True,SG,,SG
@@ -623,8 +625,8 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 4585618,Keshon Gilbert,G,4,74,5.84,2.43,1.46,1.95,True,SG,,SG
 4023,Garrett Temple,G,22,73,4.44,4.44,5.92,0.99,True,SG,,SG
 4592686,Antonio Reeves,G,10,69,1.57,4.17,6.78,0.0,True,SG,,SG
-4898010,Jaylin Sellers,G,7,69,6.26,3.13,9.91,0.52,True,SG,,SG
 4701845,Kadary Richmond,G,3,66,4.36,5.45,2.18,0.55,True,SG,,SG
+4848625,Dailyn Swain,G,7,66,4.36,4.36,4.36,0.0,True,SG,,SG
 3059310,Monte Morris,G,6,64,5.06,3.94,4.5,0.56,True,SG,,SG
 3913220,DaQuan Jeffries,G,3,60,0.6,3.0,5.4,0.0,True,SG,,SG
 4433133,Jahmir Young,G,13,58,5.59,2.48,5.59,0.0,True,SG,,SG
@@ -633,7 +635,6 @@ player_id,player,espn_pos,gp,min,ast36,reb36,tpa36,blk36,low_minutes,pos_auto,ov
 5105837,Bruce Thornton,G,13,50,0.0,0.72,7.2,0.0,True,SG,,SG
 5113969,Cameron Carr,G,8,47,0.77,4.6,9.96,0.0,True,SG,,SG
 4432117,Isaiah Stevens,G,3,43,8.37,2.51,0.84,0.0,True,SG,,SG
-4848625,Dailyn Swain,G,6,42,4.29,5.14,5.14,0.0,True,SG,,SG
 4701992,Max Shulga,G,9,37,1.95,5.84,3.89,0.0,True,SG,,SG
 4066636,Markelle Fultz,G,5,35,8.23,1.03,0.0,0.0,True,SG,,SG
 4709131,Sean Pedulla,G,7,31,5.81,3.48,11.61,0.0,True,SG,,SG
