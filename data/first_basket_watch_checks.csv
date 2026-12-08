@@ -279,3 +279,4 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-07,401937106,GS@NO,2026-12-08T01:00:00Z,8,2026-12-08T00:52:00Z,2026-12-08T00:52:04Z,4,0,confirmed_already_logged,2026-12-08T00:46:04Z,the last confirmed row has the same ten
 2026-12-07,401937105,BKN@CHI,2026-12-08T01:00:00Z,3,2026-12-08T00:57:00Z,2026-12-08T00:58:03Z,63,0,confirmed_already_logged,2026-12-08T00:38:03Z,the last confirmed row has the same ten
 2026-12-07,401937106,GS@NO,2026-12-08T01:00:00Z,3,2026-12-08T00:57:00Z,2026-12-08T00:58:03Z,63,0,confirmed_already_logged,2026-12-08T00:46:04Z,the last confirmed row has the same ten
+2026-12-08,401937079,BOS@ATL,2026-12-09T00:00:00Z,22,2026-12-08T23:38:00Z,2026-12-08T23:38:22Z,22,0,confirmed_row_appended,2026-12-08T23:38:23Z,confirmed ten = the previous snapshot's ten; top pick Paul George
