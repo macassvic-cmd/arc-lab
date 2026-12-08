@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-07T23:08:52Z",
+ "captured_at": "2026-12-08T00:09:14Z",
  "source": "pick6.draftkings.com, logged out, visible Chrome with its own profile",
  "category": "Quick Hits",
  "markets": {
@@ -34,14 +34,16 @@
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.9
+       "multiplier": 3.2
       }
      ],
      "paused": false,
@@ -55,14 +57,16 @@
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.8
+       "multiplier": 4.1
       }
      ],
      "paused": false,
@@ -76,28 +80,9 @@
      "position": "SG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "1st Point",
-     "dk_market": "1st Points Scorer",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 3.7
-      }
+     "status_tags": [
+      null
      ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Ja'Kobe Walter",
-     "player_short": "J. Walter",
-     "team": "TOR",
-     "position": "SG",
-     "game": "CHA @ TOR",
-     "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -112,20 +97,45 @@
      "alt_lines": 0
     },
     {
-     "player": "Tyrese Haliburton",
-     "player_short": "T. Haliburton",
-     "team": "IND",
-     "position": "PG",
-     "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "player": "Ja'Kobe Walter",
+     "player_short": "J. Walter",
+     "team": "TOR",
+     "position": "SG",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.4
+       "multiplier": 3.8
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Tyrese Haliburton",
+     "player_short": "T. Haliburton",
+     "team": "IND",
+     "position": "PG",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Point",
+     "dk_market": "1st Points Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 4.5
       }
      ],
      "paused": false,
@@ -160,7 +170,9 @@
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -181,14 +193,16 @@
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.8
+       "multiplier": 4.9
       }
      ],
      "paused": false,
@@ -202,7 +216,9 @@
      "position": "PG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -244,7 +260,9 @@
      "position": "C",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -265,28 +283,9 @@
      "position": "C",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "1st Point",
-     "dk_market": "1st Points Scorer",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 3.8
-      }
+     "status_tags": [
+      null
      ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Brandon Miller",
-     "player_short": "B. Miller",
-     "team": "CHA",
-     "position": "SF",
-     "game": "CHA @ TOR",
-     "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -301,20 +300,45 @@
      "alt_lines": 0
     },
     {
-     "player": "Moussa Diabate",
-     "player_short": "M. Diabate",
+     "player": "Brandon Miller",
+     "player_short": "B. Miller",
      "team": "CHA",
-     "position": "C",
+     "position": "SF",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 5.4
+       "multiplier": 4
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Moussa Diabate",
+     "player_short": "M. Diabate",
+     "team": "CHA",
+     "position": "C",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Point",
+     "dk_market": "1st Points Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 5.6
       }
      ],
      "paused": false,
@@ -328,14 +352,16 @@
      "position": "PG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 5
+       "multiplier": 4.9
       }
      ],
      "paused": false,
@@ -356,7 +382,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 6.2
+       "multiplier": 6.3
       }
      ],
      "paused": false,
@@ -370,7 +396,9 @@
      "position": "PF",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -412,14 +440,16 @@
      "position": "SF",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.3
+       "multiplier": 2.8
       }
      ],
      "paused": false,
@@ -496,14 +526,16 @@
      "position": "SF",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 5.9
+       "multiplier": 6
       }
      ],
      "paused": false,
@@ -545,7 +577,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.9
+       "multiplier": 4
       }
      ],
      "paused": false,
@@ -566,30 +598,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.7
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Josh Giddey",
-     "player_short": "J. Giddey",
-     "team": "CHI",
-     "position": "SG",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [
-      "Q"
-     ],
-     "market": "1st Point",
-     "dk_market": "1st Points Scorer",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 4.1
+       "multiplier": 4.5
       }
      ],
      "paused": false,
@@ -631,7 +640,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.8
+       "multiplier": 2.9
       }
      ],
      "paused": false,
@@ -652,7 +661,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.5
+       "multiplier": 4.6
       }
      ],
      "paused": false,
@@ -673,7 +682,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.9
+       "multiplier": 3
       }
      ],
      "paused": false,
@@ -694,7 +703,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.7
+       "multiplier": 4.9
       }
      ],
      "paused": false,
@@ -715,7 +724,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.3
+       "multiplier": 3.4
       }
      ],
      "paused": false,
@@ -736,7 +745,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.2
+       "multiplier": 4.3
       }
      ],
      "paused": false,
@@ -750,14 +759,16 @@
      "position": "SG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 5.8
+       "multiplier": 5.7
       }
      ],
      "paused": false,
@@ -772,7 +783,7 @@
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
      "status_tags": [
-      "Q"
+      null
      ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
@@ -794,9 +805,7 @@
      "position": "PG",
      "game": "GSW @ NOP",
      "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [
-      "Q"
-     ],
+     "status_tags": [],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -817,14 +826,16 @@
      "position": "PF",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.2
+       "multiplier": 3.3
       }
      ],
      "paused": false,
@@ -838,7 +849,9 @@
      "position": "PF",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Point",
      "dk_market": "1st Points Scorer",
      "line": null,
@@ -846,6 +859,27 @@
       {
        "side": "Yes",
        "multiplier": 3.3
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Tre Jones",
+     "player_short": "T. Jones",
+     "team": "CHI",
+     "position": "PG",
+     "game": "BKN @ CHI",
+     "start": "2026-12-08T01:10:00.0000000+00:00",
+     "status_tags": [],
+     "market": "1st Point",
+     "dk_market": "1st Points Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 3.4
       }
      ],
      "paused": false,
@@ -867,7 +901,9 @@
      "position": "PG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -888,7 +924,9 @@
      "position": "PG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -909,7 +947,9 @@
      "position": "C",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -924,13 +964,61 @@
      "alt_lines": 0
     },
     {
+     "player": "Davion Mitchell",
+     "player_short": "D. Mitchell",
+     "team": "MIA",
+     "position": "PG",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.4
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Klay Thompson",
+     "player_short": "K. Thompson",
+     "team": "MIA",
+     "position": "SG",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.0
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Pascal Siakam",
      "player_short": "P. Siakam",
      "team": "IND",
      "position": "PF",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -945,13 +1033,38 @@
      "alt_lines": 0
     },
     {
+     "player": "Bam Adebayo",
+     "player_short": "B. Adebayo",
+     "team": "MIA",
+     "position": "C",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 1.5
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Aaron Nesmith",
      "player_short": "A. Nesmith",
      "team": "IND",
      "position": "SF",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -966,13 +1079,38 @@
      "alt_lines": 0
     },
     {
+     "player": "Jakob Poeltl",
+     "player_short": "J. Poeltl",
+     "team": "TOR",
+     "position": "C",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 1.9
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Grayson Allen",
      "player_short": "G. Allen",
      "team": "CHA",
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -987,13 +1125,38 @@
      "alt_lines": 0
     },
     {
+     "player": "Scottie Barnes",
+     "player_short": "S. Barnes",
+     "team": "TOR",
+     "position": "SF",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 1.6
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Moussa Diabate",
      "player_short": "M. Diabate",
      "team": "CHA",
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -1014,7 +1177,9 @@
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -1029,13 +1194,61 @@
      "alt_lines": 0
     },
     {
+     "player": "Immanuel Quickley",
+     "player_short": "I. Quickley",
+     "team": "TOR",
+     "position": "SG",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.7
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "player_short": "J. Walter",
+     "team": "TOR",
+     "position": "SG",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.5
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Brandon Miller",
      "player_short": "B. Miller",
      "team": "CHA",
      "position": "SF",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -1357,7 +1570,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.3
+       "multiplier": 2.1
       }
      ],
      "paused": false,
@@ -1378,7 +1591,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.1
+       "multiplier": 2.9
       }
      ],
      "paused": false,
@@ -1399,7 +1612,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.0
+       "multiplier": 2.2
       }
      ],
      "paused": false,
@@ -1420,30 +1633,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 1.6
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Josh Giddey",
-     "player_short": "J. Giddey",
-     "team": "CHI",
-     "position": "SG",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [
-      "Q"
-     ],
-     "market": "Team 1st FG",
-     "dk_market": "Team 1st FG",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 2.0
+       "multiplier": 1.8
       }
      ],
      "paused": false,
@@ -1457,9 +1647,7 @@
      "position": "PG",
      "game": "GSW @ NOP",
      "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [
-      "Q"
-     ],
+     "status_tags": [],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
      "line": null,
@@ -1474,6 +1662,29 @@
      "alt_lines": 0
     },
     {
+     "player": "Pelle Larsson",
+     "player_short": "P. Larsson",
+     "team": "MIA",
+     "position": "SG",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.9
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Coby White",
      "player_short": "C. White",
      "team": "CHA",
@@ -1481,7 +1692,7 @@
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
      "status_tags": [
-      "Q"
+      null
      ],
      "market": "Team 1st FG",
      "dk_market": "Team 1st FG",
@@ -1490,6 +1701,52 @@
       {
        "side": "Yes",
        "multiplier": 2.0
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Allen Graves",
+     "player_short": "A. Graves",
+     "team": "TOR",
+     "position": "PF",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.2
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Bobby Portis",
+     "player_short": "B. Portis",
+     "team": "MIA",
+     "position": "PF",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st FG",
+     "dk_market": "Team 1st FG",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.1
       }
      ],
      "paused": false,
@@ -1512,7 +1769,7 @@
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
      "status_tags": [
-      "Q"
+      null
      ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
@@ -1520,7 +1777,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.5
+       "multiplier": 3.4
       }
      ],
      "paused": false,
@@ -1534,9 +1791,7 @@
      "position": "PG",
      "game": "GSW @ NOP",
      "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [
-      "Q"
-     ],
+     "status_tags": [],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -1557,7 +1812,9 @@
      "position": "SG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -1572,20 +1829,45 @@
      "alt_lines": 0
     },
     {
-     "player": "Bam Adebayo",
-     "player_short": "B. Adebayo",
-     "team": "MIA",
-     "position": "C",
-     "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "player": "Allen Graves",
+     "player_short": "A. Graves",
+     "team": "TOR",
+     "position": "PF",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.5
+       "multiplier": 3.4
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Bam Adebayo",
+     "player_short": "B. Adebayo",
+     "team": "MIA",
+     "position": "C",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Three",
+     "dk_market": "Game 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 4.4
       }
      ],
      "paused": false,
@@ -1599,14 +1881,16 @@
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.5
+       "multiplier": 2.6
       }
      ],
      "paused": false,
@@ -1620,7 +1904,9 @@
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -1641,28 +1927,9 @@
      "position": "PG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 4.2
-      }
+     "status_tags": [
+      null
      ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Aaron Nesmith",
-     "player_short": "A. Nesmith",
-     "team": "IND",
-     "position": "SF",
-     "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -1677,13 +1944,38 @@
      "alt_lines": 0
     },
     {
+     "player": "Aaron Nesmith",
+     "player_short": "A. Nesmith",
+     "team": "IND",
+     "position": "SF",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Three",
+     "dk_market": "Game 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 4.5
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Brandon Miller",
      "player_short": "B. Miller",
      "team": "CHA",
      "position": "SF",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -1704,14 +1996,16 @@
      "position": "PG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.3
+       "multiplier": 3.6
       }
      ],
      "paused": false,
@@ -1725,7 +2019,9 @@
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -1746,14 +2042,16 @@
      "position": "PG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.1
+       "multiplier": 3.2
       }
      ],
      "paused": false,
@@ -1767,14 +2065,16 @@
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.1
+       "multiplier": 3.3
       }
      ],
      "paused": false,
@@ -1788,7 +2088,9 @@
      "position": "SF",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -1809,7 +2111,9 @@
      "position": "PF",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -1830,7 +2134,9 @@
      "position": "SG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "1st Three",
      "dk_market": "Game 1st 3PT Made",
      "line": null,
@@ -1838,27 +2144,6 @@
       {
        "side": "Yes",
        "multiplier": 1.9
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Buddy Hield",
-     "player_short": "B. Hield",
-     "team": "CHI",
-     "position": "SG",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 2.8
       }
      ],
      "paused": false,
@@ -1900,28 +2185,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 7.4
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Mikel Brown Jr.",
-     "player_short": "M. Brown Jr.",
-     "team": "BKN",
-     "position": "PG",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 3.2
+       "multiplier": 7.5
       }
      ],
      "paused": false,
@@ -1942,51 +2206,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.9
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Josh Giddey",
-     "player_short": "J. Giddey",
-     "team": "CHI",
-     "position": "SG",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [
-      "Q"
-     ],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 5.7
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Isaac Okoro",
-     "player_short": "I. Okoro",
-     "team": "CHI",
-     "position": "SG",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 5.0
+       "multiplier": 3.7
       }
      ],
      "paused": false,
@@ -2057,48 +2277,6 @@
      "alt_lines": 0
     },
     {
-     "player": "Jalen Smith",
-     "player_short": "J. Smith",
-     "team": "CHI",
-     "position": "PF",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 2.9
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Julius Randle",
-     "player_short": "J. Randle",
-     "team": "BKN",
-     "position": "PF",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 3.9
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Brandin Podziemski",
      "player_short": "B. Podziemski",
      "team": "GSW",
@@ -2112,91 +2290,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.6
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Day'Ron Sharpe",
-     "player_short": "D. Sharpe",
-     "team": "BKN",
-     "position": "PF",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 10.5
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Michael Porter Jr.",
-     "player_short": "M. Porter Jr.",
-     "team": "BKN",
-     "position": "SF",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 2.6
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Danny Wolf",
-     "player_short": "D. Wolf",
-     "team": "BKN",
-     "position": "PF",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 5.3
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Matas Buzelis",
-     "player_short": "M. Buzelis",
-     "team": "CHI",
-     "position": "PF",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "1st Three",
-     "dk_market": "Game 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 3.6
+       "multiplier": 2.7
       }
      ],
      "paused": false,
@@ -2218,7 +2312,9 @@
      "position": "PF",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -2233,13 +2329,38 @@
      "alt_lines": 0
     },
     {
+     "player": "Bam Adebayo",
+     "player_short": "B. Adebayo",
+     "team": "MIA",
+     "position": "C",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st Three",
+     "dk_market": "Team 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 3.6
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Aaron Nesmith",
      "player_short": "A. Nesmith",
      "team": "IND",
      "position": "SF",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -2260,7 +2381,9 @@
      "position": "PG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -2275,13 +2398,38 @@
      "alt_lines": 0
     },
     {
+     "player": "Davion Mitchell",
+     "player_short": "D. Mitchell",
+     "team": "MIA",
+     "position": "PG",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st Three",
+     "dk_market": "Team 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.2
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Tyrese Haliburton",
      "player_short": "T. Haliburton",
      "team": "IND",
      "position": "PG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -2296,13 +2444,61 @@
      "alt_lines": 0
     },
     {
+     "player": "Klay Thompson",
+     "player_short": "K. Thompson",
+     "team": "MIA",
+     "position": "SG",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st Three",
+     "dk_market": "Team 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 1.3
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Scottie Barnes",
+     "player_short": "S. Barnes",
+     "team": "TOR",
+     "position": "SF",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st Three",
+     "dk_market": "Team 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.4
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Brandon Miller",
      "player_short": "B. Miller",
      "team": "CHA",
      "position": "SF",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -2317,13 +2513,61 @@
      "alt_lines": 0
     },
     {
+     "player": "Ja'Kobe Walter",
+     "player_short": "J. Walter",
+     "team": "TOR",
+     "position": "SG",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st Three",
+     "dk_market": "Team 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 1.4
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Immanuel Quickley",
+     "player_short": "I. Quickley",
+     "team": "TOR",
+     "position": "SG",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st Three",
+     "dk_market": "Team 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 1.7
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Grayson Allen",
      "player_short": "G. Allen",
      "team": "CHA",
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -2344,7 +2588,9 @@
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
      "line": null,
@@ -2624,7 +2870,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.3
+       "multiplier": 2.7
       }
      ],
      "paused": false,
@@ -2645,7 +2891,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 1.8
+       "multiplier": 2.0
       }
      ],
      "paused": false,
@@ -2674,14 +2920,56 @@
      "alt_lines": 0
     },
     {
-     "player": "Josh Giddey",
-     "player_short": "J. Giddey",
+     "player": "Matas Buzelis",
+     "player_short": "M. Buzelis",
      "team": "CHI",
-     "position": "SG",
+     "position": "PF",
      "game": "BKN @ CHI",
      "start": "2026-12-08T01:10:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Team 1st Three",
+     "dk_market": "Team 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.2
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Stephen Curry",
+     "player_short": "S. Curry",
+     "team": "GSW",
+     "position": "PG",
+     "game": "GSW @ NOP",
+     "start": "2026-12-08T01:10:00.0000000+00:00",
+     "status_tags": [],
+     "market": "Team 1st Three",
+     "dk_market": "Team 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 1.1
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Pelle Larsson",
+     "player_short": "P. Larsson",
+     "team": "MIA",
+     "position": "SG",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
      "status_tags": [
-      "Q"
+      null
      ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
@@ -2697,50 +2985,6 @@
      "alt_lines": 0
     },
     {
-     "player": "Matas Buzelis",
-     "player_short": "M. Buzelis",
-     "team": "CHI",
-     "position": "PF",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [],
-     "market": "Team 1st Three",
-     "dk_market": "Team 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 2.4
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
-     "player": "Stephen Curry",
-     "player_short": "S. Curry",
-     "team": "GSW",
-     "position": "PG",
-     "game": "GSW @ NOP",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [
-      "Q"
-     ],
-     "market": "Team 1st Three",
-     "dk_market": "Team 1st 3PT Made",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 1.1
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Coby White",
      "player_short": "C. White",
      "team": "CHA",
@@ -2748,7 +2992,7 @@
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
      "status_tags": [
-      "Q"
+      null
      ],
      "market": "Team 1st Three",
      "dk_market": "Team 1st 3PT Made",
@@ -2757,6 +3001,29 @@
       {
        "side": "Yes",
        "multiplier": 1.9
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Bobby Portis",
+     "player_short": "B. Portis",
+     "team": "MIA",
+     "position": "PF",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Team 1st Three",
+     "dk_market": "Team 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 2.0
       }
      ],
      "paused": false,
@@ -2771,6 +3038,236 @@
   "1st Dunk": {
    "listed": true,
    "cards": [
+    {
+     "player": "Aaron Nesmith",
+     "player_short": "A. Nesmith",
+     "team": "IND",
+     "position": "SF",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 7.6
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Ivica Zubac",
+     "player_short": "I. Zubac",
+     "team": "IND",
+     "position": "C",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 1.2
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Bam Adebayo",
+     "player_short": "B. Adebayo",
+     "team": "MIA",
+     "position": "C",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 1.7
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Tyrese Haliburton",
+     "player_short": "T. Haliburton",
+     "team": "IND",
+     "position": "PG",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 6.2
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Brandon Miller",
+     "player_short": "B. Miller",
+     "team": "CHA",
+     "position": "SF",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 4.2
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Jakob Poeltl",
+     "player_short": "J. Poeltl",
+     "team": "TOR",
+     "position": "C",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 6.9
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "player_short": "J. Walter",
+     "team": "TOR",
+     "position": "SG",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 4.4
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Scottie Barnes",
+     "player_short": "S. Barnes",
+     "team": "TOR",
+     "position": "SF",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 1.8
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Naz Reid",
+     "player_short": "N. Reid",
+     "team": "CHA",
+     "position": "C",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 8.0
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Moussa Diabate",
+     "player_short": "M. Diabate",
+     "team": "CHA",
+     "position": "C",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 1.4
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
     {
      "player": "Yaxel Lendeborg",
      "player_short": "Y. Lendeborg",
@@ -2919,29 +3416,6 @@
      "alt_lines": 0
     },
     {
-     "player": "Josh Giddey",
-     "player_short": "J. Giddey",
-     "team": "CHI",
-     "position": "SG",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [
-      "Q"
-     ],
-     "market": "1st Dunk",
-     "dk_market": "1st Dunk Scorer",
-     "line": null,
-     "sides": [
-      {
-       "side": "Yes",
-       "multiplier": 13.1
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 0
-    },
-    {
      "player": "Michael Porter Jr.",
      "player_short": "M. Porter Jr.",
      "team": "BKN",
@@ -2955,7 +3429,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.6
+       "multiplier": 3.5
       }
      ],
      "paused": false,
@@ -2976,7 +3450,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 9.3
+       "multiplier": 8.5
       }
      ],
      "paused": false,
@@ -2997,7 +3471,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.8
+       "multiplier": 3.4
       }
      ],
      "paused": false,
@@ -3018,7 +3492,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.5
+       "multiplier": 2.2
       }
      ],
      "paused": false,
@@ -3060,7 +3534,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 2.8
+       "multiplier": 2.9
       }
      ],
      "paused": false,
@@ -3081,7 +3555,122 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 12.0
+       "multiplier": 10.9
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Pelle Larsson",
+     "player_short": "P. Larsson",
+     "team": "MIA",
+     "position": "SG",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 5.3
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Grayson Allen",
+     "player_short": "G. Allen",
+     "team": "CHA",
+     "position": "SG",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 19.7
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Pascal Siakam",
+     "player_short": "P. Siakam",
+     "team": "IND",
+     "position": "PF",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 13.4
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Bobby Portis",
+     "player_short": "B. Portis",
+     "team": "MIA",
+     "position": "PF",
+     "game": "MIA @ IND",
+     "start": "2026-12-08T00:10:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 10.4
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Allen Graves",
+     "player_short": "A. Graves",
+     "team": "TOR",
+     "position": "PF",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "1st Dunk",
+     "dk_market": "1st Dunk Scorer",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 7.2
       }
      ],
      "paused": false,
@@ -3104,7 +3693,7 @@
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
      "status_tags": [
-      "Q"
+      null
      ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
@@ -3126,9 +3715,7 @@
      "position": "PG",
      "game": "GSW @ NOP",
      "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [
-      "Q"
-     ],
+     "status_tags": [],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 2.5,
@@ -3149,14 +3736,16 @@
      "position": "SG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.2
+       "multiplier": 1.1
       }
      ],
      "paused": false,
@@ -3170,14 +3759,16 @@
      "position": "C",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 0.9
+       "multiplier": 1.0
       }
      ],
      "paused": false,
@@ -3191,7 +3782,9 @@
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3212,7 +3805,9 @@
      "position": "SF",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3233,7 +3828,9 @@
      "position": "PG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3254,7 +3851,9 @@
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3266,7 +3865,7 @@
      ],
      "paused": false,
      "locked": false,
-     "alt_lines": 5
+     "alt_lines": 4
     },
     {
      "player": "Pascal Siakam",
@@ -3275,7 +3874,9 @@
      "position": "PF",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 2.5,
@@ -3296,7 +3897,9 @@
      "position": "SF",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3311,13 +3914,38 @@
      "alt_lines": 5
     },
     {
+     "player": "Allen Graves",
+     "player_short": "A. Graves",
+     "team": "TOR",
+     "position": "PF",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Points 1st 3 Mins",
+     "dk_market": "Points 1st 3 Mins",
+     "line": 0.5,
+     "sides": [
+      {
+       "side": "More",
+       "multiplier": 1.2
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 3
+    },
+    {
      "player": "Ja'Kobe Walter",
      "player_short": "J. Walter",
      "team": "TOR",
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3338,7 +3966,9 @@
      "position": "PG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3359,7 +3989,9 @@
      "position": "SF",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3380,7 +4012,9 @@
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3401,7 +4035,9 @@
      "position": "C",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3422,14 +4058,16 @@
      "position": "SG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 0.9
+       "multiplier": 1.0
       }
      ],
      "paused": false,
@@ -3443,7 +4081,9 @@
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3464,7 +4104,9 @@
      "position": "PG",
      "game": "MIA @ IND",
      "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3485,7 +4127,9 @@
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
      "line": 0.5,
@@ -3539,7 +4183,7 @@
      ],
      "paused": false,
      "locked": false,
-     "alt_lines": 4
+     "alt_lines": 5
     },
     {
      "player": "Jeremiah Fears",
@@ -3581,30 +4225,7 @@
      ],
      "paused": false,
      "locked": false,
-     "alt_lines": 3
-    },
-    {
-     "player": "Josh Giddey",
-     "player_short": "J. Giddey",
-     "team": "CHI",
-     "position": "SG",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [
-      "Q"
-     ],
-     "market": "Points 1st 3 Mins",
-     "dk_market": "Points 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 1.0
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 4
+     "alt_lines": 2
     },
     {
      "player": "Mikel Brown Jr.",
@@ -3641,7 +4262,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 2.0
+       "multiplier": 1.9
       }
      ],
      "paused": false,
@@ -3709,7 +4330,7 @@
      ],
      "paused": false,
      "locked": false,
-     "alt_lines": 5
+     "alt_lines": 4
     },
     {
      "player": "Charles Bassey",
@@ -3914,8 +4535,10 @@
      "team": "MIA",
      "position": "SG",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -3937,7 +4560,7 @@
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
      "status_tags": [
-      "Q"
+      null
      ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
@@ -3945,7 +4568,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.6
+       "multiplier": 1.5
       }
      ],
      "paused": false,
@@ -3959,9 +4582,7 @@
      "position": "PG",
      "game": "GSW @ NOP",
      "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [
-      "Q"
-     ],
+     "status_tags": [],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -3982,14 +4603,16 @@
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 0.8
+       "multiplier": 0.7
       }
      ],
      "paused": false,
@@ -4003,7 +4626,9 @@
      "position": "SF",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -4024,14 +4649,16 @@
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 0.9
+       "multiplier": 0.8
       }
      ],
      "paused": false,
@@ -4044,8 +4671,10 @@
      "team": "IND",
      "position": "C",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 1.5,
@@ -4060,13 +4689,38 @@
      "alt_lines": 2
     },
     {
+     "player": "Allen Graves",
+     "player_short": "A. Graves",
+     "team": "TOR",
+     "position": "PF",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Rebounds 1st 3 Mins",
+     "dk_market": "Rebounds 1st 3 Mins",
+     "line": 0.5,
+     "sides": [
+      {
+       "side": "More",
+       "multiplier": 1.0
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 1
+    },
+    {
      "player": "Jakob Poeltl",
      "player_short": "J. Poeltl",
      "team": "TOR",
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -4087,7 +4741,9 @@
      "position": "SF",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -4107,15 +4763,17 @@
      "team": "IND",
      "position": "SF",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.5
+       "multiplier": 1.4
       }
      ],
      "paused": false,
@@ -4128,8 +4786,10 @@
      "team": "IND",
      "position": "PF",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -4149,8 +4809,10 @@
      "team": "IND",
      "position": "PG",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -4170,8 +4832,10 @@
      "team": "MIA",
      "position": "C",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -4192,7 +4856,9 @@
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -4212,15 +4878,17 @@
      "team": "IND",
      "position": "PG",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.8
+       "multiplier": 1.9
       }
      ],
      "paused": false,
@@ -4234,7 +4902,9 @@
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -4254,15 +4924,17 @@
      "team": "MIA",
      "position": "PG",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.9
+       "multiplier": 2.0
       }
      ],
      "paused": false,
@@ -4276,14 +4948,16 @@
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.6
+       "multiplier": 1.5
       }
      ],
      "paused": false,
@@ -4296,8 +4970,10 @@
      "team": "MIA",
      "position": "SG",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Rebounds 1st 3 Mins",
      "dk_market": "Rebounds 1st 3 Mins",
      "line": 0.5,
@@ -4325,7 +5001,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.1
+       "multiplier": 1.0
       }
      ],
      "paused": false,
@@ -4409,7 +5085,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.2
+       "multiplier": 1.3
       }
      ],
      "paused": false,
@@ -4493,7 +5169,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.1
+       "multiplier": 1.0
       }
      ],
      "paused": false,
@@ -4520,29 +5196,6 @@
      "paused": false,
      "locked": false,
      "alt_lines": 2
-    },
-    {
-     "player": "Josh Giddey",
-     "player_short": "J. Giddey",
-     "team": "CHI",
-     "position": "SG",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [
-      "Q"
-     ],
-     "market": "Rebounds 1st 3 Mins",
-     "dk_market": "Rebounds 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 0.9
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 1
     },
     {
      "player": "Brandin Podziemski",
@@ -4684,7 +5337,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 2.1
+       "multiplier": 2.0
       }
      ],
      "paused": false,
@@ -4705,7 +5358,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.7
+       "multiplier": 1.5
       }
      ],
      "paused": false,
@@ -4728,7 +5381,7 @@
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
      "status_tags": [
-      "Q"
+      null
      ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
@@ -4736,7 +5389,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.3
+       "multiplier": 1.2
       }
      ],
      "paused": false,
@@ -4750,9 +5403,7 @@
      "position": "PG",
      "game": "GSW @ NOP",
      "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [
-      "Q"
-     ],
+     "status_tags": [],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -4772,8 +5423,10 @@
      "team": "MIA",
      "position": "SG",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -4794,7 +5447,9 @@
      "position": "SF",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -4809,13 +5464,38 @@
      "alt_lines": 1
     },
     {
+     "player": "Allen Graves",
+     "player_short": "A. Graves",
+     "team": "TOR",
+     "position": "PF",
+     "game": "CHA @ TOR",
+     "start": "2026-12-08T00:40:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
+     "market": "Assists 1st 3 Mins",
+     "dk_market": "Assists 1st 3 Mins",
+     "line": 0.5,
+     "sides": [
+      {
+       "side": "More",
+       "multiplier": 2.4
+      }
+     ],
+     "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
      "player": "Tyrese Haliburton",
      "player_short": "T. Haliburton",
      "team": "IND",
      "position": "PG",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -4835,8 +5515,10 @@
      "team": "IND",
      "position": "PG",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -4856,8 +5538,10 @@
      "team": "MIA",
      "position": "PG",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -4878,7 +5562,9 @@
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -4899,7 +5585,9 @@
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -4919,8 +5607,10 @@
      "team": "IND",
      "position": "PF",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -4940,8 +5630,10 @@
      "team": "IND",
      "position": "SF",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -4961,8 +5653,10 @@
      "team": "IND",
      "position": "C",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -4982,15 +5676,17 @@
      "team": "MIA",
      "position": "C",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.4
+       "multiplier": 1.3
       }
      ],
      "paused": false,
@@ -5003,8 +5699,10 @@
      "team": "MIA",
      "position": "SG",
      "game": "MIA @ IND",
-     "start": "2026-12-08T00:10:00.0000000+00:00",
-     "status_tags": [],
+     "start": "2026-12-08T00:15:00.0000000+00:00",
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
@@ -5025,14 +5723,16 @@
      "position": "SF",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.6
+       "multiplier": 1.7
       }
      ],
      "paused": false,
@@ -5046,14 +5746,16 @@
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.9
+       "multiplier": 2.0
       }
      ],
      "paused": false,
@@ -5067,14 +5769,16 @@
      "position": "SG",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.9
+       "multiplier": 2.0
       }
      ],
      "paused": false,
@@ -5088,14 +5792,16 @@
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.9
+       "multiplier": 2.1
       }
      ],
      "paused": false,
@@ -5109,14 +5815,16 @@
      "position": "C",
      "game": "CHA @ TOR",
      "start": "2026-12-08T00:40:00.0000000+00:00",
-     "status_tags": [],
+     "status_tags": [
+      null
+     ],
      "market": "Assists 1st 3 Mins",
      "dk_market": "Assists 1st 3 Mins",
      "line": 0.5,
      "sides": [
       {
        "side": "More",
-       "multiplier": 2.2
+       "multiplier": 2.3
       }
      ],
      "paused": false,
@@ -5137,7 +5845,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.1
+       "multiplier": 1.2
       }
      ],
      "paused": false,
@@ -5229,29 +5937,6 @@
      "alt_lines": 1
     },
     {
-     "player": "Josh Giddey",
-     "player_short": "J. Giddey",
-     "team": "CHI",
-     "position": "SG",
-     "game": "BKN @ CHI",
-     "start": "2026-12-08T01:10:00.0000000+00:00",
-     "status_tags": [
-      "Q"
-     ],
-     "market": "Assists 1st 3 Mins",
-     "dk_market": "Assists 1st 3 Mins",
-     "line": 0.5,
-     "sides": [
-      {
-       "side": "More",
-       "multiplier": 0.7
-      }
-     ],
-     "paused": false,
-     "locked": false,
-     "alt_lines": 2
-    },
-    {
      "player": "Jalen Smith",
      "player_short": "J. Smith",
      "team": "CHI",
@@ -5265,7 +5950,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.8
+       "multiplier": 1.7
       }
      ],
      "paused": false,
@@ -5349,12 +6034,12 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.4
+       "multiplier": 1.5
       }
      ],
      "paused": false,
      "locked": false,
-     "alt_lines": 0
+     "alt_lines": 1
     },
     {
      "player": "Trey Murphy III",
@@ -5517,7 +6202,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.5
+       "multiplier": 1.7
       }
      ],
      "paused": false,
@@ -5618,27 +6303,27 @@
    ],
    "cards_with_less": 0,
    "multiplier_min": 2.5,
-   "multiplier_max": 6.2,
+   "multiplier_max": 6.3,
    "games": 4,
    "lines": []
   },
   "Team 1st FG": {
-   "cards": 30,
-   "open": 30,
+   "cards": 39,
+   "open": 39,
    "paused": 0,
    "locked": 0,
    "sides_offered": [
     "Yes"
    ],
    "cards_with_less": 0,
-   "multiplier_min": 1.6,
+   "multiplier_min": 1.5,
    "multiplier_max": 3.2,
    "games": 4,
    "lines": []
   },
   "1st Three": {
-   "cards": 33,
-   "open": 33,
+   "cards": 24,
+   "open": 24,
    "paused": 0,
    "locked": 0,
    "sides_offered": [
@@ -5646,13 +6331,13 @@
    ],
    "cards_with_less": 0,
    "multiplier_min": 1.8,
-   "multiplier_max": 10.5,
-   "games": 4,
+   "multiplier_max": 7.5,
+   "games": 3,
    "lines": []
   },
   "Team 1st Three": {
-   "cards": 26,
-   "open": 26,
+   "cards": 33,
+   "open": 33,
    "paused": 0,
    "locked": 0,
    "sides_offered": [
@@ -5665,17 +6350,17 @@
    "lines": []
   },
   "1st Dunk": {
-   "cards": 15,
-   "open": 15,
+   "cards": 29,
+   "open": 29,
    "paused": 0,
    "locked": 0,
    "sides_offered": [
     "Yes"
    ],
    "cards_with_less": 0,
-   "multiplier_min": 1.8,
-   "multiplier_max": 13.1,
-   "games": 2,
+   "multiplier_min": 1.2,
+   "multiplier_max": 19.7,
+   "games": 4,
    "lines": []
   },
   "Points 1st 3 Mins": {
@@ -5688,7 +6373,7 @@
    ],
    "cards_with_less": 0,
    "multiplier_min": 0.7,
-   "multiplier_max": 2.0,
+   "multiplier_max": 1.9,
    "games": 4,
    "lines": [
     0.5,
