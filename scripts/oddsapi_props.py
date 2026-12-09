@@ -165,11 +165,36 @@ def budget():
     return r, u
 
 
+def et_date(t):
+    """ET calendar date (YYYY-MM-DD) of a datetime or an ISO stamp."""
+    return (parse(t) if isinstance(t, str) else t).astimezone(ET).date().isoformat()
+
+
+def own_day(rec):
+    """True when a stored pull was captured on its own slate's ET date. Fix 2 (2026-12-09): two "morning" records on file were
+    captured a day early on a no-game day (slate 2026-11-27 captured 2026-11-26T15:09Z; slate 2026-12-10 captured
+    2026-12-09T18:53Z). They stay on file as they are; a reader must not treat them as the slate's morning pull."""
+    try:
+        return et_date(rec["captured_at"]) == rec["slate_date"]
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
+def morning_record(recs, slate_date=None):
+    """The slate's morning pull among one file's records (read_pulls): the first record labelled morning that was captured on the
+    slate's own ET date, or None. Every extract that wants "the morning pull" goes through this (never `label == "morning"` alone)."""
+    ok = [r for r in recs if r.get("label") == "morning" and own_day(r) and (slate_date is None or r.get("slate_date") == slate_date)]
+    return sorted(ok, key=lambda r: r["captured_at"])[0] if ok else None
+
+
 def ledger_has(slate_date, label):
+    """One pull per label per slate. A morning row locks the slate only if it was pulled on the slate's own ET date (Fix 2,
+    2026-12-09): a day-early morning row no longer blocks the real morning pull."""
     if not LEDGER.exists():
         return False
     with open(LEDGER, newline="", encoding="utf-8") as f:
-        return any(r["slate_date"] == slate_date and r["label"] == label and r["status"] == "ok" and (num(r["games_requested"]) or 0) > 0 for r in csv.DictReader(f))
+        return any(r["slate_date"] == slate_date and r["label"] == label and r["status"] == "ok" and (num(r["games_requested"]) or 0) > 0
+                   and (label != "morning" or et_date(r["pulled_at"]) == slate_date) for r in csv.DictReader(f))
 
 
 def due(listing, t, event):
@@ -187,7 +212,11 @@ def due(listing, t, event):
         return (None, f"{day}: pretip already pulled") if ledger_has(day, "pretip") else ("pretip", f"{day}: {mins:.0f} min before the earliest tip")
     if event == "push" and len(today) >= BOARD_GAMES and BOARD_MIN[1] <= mins <= BOARD_MIN[0] and not ledger_has(day, "board"):
         return "board", f"{day}: {len(today)} games, board push {mins:.0f} min before the earliest tip"
-    if MORNING_UTC[0] <= t.hour < MORNING_UTC[1] and t.date().isoformat() <= day and not ledger_has(day, "morning"):
+    # Fix 2 (2026-12-09): a morning pull fires only on its own slate's ET date. Was `t.date() <= day`, which let a no-game day pull
+    # the NEXT slate as its "morning" (books had barely posted) and lock out the real morning pull through the ledger.
+    if MORNING_UTC[0] <= t.hour < MORNING_UTC[1] and et_date(t) != day:
+        return None, f"{day}: nothing due (the earliest untipped game is on {day}, today is {et_date(t)} ET: a morning pull fires only on its own slate's date)"
+    if MORNING_UTC[0] <= t.hour < MORNING_UTC[1] and not ledger_has(day, "morning"):
         return "morning", f"{day}: morning window, {mins:.0f} min before the earliest tip"
     return None, f"{day}: nothing due ({mins:.0f} min before the earliest tip; morning {'done' if ledger_has(day, 'morning') else 'not yet / window closed'}, pretip opens at {PRETIP_MIN} min)"
 
@@ -212,6 +241,8 @@ def pull(label, push=False):
         sys.exit(f"[oddsapi-props] events listing HTTP {r.status_code}: no pull")
     listing = r.json(); remaining = num(u["x-requests-remaining"])
     todo, skipped, slate_date = untipped(listing, t)
+    if label == "morning" and slate_date and et_date(t) != slate_date:      # Fix 2 (2026-12-09): never file a day-early capture as a slate's morning pull
+        print(f"[oddsapi-props] morning refused: the earliest untipped game is on {slate_date}, today is {et_date(t)} ET. Nothing pulled, no credits spent."); return None
     projected = len(MARKETS) * len(todo)
     spent = ledger_today(day_utc)
     base = {"pulled_at": iso(t), "label": label, "slate_date": slate_date or "", "games_skipped_tipped": skipped, "projected": projected, "remaining_before": remaining}
