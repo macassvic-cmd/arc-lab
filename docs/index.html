@@ -165,36 +165,23 @@ h2{font:700 26px var(--display);margin:28px 0 8px}
   <p class="sub" id="status">Loading tonight's slate…</p>
   <p id="fresh"></p>
   <nav role="tablist">
-    <button role="tab" data-tab="threes" aria-selected="true">Threes</button>
-    <button role="tab" data-tab="props" aria-selected="false">Props</button>
+    <button role="tab" data-tab="ladders" aria-selected="true">Ladders</button>
     <button role="tab" data-tab="firstbasket" aria-selected="false">First Basket</button>
-    <button role="tab" data-tab="fantasy" aria-selected="false">Fantasy Points</button>
-    <button role="tab" data-tab="slips" aria-selected="false">Slips</button>
-    <button role="tab" data-tab="opening3" aria-selected="false">Opening 3</button>
     <button role="tab" data-tab="sam" aria-selected="false">Sam Method</button>
     <button role="tab" data-tab="pick6" aria-selected="false">Pick6</button>
     <button role="tab" data-tab="results" aria-selected="false">Results</button>
     <a class="navlink" href="performance.html">Performance</a>
-    <a class="navlink" href="backtest.html" style="margin-left:0">Backtest</a>
   </nav>
 </header>
 
 <main>
   <div class="controls" id="gameChips"></div>
 
-  <section id="threes">
-    <div class="strip" id="ls3"></div>
-    <div class="controls">
-      <input type="search" id="q3" placeholder="Search player" aria-label="Search player">
-      <span id="posChips3"></span>
+  <section id="ladders">
+    <div class="controls"><span id="lviewChips"></span>
       <label class="inline">Break-even % <input type="number" id="be" min="50" max="70" step="0.1"></label>
     </div>
-    <div id="outs3"></div>
-    <div class="scroll"><table id="t3"></table></div>
-    <p class="foot">Ladder shows the chance of making at least 1, 2, 3, 4 and 5 threes. Opp rank is how many threes tonight's opponent allowed to this position last season, adjusted for minutes: 1 gave up the most, 30 the fewest. Descriptive only; the projection nudges at most ±2% from it. Bars show makes over the last 10 games, green when they cleared the line.</p>
-  </section>
-
-  <section id="props" hidden>
+    <div id="props">
     <div class="strip" id="lsP"></div>
     <div class="controls">
       <select id="stat" aria-label="Stat">
@@ -205,31 +192,18 @@ h2{font:700 26px var(--display);margin:28px 0 8px}
       <input type="search" id="qp" placeholder="Search player" aria-label="Search player">
     </div>
     <div class="scroll"><table id="tp"></table></div>
-    <p class="foot">Line is the main Underdog line from the latest board capture when the player has one (labelled Underdog), otherwise the model's fair line (the x.5 where P(over) is nearest 50%, labelled Fair). Over is the model's chance of clearing that line. Edit any line to see the chance of going over. The Ladder tonight strip ranks the Underdog-lined rows by edge against the break-even % set on the Threes tab.</p>
-  </section>
-
-  <section id="opening3" hidden>
-    <p class="sub" id="o3Note"></p>
-    <div class="controls" id="o3Season"></div>
-    <p class="foot">The first three minutes of every game (first quarter, clock 9:00 or more) and the game's firsts, read from ESPN play-by-play structured fields only (three seasons, regular season and playoffs; collected each morning, append-only by game). First basket = first made field goal; first assist = the second participant on a made field goal; first rebound = the first rebound credited to a player (team rebounds credit nobody); first 3 = first made three; first dunk = first made shot ESPN types as a dunk. Rate = count per start, never shown without the starts. Display only: nothing here feeds a model or a grade. Store: <code>data/opening3_games.csv</code>, <code>data/opening3_players.csv</code>.</p>
-    <div id="o3Cards" class="o3Cards"></div>
-    <h2>Players <span class="fbMeta" id="o3TableNote"></span></h2>
-    <div class="scroll"><table id="to3" class="fbTable fbWide"></table></div>
-    <div id="o3Latest"></div>
-  </section>
-
-  <section id="fantasy" hidden>
-    <div class="controls">
-      <input type="search" id="qf" placeholder="Search player" aria-label="Search player">
+    <p class="foot">Line is the main Underdog line from the latest board capture when the player has one (labelled Underdog), otherwise the model's fair line (the x.5 where P(over) is nearest 50%, labelled Fair). Over is the model's chance of clearing that line. Edit any line to see the chance of going over. The Ladder tonight strip ranks the Underdog-lined rows by edge against the break-even % set above.</p>
     </div>
-    <p class="foot" id="fpxNote"></p>
-    <div class="fpwrap"><table id="tf"></table></div>
-    <p class="foot fn">Underdog scoring: PTS + 1.2 REB + 1.5 AST + 3 STL + 3 BLK &minus; TO.</p>
-    <p class="foot fn"><b>Hit rate measures accuracy, not profit. Pricing study, paper only.</b> Proj FP is the mean of 10,000 joint simulations. P(over) is the model's chance the player clears the Underdog line; Edge is P(over) minus the price's break-even, in points. PP line is PrizePicks' standard Fantasy Score line (same scoring), shown with its difference from the UD line; both books' lines are graded on the Performance page. Rule: <code>backtests/fantasy_points_v1_rule.md</code>; graded record on the <a href="performance.html#fpSec">Performance page</a>.</p>
-    <h3 class="v2h">FP v2 - paper study</h3>
-    <p class="foot fn" id="fpv2Note"></p>
-    <div class="scroll"><table id="tf2"></table></div>
-    <p class="foot fn">v2 = the same joint sim with a wider minutes draw plus a short-night mixture, rates blended toward this season (w = GP/(GP+10)), and P(over) through a frozen isotonic map. Paper study until its calibration and market verdicts render, both at 800 lines (a no-verdict checkpoint table at 200; Amendment 1, 2026-10-28). Rule: <code>backtests/fantasy_points_v2_rule.md</code>; record on the <a href="performance.html#fpV2Sec">Performance page</a>.</p>
+    <div id="threes" hidden>
+    <div class="strip" id="ls3"></div>
+    <div class="controls">
+      <input type="search" id="q3" placeholder="Search player" aria-label="Search player">
+      <span id="posChips3"></span>
+    </div>
+    <div id="outs3"></div>
+    <div class="scroll"><table id="t3"></table></div>
+    <p class="foot">Ladder shows the chance of making at least 1, 2, 3, 4 and 5 threes. Opp rank is how many threes tonight's opponent allowed to this position last season, adjusted for minutes: 1 gave up the most, 30 the fewest. Descriptive only; the projection nudges at most ±2% from it. Bars show makes over the last 10 games, green when they cleared the line.</p>
+    </div>
   </section>
 
   <section id="pick6" hidden>
@@ -253,19 +227,21 @@ h2{font:700 26px var(--display);margin:28px 0 8px}
     <div id="samHis"></div>
     <div id="samMethod"></div>
   </section>
-  <section id="slips" hidden>
-    <p class="sub" id="slNote"></p>
-    <p class="foot"><b>Raw, uncalibrated model probabilities.</b> FP v2 is mid-gate and the ladder recalibration read is pending; the joint number is a ranking aid, not a promised hit rate. Selection only (no model math): three nested Underdog slips, 3 in 6 in 8, from the model's existing outputs. Every leg is projected 20+ minutes with raw P &ge; 57%, one leg per game and per player, ranked by raw P. Rebuilt on each data build until the slate's earliest tip, then frozen and graded from the box score (More hits when actual &gt; line, Less when actual &lt; line; no minutes or a push = void leg, and a slip with a void leg is not hit). Log: <code>data/slips_log.jsonl</code>.</p>
-    <p class="foot" id="slRecord"></p>
-    <div id="slSlips"></div>
-    <p class="foot" id="slExcluded"></p>
-  </section>
-
   <section id="firstbasket" hidden>
     <p class="sub" id="fbNote"></p>
     <p class="foot"><b>Hit rate measures accuracy, not profit. Edge requires comparing to prices.</b> Graded record on the <a href="performance.html#fbSec">Performance page</a>.</p>
     <p class="foot" id="fbOverride"></p>
     <div id="fbGames"></div>
+    <div id="opening3">
+    <h2>Opening 3</h2>
+    <p class="sub" id="o3Note"></p>
+    <div class="controls" id="o3Season"></div>
+    <p class="foot">The first three minutes of every game (first quarter, clock 9:00 or more) and the game's firsts, read from ESPN play-by-play structured fields only (three seasons, regular season and playoffs; collected each morning, append-only by game). First basket = first made field goal; first assist = the second participant on a made field goal; first rebound = the first rebound credited to a player (team rebounds credit nobody); first 3 = first made three; first dunk = first made shot ESPN types as a dunk. Rate = count per start, never shown without the starts. Display only: nothing here feeds a model or a grade. Store: <code>data/opening3_games.csv</code>, <code>data/opening3_players.csv</code>.</p>
+    <div id="o3Cards" class="o3Cards"></div>
+    <h2>Players <span class="fbMeta" id="o3TableNote"></span></h2>
+    <div class="scroll"><table id="to3" class="fbTable fbWide"></table></div>
+    <div id="o3Latest"></div>
+    </div>
   </section>
 
   <section id="results" hidden>
@@ -286,14 +262,31 @@ h2{font:700 26px var(--display);margin:28px 0 8px}
 
 <script src="pick6_builder.js"></script>
 <script>
-const S = {tab:"threes", game:"all", pos3:"all", stat:"pts", sortF:"fp",
+const S = {tab:"ladders", lview:"props", game:"all", pos3:"all", stat:"pts", sortF:"fp",
            sort3:"p2", sortP:"mean", lines:{}, edits:{}, be:55, o3Season:null, sortO3:"win_pts"};
 try { S.be = parseFloat(localStorage.getItem("arc_be")) || 55; } catch(e) {}
-if(["threes","props","firstbasket","fantasy","slips","opening3","sam","pick6","results"].includes(location.hash.slice(1))){ S.tab = location.hash.slice(1); document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-selected", x.dataset.tab===S.tab)); ["threes","props","firstbasket","fantasy","slips","opening3","sam","pick6","results"].forEach(id=>document.getElementById(id).hidden = id!==S.tab); }
 const $ = id => document.getElementById(id);
+// Site cleanup 2026-12-09 (display only): five tabs. Old hashes never land on a blank page: #threes / #props open the merged Ladders
+// tab on that view, #opening3 opens First Basket (the Opening 3 section sits below it), #fantasy / #slips / anything else = default tab.
+const TABS = ["ladders","firstbasket","sam","pick6","results"];
+const LEGACY_HASH = {threes:["ladders","threes"], props:["ladders","props"], opening3:["firstbasket",null]};
+let pendingScroll = null;
+function showTab(){
+  document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-selected", x.dataset.tab===S.tab));
+  TABS.forEach(id=>$(id).hidden = id!==S.tab);
+  $("props").hidden = S.lview!=="props"; $("threes").hidden = S.lview!=="threes";
+}
+function route(){
+  const h = location.hash.slice(1);
+  if(TABS.includes(h)) S.tab = h;
+  else if(LEGACY_HASH[h]){ S.tab = LEGACY_HASH[h][0]; if(LEGACY_HASH[h][1]) S.lview = LEGACY_HASH[h][1]; if(h==="opening3") pendingScroll = "opening3"; }
+  else S.tab = "ladders";
+  showTab();
+}
+route();
 const POS = ["PG","SG","SF","PF","C"];
 const LINE_KEY = {"3PM":"tpm","3PT":"tpm","PTS":"pts","REB":"reb","AST":"ast"};   // CEO ruling 2026-10-27: main UD lines for every ladder stat (Fantasy Points via fp_pricing.json; no PRA)
-let P = null, N = [], R = null, FB = null, FPX = null, PPX = null, FPV2 = null, FBM = null, LG = null, FBL = null, SL = null, O3 = null, SM = null, P6 = null, LPL = null;   // SL = Slips tonight (docs/data/slips.json, slips.py); O3 = Opening 3 (docs/data/opening3.json, opening3.py)   // FBL = first-basket confirmed-lineup marker (docs/data/first_basket_lineups.json, health workflow)   // LG = Ladder Tonight graded overlay (docs/data/ladder_graded.json, written by the grading run)   // FBM = first-basket METHOD layer (docs/data/first_basket_method.json)
+let P = null, N = [], R = null, FB = null, FBM = null, LG = null, FBL = null, O3 = null, SM = null, P6 = null, LPL = null;   // SL = Slips tonight (docs/data/slips.json, slips.py); O3 = Opening 3 (docs/data/opening3.json, opening3.py)   // FBL = first-basket confirmed-lineup marker (docs/data/first_basket_lineups.json, health workflow)   // LG = Ladder Tonight graded overlay (docs/data/ladder_graded.json, written by the grading run)   // FBM = first-basket METHOD layer (docs/data/first_basket_method.json)
 
 const norm = s => (s||"").normalize("NFKD").replace(/[^\w ]/g,"").toLowerCase()
   .replace(/\b(jr|sr|ii|iii|iv)\b/g,"").replace(/\s+/g," ").trim();
@@ -524,50 +517,6 @@ function renderResults(){
   $("rnote").textContent = `Picks are props where the model's chance beat break-even by ${Math.round(R.min_edge*100)}+ points. Entry is the first time that happened; close is the last line captured before tip. Updated ${ago(R.updated)}.`;
 }
 
-function renderFantasy(){
-  const q = norm($("qf").value);
-  const pr = FPX && P && FPX.slate_date===P.date ? FPX : null;
-  const lines = {};   // one priced row per player: the over (higher) side, as the grid reads P(over) / Edge for the over
-  for(const r of (pr?.fp_lines||[])){ if(r.side!=="higher") continue; const k = norm(r.player); if(!lines[k] || (r.edge??-9) > (lines[k].edge??-9)) lines[k] = r; }
-  let rows = active().filter(p=>p.fp && (!q||norm(p.name).includes(q))).map(p=>{ const l = lines[norm(p.name)]; return {p, l, fp:p.fp.mean, edge: l ? l.edge : null}; });
-  const k = S.sortF;
-  rows.sort((a,b)=> k==="edge" ? ((b.edge??-9)-(a.edge??-9)) || (b.fp-a.fp) : k==="min" ? b.p.min-a.p.min : b.fp-a.fp);
-  const capAt = FPX ? new Date(FPX.captured_at).toLocaleString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}) + " ET" : "";
-  const priced = !FPX ? "0 priced" : FPX.capture_ok===false ? `not priced (${FPX.capture_check})` : `${FPX.fp_lines_priced} priced${pr?"":" (another slate date)"}`;
-  $("fpxNote").textContent = !FPX ? "Underdog board captured: none yet \u00b7 0 FP entries \u00b7 0 priced"
-    : `Underdog board captured ${capAt} (${ago(FPX.captured_at)}) \u00b7 ${FPX.fp_entries} FP entries \u00b7 ${priced}`;
-  const price = l => l.convention==="book" && l.decimal!=null ? Number(l.decimal).toFixed(2) : `${l.mult}\u00d7`;
-  const ppl = {};   // PrizePicks standard Fantasy Score line per player for this slate (display only; P(over) and Edge stay at the UD line)
-  for(const r of (PPX && P && PPX.ok ? PPX.lines||[] : [])){ if(r.date===P.date) ppl[norm(r.player)] = r; }
-  const dlt = d => (d>0?"+":d<0?"\u2212":"") + String(Math.round(Math.abs(d)*100)/100) + " vs UD";
-  const head = `<colgroup><col><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c7"><col class="c5"><col class="c6"></colgroup>
-    <thead><tr><th>Player</th><th data-k="min">Min</th><th data-k="fp">Proj FP</th><th>UD line</th><th>Price</th><th>PP line</th><th>P(over)</th><th data-k="edge">Edge</th></tr></thead>`;
-  const body = rows.map(({p,l,fp,edge})=>`<tr>
-    <td><div class="pn"><span class="name">${p.name}</span></div><div class="meta"><span class="mt">${p.pos} ${p.team} ${p.home?"vs":"@"} ${p.opp}</span>${(p.flags||[]).includes("B2B")?'<span class="flag">B2B</span>':""}</div></td>
-    <td>${p.min.toFixed(0)}</td><td class="big">${fp.toFixed(1)}</td>
-    ${l?`<td>${l.line}</td><td>${price(l)}</td>`:`<td class="dash">\u2013</td><td class="dash">\u2013</td>`}
-    ${(pp=>pp?`<td>${pp.line}${l?`<span class="meta d">${dlt(pp.line-l.line)}</span>`:""}</td>`:`<td class="dash">\u2013</td>`)(ppl[norm(p.name)])}
-    ${l?`<td class="big">${pct(l.p_model)}</td><td class="${edge>=.03?"pos":edge<0?"neg":""}">${edge==null?"\u2013":(edge>=0?"+":"")+(100*edge).toFixed(1)}</td>`
-       :`<td class="dash">\u2013</td><td class="dash">\u2013</td>`}</tr>`).join("");
-  $("tf").innerHTML = rows.length ? head + `<tbody>${body}</tbody>` : `<tbody><tr><td class="empty">${P?.players?.some(p=>p.fp) ? "No players match." : "No fantasy-points projections yet: they ship with the next model build."}</td></tr></tbody>`;
-  sortable($("tf"), null, null, v=>S.sortF=v);
-  renderFPv2(q);
-}
-
-function renderFPv2(q){
-  // Display only: v2 pricing JSON (frozen pair + frozen map) next to the v1 projection; the v1 grid above is untouched.
-  const v2 = FPV2 && P && FPV2.slate_date===P.date && FPV2.lines ? FPV2 : null;
-  const anyV2 = (P?.players||[]).some(p=>p.fp_v2);
-  if(!anyV2 && !v2){ $("fpv2Note").textContent = "FP v2 is not live yet: the pair and the map freeze after the backtest gate."; $("tf2").innerHTML = ""; return; }
-  $("fpv2Note").textContent = v2 ? `Pair: sd \u00d7 ${v2.pair?.sd_factor} \u00b7 q ${v2.pair?.q} \u00b7 map n ${v2.map?.n||"\u2013"} \u00b7 ${v2.lines_priced} UD lines priced from the ${ago(v2.captured_at)} capture` : "v2 distributions shipped; no Underdog FP lines priced for this slate yet.";
-  const byName = {}; for(const r of (v2?.lines||[])) byName[norm(r.player)] = r;
-  const rows = active().filter(p=>p.fp_v2 && (!q||norm(p.name).includes(q))).map(p=>({p, l: byName[norm(p.name)]})).sort((a,b)=>b.p.fp_v2.mean-a.p.fp_v2.mean);
-  const be = r => r.decimal_higher ? 1/Number(r.decimal_higher) : null;
-  $("tf2").innerHTML = `<thead><tr><th>Player</th><th>v2 FP</th><th>v1 FP</th><th>GP \u00b7 w</th><th>UD line</th><th>P(over) cal</th><th>Book</th><th>Edge</th></tr></thead><tbody>${rows.map(({p,l})=>{ const b = l ? be(l) : null, e = (l && b!=null) ? l.p_cal - b : null;
-    return `<tr><td><span class="name">${p.name}</span><div class="meta">${p.pos} ${p.team} ${p.home?"vs":"@"} ${p.opp}</div></td><td class="big">${p.fp_v2.mean.toFixed(1)}</td><td>${p.fp?p.fp.mean.toFixed(1):"\u2013"}</td><td>${p.fp_v2.gp} \u00b7 ${p.fp_v2.w.toFixed(2)}</td>
-      ${l?`<td>${l.line}</td><td class="big">${pct(l.p_cal)}<span class="meta">raw ${pct(l.p_raw)}</span></td><td>${l.p_book_novig==null?"\u2013":pct(l.p_book_novig)}</td><td class="${e!=null&&e>=.03?"pos":e!=null&&e<0?"neg":""}">${e==null?"\u2013":(e>=0?"+":"")+(100*e).toFixed(1)}</td>`:`<td class="dash">\u2013</td><td class="dash">\u2013</td><td class="dash">\u2013</td><td class="dash">\u2013</td>`}</tr>`; }).join("") || `<tr><td class="empty">No v2 projections for this filter.</td></tr>`}</tbody>`;
-}
-
 function renderFirstBasket(){
   if(!FB || !FB.games){ $("fbNote").textContent = "No pre-tip snapshot for tonight yet. The first-basket log is written before tip by the update workflow."; $("fbGames").innerHTML = ""; $("fbOverride").textContent = ""; return; }
   const ptTime = iso => new Date(iso).toLocaleTimeString("en-US",{timeZone:"America/Los_Angeles",hour:"numeric",minute:"2-digit"}) + " PT";
@@ -746,61 +695,28 @@ function renderSam(){
   $("samMethod").innerHTML = `<h2>Method</h2><ol class="foot">${(SM.method || []).map(m => `<li>${esc(m)}</li>`).join("")}</ol><p class="foot">${SM.guard ? esc(SM.guard.text) + " " : ""}${(SM.readings || []).map(esc).join(" ")} Updated ${esc(SM.generated)}.</p>`;
 }
 
-function renderSlips(){
-  // Display only (2026-11-04): docs/data/slips.json from slips.py. Legs, raw P, joint P and the hit / miss / void marks are the builder's
-  // (box-score grade); nothing is re-derived or filtered here. Shows today's slate and, when it is a different date, the latest FINAL slate.
-  const ptTime = iso => iso ? new Date(iso).toLocaleTimeString("en-US",{timeZone:"America/Los_Angeles",hour:"numeric",minute:"2-digit"}) + " PT" : "\u2013";
-  const dname = d => new Date(d+"T12:00:00").toLocaleDateString(undefined,{weekday:"long",month:"short",day:"numeric"});
-  const p1 = x => (100*x).toFixed(1)+"%";
-  if(!SL || !SL.today){ $("slNote").textContent = "No slips yet: the update workflow builds them before the slate's earliest tip."; $("slSlips").innerHTML = ""; $("slRecord").textContent = ""; $("slExcluded").textContent = ""; return; }
-  const T = SL.today, dates = SL.dates||{}, rec = SL.record||{};
-  $("slRecord").innerHTML = "Slips record (graded slates; slips only, separate from the ladder and FP records): " +
-    [3,6,8].map(n=>`${n}-leg <b>${rec[n]?.record||"0-0"}</b>${rec[n]?.with_void?` <span class="fbMeta">(${rec[n].with_void} not hit on a void leg)</span>`:""}`).join(" &middot; ");
-  const today = T.date ? dates[T.date] : null;
-  const nb = Object.values(T.not_built||{});
-  if(!T.date) $("slNote").textContent = "No slate yet.";
-  else if(!today) $("slNote").textContent = `${dname(T.date)}: no slips built yet${T.frozen?" (the slate's earliest tip has passed; nothing is built after it)":""}${nb.length?` \u2014 ${nb.join("; ")}`:""}. Checked ${ago(T.checked_at)}.`;
-  else $("slNote").textContent = `${dname(T.date)}: ${today.slips.length} slip${today.slips.length===1?"":"s"} ${today.final?"FINAL, graded from the box score":T.frozen?`frozen at the earliest tip (${ptTime(T.earliest_tip)})`:`open until the earliest tip (${ptTime(T.earliest_tip)}); rebuilt on each data build`}; last build ${ago(today.slips[0].built_at)} (${today.builds} build${today.builds===1?"":"s"} logged)${nb.length?`; ${nb.join("; ")}`:""}.`;
-  const legRow = lg => { const st = lg.status||"pending";
-    const mark = st==="hit" ? `<span class="pos">HIT</span>` : st==="miss" ? `<span class="neg">MISS</span>` : st==="void" ? `<span class="fbBadge">VOID</span> <span class="fbMeta">${lg.reason||""}</span>` : `<span class="fbMeta">pending</span>`;
-    return `<tr class="${st==="void"?"fbVoid":""}"><td><span class="name">${lg.player}</span><div class="meta">${lg.team} v ${lg.opp} &middot; tip ${ptTime(lg.tip)} &middot; ${lg.min==null?"":lg.min.toFixed(0)+" min proj"}</div></td><td>${lg.stat}</td><td>${lg.side}</td><td>${lg.line}</td><td class="big">${p1(lg.p)}${revInline(!!LADDER_KEY[lg.stat] && overIsRev(lg.line, lg.line))}</td><td>${lg.actual==null?"\u2013":lg.actual}</td><td>${mark}</td></tr>`; };
-  const slipBlock = s => `<div class="fbGame"><h2>${s.size}-leg <span class="fbMeta">joint raw P ${p1(s.joint_p)}${s.status==="hit"?' &middot; <span class="pos">HIT</span>':s.status==="miss"?` &middot; <span class="neg">${s.voids?"NOT HIT":"MISS"}</span>${s.voids?` <span class="fbBadge">${s.voids} void leg${s.voids===1?"":"s"}</span>`:""}`:""}</span></h2>
-    <p class="fbTop fbMeta">${SL.honesty}</p>${(LPL && LPL.active) ? `<p class="revNote">${LPL.label}: every points, rebounds, assists or threes leg below is a playable-rung probability (the over or under of an Underdog main line). ${LPL.why || ""}</p>` : ""}
-    <div class="scroll"><table class="fbTable fbWide"><thead><tr><th>Player</th><th>Stat</th><th>Side</th><th>UD line</th><th>Raw P</th><th>Actual</th><th>Result</th></tr></thead><tbody>${s.legs.map(legRow).join("")}</tbody></table></div></div>`;
-  const dateBlock = (d, label) => `<div class="slDate"><h2>${dname(d.date)} <span class="fbBadge${d.final?" fbConf":""}">${label}</span> <span class="fbMeta">built ${new Date(d.slips[0].built_at).toLocaleString("en-US",{timeZone:"America/Los_Angeles",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})} PT${d.slips[0].lines_captured_at?`, FP lines captured ${ago(d.slips[0].lines_captured_at)}`:""}</span></h2>${d.slips.map(slipBlock).join("")}</div>`;
-  const blocks = [];
-  if(today) blocks.push(dateBlock(today, today.final?"FINAL":T.frozen?"FROZEN":"OPEN"));
-  const lastFinal = Object.values(dates).filter(d=>d.final && d.date!==T.date).sort((a,b)=>a.date<b.date?1:-1)[0];
-  if(lastFinal) blocks.push(dateBlock(lastFinal, "FINAL"));
-  $("slSlips").innerHTML = blocks.join("") || "";
-  const ex = T.excluded_by_minutes||[], c = T.counts||{};
-  $("slExcluded").innerHTML = T.date && today ? `Excluded by the minutes floor (projected &lt; 20, no exceptions)${ex.length?": "+ex.map(x=>`<b>${x.player}</b> ${x.stat} ${x.side} ${x.line} (raw P ${p1(x.p)}, ${x.min==null?"no minutes projection":x.min.toFixed(1)+" min"})`).join("; "):""}. ${T.legs_considered} lined legs considered: ${c.minutes_floor||0} under the minutes floor, ${c.no_minutes||0} without a minutes projection, ${c.probability_floor||0} under the 57% floor, ${T.qualifying} qualifying, ${T.pickable} pickable after one per game and one per player.` : "";
-}
-
 function render(){
   const games = (P?.games||[]).map(g=>[[g.home,g.away].sort().join("-"), `${g.away} @ ${g.home}`]);
   chips($("gameChips"), [["all","All games"], ...games], S.game, v=>{S.game=v; render();});
-  $("gameChips").hidden = S.tab==="results"||S.tab==="slips"||S.tab==="opening3"||S.tab==="sam"||S.tab==="pick6";
+  $("gameChips").hidden = S.tab==="results"||S.tab==="sam"||S.tab==="pick6";
+  chips($("lviewChips"), [["props","Props"],["threes","3PT"]], S.lview, v=>{S.lview=v; showTab(); render();});
   chips($("posChips3"), [["all","All"], ...POS.map(p=>[p,p])], S.pos3, v=>{S.pos3=v; render();});
-  if(S.tab==="threes") renderThrees();
-  if(S.tab==="props") renderProps();
-  if(S.tab==="firstbasket") renderFirstBasket();
-  if(S.tab==="fantasy") renderFantasy();
-  if(S.tab==="slips") renderSlips();
-  if(S.tab==="opening3") renderOpening3();
+  if(S.tab==="ladders"){ if(S.lview==="threes") renderThrees(); else renderProps(); }
+  if(S.tab==="firstbasket"){ renderFirstBasket(); renderOpening3(); }
   if(S.tab==="sam") renderSam();
   if(S.tab==="pick6") renderPick6();
   if(S.tab==="results") renderResults();
+  if(pendingScroll){ const el = $(pendingScroll); pendingScroll = null; setTimeout(()=>el.scrollIntoView(), 0); }
 }
 
 document.querySelector("nav").onclick = e => {
   const b = e.target.closest("button"); if(!b) return;
   S.tab = b.dataset.tab;
-  document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-selected", x===b));
-  ["threes","props","firstbasket","fantasy","slips","opening3","sam","pick6","results"].forEach(id=>$(id).hidden = id!==S.tab);
+  showTab();
   render();
 };
-$("q3").oninput = render; $("qp").oninput = render; $("qf").oninput = render;
+$("q3").oninput = render; $("qp").oninput = render;
+window.addEventListener("hashchange", () => { route(); render(); });
 $("stat").onchange = e => { S.stat = e.target.value; render(); };
 $("be").value = S.be;
 $("be").onchange = e => { S.be = parseFloat(e.target.value)||55; try{localStorage.setItem("arc_be", S.be);}catch(_){} render(); };
@@ -818,7 +734,7 @@ function freshness(L){
 
 async function boot(){
   [P, N, R, FB] = await Promise.all([load("data/projections.json", null), load("data/news.json", []), load("data/results.json", null), load("data/first_basket_today.json", null)]);
-  const L = await load("data/lines.json", null); FPX = await load("data/fp_pricing.json", null); PPX = await load("data/pp_pricing.json", null); FPV2 = await load("data/fp_v2_pricing.json", null); FBM = await load("data/first_basket_method.json", null); LG = await load("data/ladder_graded.json", null); FBL = await load("data/first_basket_lineups.json", null); SL = await load("data/slips.json", null); SM = await load("data/sam_method.json", null); LPL = await load("data/ladder_playable.json", null); P6 = await load("data/pick6_tonight.json", null); O3 = await load("data/opening3.json", null);
+  const L = await load("data/lines.json", null); FBM = await load("data/first_basket_method.json", null); LG = await load("data/ladder_graded.json", null); FBL = await load("data/first_basket_lineups.json", null); SM = await load("data/sam_method.json", null); LPL = await load("data/ladder_playable.json", null); P6 = await load("data/pick6_tonight.json", null); O3 = await load("data/opening3.json", null);
   S.lines = {};
   freshness(L);
   for(const l of (L?.lines||[])){ const k = LINE_KEY[String(l.stat).toUpperCase()]; if(k) S.lines[`${norm(l.player)}:${k}`] = +l.line; }
@@ -831,7 +747,7 @@ async function boot(){
   render();
 }
 boot();
-setInterval(async()=>{ N = await load("data/news.json", N); P = await load("data/projections.json", P); FB = await load("data/first_basket_today.json", FB); FPX = await load("data/fp_pricing.json", FPX); PPX = await load("data/pp_pricing.json", PPX); FPV2 = await load("data/fp_v2_pricing.json", FPV2); FBM = await load("data/first_basket_method.json", FBM); LG = await load("data/ladder_graded.json", LG); FBL = await load("data/first_basket_lineups.json", FBL); SL = await load("data/slips.json", SL); SM = await load("data/sam_method.json", SM); LPL = await load("data/ladder_playable.json", LPL); P6 = await load("data/pick6_tonight.json", P6); O3 = await load("data/opening3.json", O3); render(); }, 60000);
+setInterval(async()=>{ N = await load("data/news.json", N); P = await load("data/projections.json", P); FB = await load("data/first_basket_today.json", FB); FBM = await load("data/first_basket_method.json", FBM); LG = await load("data/ladder_graded.json", LG); FBL = await load("data/first_basket_lineups.json", FBL); SM = await load("data/sam_method.json", SM); LPL = await load("data/ladder_playable.json", LPL); P6 = await load("data/pick6_tonight.json", P6); O3 = await load("data/opening3.json", O3); render(); }, 60000);
 </script>
 </body>
 </html>
