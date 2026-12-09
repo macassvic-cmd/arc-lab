@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-09T00:53:22Z",
+ "captured_at": "2026-12-09T01:23:28Z",
  "source": "pick6.draftkings.com, logged out, visible Chrome with its own profile",
  "category": "Quick Hits",
  "markets": {
@@ -41,7 +41,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 5.5
+       "multiplier": 5.4
       }
      ],
      "paused": false,
@@ -477,7 +477,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.1
+       "multiplier": 3.2
       }
      ],
      "paused": false,
@@ -498,7 +498,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.0
+       "multiplier": 3.1
       }
      ],
      "paused": false,
@@ -565,6 +565,27 @@
       }
      ],
      "paused": false,
+     "locked": false,
+     "alt_lines": 0
+    },
+    {
+     "player": "Zach Edey",
+     "player_short": "Z. Edey",
+     "team": "MEM",
+     "position": "C",
+     "game": "SAS @ MEM",
+     "start": "2026-12-09T02:40:00.0000000+00:00",
+     "status_tags": [],
+     "market": "1st Three",
+     "dk_market": "Game 1st 3PT Made",
+     "line": null,
+     "sides": [
+      {
+       "side": "Yes",
+       "multiplier": 21.3
+      }
+     ],
+     "paused": true,
      "locked": false,
      "alt_lines": 0
     }
@@ -1584,7 +1605,7 @@
    ],
    "cards_with_less": 0,
    "multiplier_min": 1.9,
-   "multiplier_max": 5.5,
+   "multiplier_max": 5.4,
    "games": 1,
    "lines": []
   },
@@ -1603,9 +1624,9 @@
    "lines": []
   },
   "1st Three": {
-   "cards": 8,
+   "cards": 9,
    "open": 8,
-   "paused": 0,
+   "paused": 1,
    "locked": 0,
    "sides_offered": [
     "Yes"
