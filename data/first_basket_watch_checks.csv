@@ -287,3 +287,7 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-10,401937108,CHI@ORL,2026-12-11T00:00:00Z,22,2026-12-10T23:38:00Z,2026-12-10T23:39:12Z,72,0,not_confirmed,,"CHI: 5 with a position, Confirmed/Expected; ORL: 5 with a position, Confirmed"
 2026-12-10,401937109,IND@WSH,2026-12-11T00:00:00Z,22,2026-12-10T23:38:00Z,2026-12-10T23:39:12Z,72,0,not_confirmed,,"IND: 5 with a position, Confirmed/Expected; WSH: 5 with a position, Confirmed"
 2026-12-10,401938680,DET@PHI,2026-12-11T00:00:00Z,22,2026-12-10T23:38:00Z,2026-12-10T23:39:12Z,72,0,confirmed_row_appended,2026-12-10T23:39:13Z,"DET: out Kevin Huerter, in Isaiah Joe; PHI: out Kentavious Caldwell-Pope, in Dominick Barlow; top pick Joel Embiid"
+2026-12-10,401937107,NY@CHA,2026-12-11T00:00:00Z,15,2026-12-10T23:45:00Z,2026-12-10T23:46:05Z,65,0,confirmed_row_appended,2026-12-10T23:46:05Z,confirmed ten = the previous snapshot's ten; top pick Jalen Brunson
+2026-12-10,401937108,CHI@ORL,2026-12-11T00:00:00Z,15,2026-12-10T23:45:00Z,2026-12-10T23:46:05Z,65,0,confirmed_already_logged,2026-12-10T23:43:03Z,the last confirmed row has the same ten
+2026-12-10,401937109,IND@WSH,2026-12-11T00:00:00Z,15,2026-12-10T23:45:00Z,2026-12-10T23:46:05Z,65,0,confirmed_row_appended,2026-12-10T23:46:12Z,confirmed ten = the previous snapshot's ten; top pick Ivica Zubac
+2026-12-10,401938680,DET@PHI,2026-12-11T00:00:00Z,15,2026-12-10T23:45:00Z,2026-12-10T23:46:05Z,65,0,confirmed_already_logged,2026-12-10T23:39:13Z,the last confirmed row has the same ten
