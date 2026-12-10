@@ -283,3 +283,7 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-08,401937079,BOS@ATL,2026-12-09T00:00:00Z,15,2026-12-08T23:45:00Z,2026-12-08T23:46:04Z,64,0,confirmed_already_logged,2026-12-08T23:38:23Z,the last confirmed row has the same ten
 2026-12-08,401937079,BOS@ATL,2026-12-09T00:00:00Z,8,2026-12-08T23:52:00Z,2026-12-08T23:52:04Z,4,0,confirmed_already_logged,2026-12-08T23:38:23Z,the last confirmed row has the same ten
 2026-12-08,401937079,BOS@ATL,2026-12-09T00:00:00Z,3,2026-12-08T23:57:00Z,2026-12-08T23:58:05Z,65,0,confirmed_already_logged,2026-12-08T23:38:23Z,the last confirmed row has the same ten
+2026-12-10,401937107,NY@CHA,2026-12-11T00:00:00Z,22,2026-12-10T23:38:00Z,2026-12-10T23:39:12Z,72,0,not_confirmed,,"NY: 5 with a position, Confirmed; CHA: 5 with a position, Confirmed/Expected"
+2026-12-10,401937108,CHI@ORL,2026-12-11T00:00:00Z,22,2026-12-10T23:38:00Z,2026-12-10T23:39:12Z,72,0,not_confirmed,,"CHI: 5 with a position, Confirmed/Expected; ORL: 5 with a position, Confirmed"
+2026-12-10,401937109,IND@WSH,2026-12-11T00:00:00Z,22,2026-12-10T23:38:00Z,2026-12-10T23:39:12Z,72,0,not_confirmed,,"IND: 5 with a position, Confirmed/Expected; WSH: 5 with a position, Confirmed"
+2026-12-10,401938680,DET@PHI,2026-12-11T00:00:00Z,22,2026-12-10T23:38:00Z,2026-12-10T23:39:12Z,72,0,confirmed_row_appended,2026-12-10T23:39:13Z,"DET: out Kevin Huerter, in Isaiah Joe; PHI: out Kentavious Caldwell-Pope, in Dominick Barlow; top pick Joel Embiid"
