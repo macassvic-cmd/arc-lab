@@ -1,0 +1,656 @@
+{
+ "run": "2026-12-10",
+ "game_log_through": "2026-12-08",
+ "rows": 65578,
+ "line": "ceil = 10 for REB and AST on every date (no PrizePicks pull on file for any graded date)",
+ "k": {
+  "5": {
+   "log_loss_2026": 0.15854503318380386,
+   "log_loss_2027": 0.12572434442582203
+  },
+  "15": {
+   "log_loss_2026": 0.15854503318380386,
+   "log_loss_2027": 0.12489892530052409
+  },
+  "30": {
+   "log_loss_2026": 0.15854503318380386,
+   "log_loss_2027": 0.1252166250756867
+  }
+ },
+ "frozen_k": 15,
+ "k_tied_on_2026": [
+  5,
+  15,
+  30
+ ],
+ "all_pairs": {
+  "2026": [
+   {
+    "bucket": "<15%",
+    "n": 47660,
+    "players": 574,
+    "predicted": 0.0114,
+    "actual": 0.0178,
+    "gap_pts": 0.64,
+    "actual_ci95": [
+     0.0157,
+     0.0199
+    ],
+    "gap_ci95_pts": [
+     0.52,
+     0.78
+    ],
+    "verdict": "within 3"
+   },
+   {
+    "bucket": "15\u201325%",
+    "n": 1596,
+    "players": 106,
+    "predicted": 0.1906,
+    "actual": 0.1704,
+    "gap_pts": -2.02,
+    "actual_ci95": [
+     0.147,
+     0.1935
+    ],
+    "gap_ci95_pts": [
+     -4.06,
+     0.1
+    ],
+    "verdict": "within 3"
+   },
+   {
+    "bucket": "25\u201335%",
+    "n": 795,
+    "players": 88,
+    "predicted": 0.2906,
+    "actual": 0.2415,
+    "gap_pts": -4.91,
+    "actual_ci95": [
+     0.2103,
+     0.2727
+    ],
+    "gap_ci95_pts": [
+     -7.83,
+     -2.08
+    ],
+    "verdict": "MISS"
+   },
+   {
+    "bucket": "35\u201345%",
+    "n": 569,
+    "players": 46,
+    "predicted": 0.3981,
+    "actual": 0.362,
+    "gap_pts": -3.6,
+    "actual_ci95": [
+     0.3211,
+     0.4018
+    ],
+    "gap_ci95_pts": [
+     -7.2,
+     0.12
+    ],
+    "verdict": "MISS"
+   },
+   {
+    "bucket": "45%+",
+    "n": 342,
+    "players": 52,
+    "predicted": 0.5068,
+    "actual": 0.4357,
+    "gap_pts": -7.11,
+    "actual_ci95": [
+     0.3611,
+     0.4973
+    ],
+    "gap_ci95_pts": [
+     -13.38,
+     -2.02
+    ],
+    "verdict": "MISS"
+   }
+  ],
+  "2027": [
+   {
+    "bucket": "<15%",
+    "n": 13526,
+    "players": 481,
+    "predicted": 0.0144,
+    "actual": 0.0155,
+    "gap_pts": 0.11,
+    "actual_ci95": [
+     0.0126,
+     0.0186
+    ],
+    "gap_ci95_pts": [
+     -0.11,
+     0.33
+    ],
+    "verdict": "within 3"
+   },
+   {
+    "bucket": "15\u201325%",
+    "n": 596,
+    "players": 70,
+    "predicted": 0.1934,
+    "actual": 0.1678,
+    "gap_pts": -2.56,
+    "actual_ci95": [
+     0.1361,
+     0.2023
+    ],
+    "gap_ci95_pts": [
+     -5.37,
+     0.61
+    ],
+    "verdict": "within 3"
+   },
+   {
+    "bucket": "25\u201335%",
+    "n": 287,
+    "players": 42,
+    "predicted": 0.2936,
+    "actual": 0.2334,
+    "gap_pts": -6.02,
+    "actual_ci95": [
+     0.1794,
+     0.2857
+    ],
+    "gap_ci95_pts": [
+     -11.0,
+     -1.33
+    ],
+    "verdict": "MISS"
+   },
+   {
+    "bucket": "35\u201345%",
+    "n": 124,
+    "players": 28,
+    "predicted": 0.3944,
+    "actual": 0.2984,
+    "gap_pts": -9.6,
+    "actual_ci95": [
+     0.175,
+     0.4065
+    ],
+    "gap_ci95_pts": [
+     -21.1,
+     0.28
+    ],
+    "verdict": "too thin"
+   },
+   {
+    "bucket": "45%+",
+    "n": 83,
+    "players": 21,
+    "predicted": 0.5313,
+    "actual": 0.4699,
+    "gap_pts": -6.14,
+    "actual_ci95": [
+     0.3182,
+     0.59
+    ],
+    "gap_ci95_pts": [
+     -20.44,
+     4.97
+    ],
+    "verdict": "too thin"
+   }
+  ],
+  "pooled": [
+   {
+    "bucket": "<15%",
+    "n": 61186,
+    "players": 641,
+    "predicted": 0.012,
+    "actual": 0.0173,
+    "gap_pts": 0.53,
+    "actual_ci95": [
+     0.0154,
+     0.0194
+    ],
+    "gap_ci95_pts": [
+     0.42,
+     0.63
+    ],
+    "verdict": "within 3"
+   },
+   {
+    "bucket": "15\u201325%",
+    "n": 2192,
+    "players": 124,
+    "predicted": 0.1914,
+    "actual": 0.1697,
+    "gap_pts": -2.17,
+    "actual_ci95": [
+     0.1493,
+     0.1899
+    ],
+    "gap_ci95_pts": [
+     -3.97,
+     -0.43
+    ],
+    "verdict": "within 3"
+   },
+   {
+    "bucket": "25\u201335%",
+    "n": 1082,
+    "players": 102,
+    "predicted": 0.2914,
+    "actual": 0.2394,
+    "gap_pts": -5.2,
+    "actual_ci95": [
+     0.2113,
+     0.2665
+    ],
+    "gap_ci95_pts": [
+     -7.79,
+     -2.74
+    ],
+    "verdict": "MISS"
+   },
+   {
+    "bucket": "35\u201345%",
+    "n": 693,
+    "players": 52,
+    "predicted": 0.3974,
+    "actual": 0.3506,
+    "gap_pts": -4.68,
+    "actual_ci95": [
+     0.3103,
+     0.3909
+    ],
+    "gap_ci95_pts": [
+     -8.33,
+     -1.08
+    ],
+    "verdict": "MISS"
+   },
+   {
+    "bucket": "45%+",
+    "n": 425,
+    "players": 60,
+    "predicted": 0.5116,
+    "actual": 0.4424,
+    "gap_pts": -6.92,
+    "actual_ci95": [
+     0.3817,
+     0.4923
+    ],
+    "gap_ci95_pts": [
+     -12.02,
+     -2.78
+    ],
+    "verdict": "MISS"
+   }
+  ]
+ },
+ "board_picks": {
+  "2026": [
+   {
+    "bucket": "<15%",
+    "n": 0,
+    "verdict": "too thin"
+   },
+   {
+    "bucket": "15\u201325%",
+    "n": 0,
+    "verdict": "too thin"
+   },
+   {
+    "bucket": "25\u201335%",
+    "n": 795,
+    "players": 88,
+    "predicted": 0.2906,
+    "actual": 0.2415,
+    "gap_pts": -4.91,
+    "actual_ci95": [
+     0.2093,
+     0.2722
+    ],
+    "gap_ci95_pts": [
+     -7.88,
+     -2.07
+    ],
+    "verdict": "MISS"
+   },
+   {
+    "bucket": "35\u201345%",
+    "n": 569,
+    "players": 46,
+    "predicted": 0.3981,
+    "actual": 0.362,
+    "gap_pts": -3.6,
+    "actual_ci95": [
+     0.3197,
+     0.4033
+    ],
+    "gap_ci95_pts": [
+     -7.44,
+     0.12
+    ],
+    "verdict": "MISS"
+   },
+   {
+    "bucket": "45%+",
+    "n": 342,
+    "players": 52,
+    "predicted": 0.5068,
+    "actual": 0.4357,
+    "gap_pts": -7.11,
+    "actual_ci95": [
+     0.3583,
+     0.4969
+    ],
+    "gap_ci95_pts": [
+     -13.77,
+     -2.06
+    ],
+    "verdict": "MISS"
+   }
+  ],
+  "2027": [
+   {
+    "bucket": "<15%",
+    "n": 0,
+    "verdict": "too thin"
+   },
+   {
+    "bucket": "15\u201325%",
+    "n": 0,
+    "verdict": "too thin"
+   },
+   {
+    "bucket": "25\u201335%",
+    "n": 287,
+    "players": 42,
+    "predicted": 0.2936,
+    "actual": 0.2334,
+    "gap_pts": -6.02,
+    "actual_ci95": [
+     0.1783,
+     0.2887
+    ],
+    "gap_ci95_pts": [
+     -11.11,
+     -0.92
+    ],
+    "verdict": "MISS"
+   },
+   {
+    "bucket": "35\u201345%",
+    "n": 124,
+    "players": 28,
+    "predicted": 0.3944,
+    "actual": 0.2984,
+    "gap_pts": -9.6,
+    "actual_ci95": [
+     0.1765,
+     0.4036
+    ],
+    "gap_ci95_pts": [
+     -20.9,
+     0.18
+    ],
+    "verdict": "too thin"
+   },
+   {
+    "bucket": "45%+",
+    "n": 83,
+    "players": 21,
+    "predicted": 0.5313,
+    "actual": 0.4699,
+    "gap_pts": -6.14,
+    "actual_ci95": [
+     0.3191,
+     0.59
+    ],
+    "gap_ci95_pts": [
+     -20.48,
+     4.59
+    ],
+    "verdict": "too thin"
+   }
+  ],
+  "pooled": [
+   {
+    "bucket": "<15%",
+    "n": 0,
+    "verdict": "too thin"
+   },
+   {
+    "bucket": "15\u201325%",
+    "n": 0,
+    "verdict": "too thin"
+   },
+   {
+    "bucket": "25\u201335%",
+    "n": 1082,
+    "players": 102,
+    "predicted": 0.2914,
+    "actual": 0.2394,
+    "gap_pts": -5.2,
+    "actual_ci95": [
+     0.21,
+     0.2676
+    ],
+    "gap_ci95_pts": [
+     -7.94,
+     -2.65
+    ],
+    "verdict": "MISS"
+   },
+   {
+    "bucket": "35\u201345%",
+    "n": 693,
+    "players": 52,
+    "predicted": 0.3974,
+    "actual": 0.3506,
+    "gap_pts": -4.68,
+    "actual_ci95": [
+     0.3103,
+     0.3891
+    ],
+    "gap_ci95_pts": [
+     -8.36,
+     -1.19
+    ],
+    "verdict": "MISS"
+   },
+   {
+    "bucket": "45%+",
+    "n": 425,
+    "players": 60,
+    "predicted": 0.5116,
+    "actual": 0.4424,
+    "gap_pts": -6.92,
+    "actual_ci95": [
+     0.3819,
+     0.4949
+    ],
+    "gap_ci95_pts": [
+     -11.98,
+     -2.56
+    ],
+    "verdict": "MISS"
+   }
+  ]
+ },
+ "k_2027_tables": {
+  "5": [
+   {
+    "bucket": "<15%",
+    "n": 13550,
+    "players": 482,
+    "predicted": 0.0129,
+    "actual": 0.0161,
+    "gap_pts": 0.32,
+    "actual_ci95": [
+     0.0133,
+     0.0192
+    ],
+    "gap_ci95_pts": [
+     0.11,
+     0.54
+    ],
+    "verdict": "within 3"
+   },
+   {
+    "bucket": "15\u201325%",
+    "n": 599,
+    "players": 92,
+    "predicted": 0.1944,
+    "actual": 0.1736,
+    "gap_pts": -2.07,
+    "actual_ci95": [
+     0.1392,
+     0.2098
+    ],
+    "gap_ci95_pts": [
+     -5.16,
+     1.21
+    ],
+    "verdict": "within 3"
+   },
+   {
+    "bucket": "25\u201335%",
+    "n": 266,
+    "players": 53,
+    "predicted": 0.2886,
+    "actual": 0.1917,
+    "gap_pts": -9.69,
+    "actual_ci95": [
+     0.1395,
+     0.2445
+    ],
+    "gap_ci95_pts": [
+     -14.65,
+     -4.72
+    ],
+    "verdict": "MISS"
+   },
+   {
+    "bucket": "35\u201345%",
+    "n": 124,
+    "players": 31,
+    "predicted": 0.3975,
+    "actual": 0.3548,
+    "gap_pts": -4.26,
+    "actual_ci95": [
+     0.2342,
+     0.4428
+    ],
+    "gap_ci95_pts": [
+     -15.7,
+     4.06
+    ],
+    "verdict": "too thin"
+   },
+   {
+    "bucket": "45%+",
+    "n": 77,
+    "players": 23,
+    "predicted": 0.5274,
+    "actual": 0.4675,
+    "gap_pts": -5.98,
+    "actual_ci95": [
+     0.2857,
+     0.5889
+    ],
+    "gap_ci95_pts": [
+     -22.74,
+     5.14
+    ],
+    "verdict": "too thin"
+   }
+  ],
+  "30": [
+   {
+    "bucket": "<15%",
+    "n": 13490,
+    "players": 480,
+    "predicted": 0.0148,
+    "actual": 0.0156,
+    "gap_pts": 0.09,
+    "actual_ci95": [
+     0.0126,
+     0.0188
+    ],
+    "gap_ci95_pts": [
+     -0.16,
+     0.33
+    ],
+    "verdict": "within 3"
+   },
+   {
+    "bucket": "15\u201325%",
+    "n": 600,
+    "players": 66,
+    "predicted": 0.19,
+    "actual": 0.1567,
+    "gap_pts": -3.33,
+    "actual_ci95": [
+     0.1245,
+     0.1907
+    ],
+    "gap_ci95_pts": [
+     -6.32,
+     -0.17
+    ],
+    "verdict": "MISS"
+   },
+   {
+    "bucket": "25\u201335%",
+    "n": 295,
+    "players": 35,
+    "predicted": 0.2899,
+    "actual": 0.2169,
+    "gap_pts": -7.3,
+    "actual_ci95": [
+     0.166,
+     0.2701
+    ],
+    "gap_ci95_pts": [
+     -12.08,
+     -2.41
+    ],
+    "verdict": "MISS"
+   },
+   {
+    "bucket": "35\u201345%",
+    "n": 135,
+    "players": 26,
+    "predicted": 0.3932,
+    "actual": 0.2889,
+    "gap_pts": -10.43,
+    "actual_ci95": [
+     0.1862,
+     0.3836
+    ],
+    "gap_ci95_pts": [
+     -19.89,
+     -1.7
+    ],
+    "verdict": "too thin"
+   },
+   {
+    "bucket": "45%+",
+    "n": 96,
+    "players": 19,
+    "predicted": 0.5286,
+    "actual": 0.4688,
+    "gap_pts": -5.99,
+    "actual_ci95": [
+     0.3303,
+     0.5883
+    ],
+    "gap_ci95_pts": [
+     -19.15,
+     4.6
+    ],
+    "verdict": "too thin"
+   }
+  ]
+ }
+}
