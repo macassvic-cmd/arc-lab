@@ -31,22 +31,23 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA_DIR, SITE_DATA, norm_name  # noqa: E402
 from teams import team_abbr  # noqa: E402
 
-SHRINK_K = 15            # TUNABLE: games of career rate blended into the season rate. v1 ships 15 (calibration backtest: see report)
+SHRINK_K = 30            # games of career rate blended into the season rate. 30 = lowest 2025-26 log loss in the history-lens rerun (CEO ruling 2026-12-10, Round 2 item A; v1 shipped 15)
 EXCLUDE_DD_RATE = 0.60   # season double-double rate at or above this: excluded entirely
 ONE_LEG = 0.80           # career P(DD | stat hit) at or above this: ONE-LEG
 BAND = (0.25, 0.45)      # IN BAND
 SLIP_FLOOR = 0.25        # a suggested slip never holds a pair under this blended rate
 SLIP_POOL = 6            # 3-pair round robin: top 6 qualifying pairs, at most C(6,3) = 20 slips
 MARGIN = 1.25            # placement-bar margin, LOCKED by the CEO 2026-12-10 (revisit at 30 logged slips)
-# Calibration labels (reviewer edit 2026-12-10, after the backtest returned): the under-25% ranges passed, every range from 25% up failed.
+# Calibration labels (reviewer edits 2026-12-10, Round 2 item B): only rates under 15% keep "calibrated"; 15-25% and 25%+ each carry a failed flag.
 CAL_OK = "calibrated"
+CAL_FAILED_MID = "FAILED CALIBRATION 2026-12-10 - this season's rates in this range have hit about 4 points lower"
 CAL_FAILED = "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower"
-CAL_SPLIT = 0.25
+CAL_MID, CAL_SPLIT = 0.15, 0.25
 CENTER_OVERRIDES = DATA_DIR / "dd_center_overrides.csv"   # starting centers positions.csv lists at another position; read by this script only
 STATS = {"Rebounds": "reb", "Assists": "ast"}
 DEFAULT_DATA_REPO = Path(os.environ.get("ARC_LAB_DATA_DIR") or Path.home() / "arc-lab-data")
 OUT_JSON = SITE_DATA / "dd_board.json"
-CALIBRATION_FILE = DATA_DIR / "dd_calibration.json"   # written by `backtest --out`; the board attaches each rate range's verdict from it
+CALIBRATION_FILE = DATA_DIR / "dd_calibration_history.json"   # written by `backtest --out`; the board attaches each rate range's verdict from it
 
 
 # ---------------- game log ----------------
@@ -64,7 +65,7 @@ def load_log(history=False):
 
 
 def cal_label(rate):
-    return CAL_FAILED if rate >= CAL_SPLIT else CAL_OK
+    return CAL_FAILED if rate >= CAL_SPLIT else (CAL_FAILED_MID if rate >= CAL_MID else CAL_OK)
 
 
 def center_overrides():
@@ -80,10 +81,11 @@ def wilson_lower(k, n, z=1.96):
     return max(0.0, (p + z * z / (2 * n) - z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))) / (1 + z * z / n))
 
 
-def pair_rates(g, stat, need, season, k=SHRINK_K):
+def pair_rates(g, stat, need, season, k=None):
     """g: one player's games (minutes > 0), any order. Returns the three rates with their n's, or None with no games."""
     if len(g) == 0:
         return None
+    k = SHRINK_K if k is None else k
     hit = (g[stat] >= need)
     joint = hit & (g.dd == 1)
     s = g.season == season
@@ -304,7 +306,7 @@ def build_board(date, pull_path, data_repo, df=None):
         return {"pairs": [f"{p['player']} DD+{p['stat']} {p['line']:g}" for p in combo], "ranks": [p["rank"] for p in combo],
                 "combined_rate": round(comb, 6), "fair": round(1 / comb, 1), "pess_fair": round(1 / pess, 1) if pess else None,
                 "tags": sorted({t for p in combo for t in p["tags"] if t == "CENTER REB"}),
-                "calibration": CAL_FAILED if any(p["_b"] >= CAL_SPLIT for p in combo) else CAL_OK,
+                "calibration": cal_label(max(p["_b"] for p in combo)),
                 "pp_payout": num(row["pp_payout"]) if row else None,
                 "kalshi_combo": (num(row["kalshi_combo"]) if num(row["kalshi_combo"]) is not None else (row["kalshi_combo"] or None)) if row else None,
                 "kalshi_legs": (row["kalshi_legs"] or None) if row else None}
@@ -354,8 +356,8 @@ def build_board(date, pull_path, data_repo, df=None):
             p.pop(k, None)
     return {
         "date": date, "generated": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
-        "calibration": f"rates under 25%: {CAL_OK}; rates 25%+: {CAL_FAILED}",
-        "calibration_labels": {"under_25": CAL_OK, "25_plus": CAL_FAILED}, "shrink_k": SHRINK_K, "season": season,
+        "calibration": f"rates under 15%: {CAL_OK}; rates 15-25%: {CAL_FAILED_MID}; rates 25%+: {CAL_FAILED}",
+        "calibration_labels": {"under_15": CAL_OK, "15_to_25": CAL_FAILED_MID, "25_plus": CAL_FAILED}, "shrink_k": SHRINK_K, "season": season,
         "calibration_backtest": None if not cal else {"run": cal.get("run"), "bar": "each range within 3 points of its prediction, n >= 200", "line_used": cal["line"],
                                                       "frozen_k": cal["frozen_k"], "ranges": ranges},
         "pull": {"file": os.path.basename(pull_path), "fetched_at": fetched_at},
