@@ -7,7 +7,7 @@ A pair = a player's PrizePicks demon 0.5 Double-Double leg + the same player's R
 smallest ceil(line) that is >= 9. Rate at the exact line: stat >= ceil(line) AND a double-double (10+ in 2+ of
 pts/reb/ast/stl/blk), over games with minutes > 0.
 
-Inputs (repo files only): data/player_games.csv, data/positions.csv, docs/data/projections.json (slate, injury status),
+Inputs (repo files only): data/player_games.csv, data/player_games_history.csv, data/positions.csv, docs/data/projections.json (slate, injury status),
 <data-repo>/pp_raw/prizepicks-nba-YYYYMMDD-HHMM.json (HHMM Pacific), <data-repo>/dd/dd-payout-log.csv (PRIVATE: stake, placed
 and result are never copied into anything this script publishes).
 Outputs: docs/data/dd_board.json (public) and <data-repo>/dd/dd_board_YYYY-MM-DD.md (private copy for the chat).
@@ -32,6 +32,7 @@ from common import DATA_DIR, SITE_DATA, norm_name  # noqa: E402
 from teams import team_abbr  # noqa: E402
 
 SHRINK_K = 30            # games of career rate blended into the season rate. 30 = lowest 2025-26 log loss in the history-lens rerun (CEO ruling 2026-12-10, Round 2 item A; v1 shipped 15)
+PESS_K = 15              # the pessimistic rate keeps the spec's prior weight of 15 (CEO ruling 2026-12-10, Round 3 item B); changing it needs its own written spec
 EXCLUDE_DD_RATE = 0.60   # season double-double rate at or above this: excluded entirely
 ONE_LEG = 0.80           # career P(DD | stat hit) at or above this: ONE-LEG
 BAND = (0.25, 0.45)      # IN BAND
@@ -93,7 +94,7 @@ def pair_rates(g, stat, need, season, k=None):
     career = cj / cn
     return {"season_n": sn, "season_joints": sj, "season_rate": sj / sn if sn else None, "career_n": cn, "career_joints": cj, "career_rate": career,
             "blended": (sj + k * career) / (sn + k), "conditional": (cj / int(hit.sum())) if hit.sum() else None,
-            "pess_rate": wilson_lower(sj + k * career, sn + k), "season_dd_rate": float(g.dd[s].mean()) if sn else None}
+            "pess_rate": wilson_lower(sj + PESS_K * career, sn + PESS_K), "season_dd_rate": float(g.dd[s].mean()) if sn else None}
 
 
 # ---------------- generosity (shrunk this-season position x stat ranks, the v2 method) ----------------
@@ -182,7 +183,7 @@ def num(text):
 
 
 def build_board(date, pull_path, data_repo, df=None):
-    df = load_log() if df is None else df
+    df = load_log(history=True) if df is None else df   # career lens = 2023-24 onward, the lens K = 30 was chosen and calibrated on (Round 3 item A)
     df = df[df.date < pd.Timestamp(date)]
     season = int(df.season.max())
     proj = json.load(open(SITE_DATA / "projections.json", encoding="utf-8"))
@@ -357,7 +358,7 @@ def build_board(date, pull_path, data_repo, df=None):
     return {
         "date": date, "generated": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         "calibration": f"rates under 15%: {CAL_OK}; rates 15-25%: {CAL_FAILED_MID}; rates 25%+: {CAL_FAILED}",
-        "calibration_labels": {"under_15": CAL_OK, "15_to_25": CAL_FAILED_MID, "25_plus": CAL_FAILED}, "shrink_k": SHRINK_K, "season": season,
+        "calibration_labels": {"under_15": CAL_OK, "15_to_25": CAL_FAILED_MID, "25_plus": CAL_FAILED}, "shrink_k": SHRINK_K, "pess_k": PESS_K, "career_lens": "data/player_games_history.csv (2023-24, 2024-25) + data/player_games.csv", "season": season,
         "calibration_backtest": None if not cal else {"run": cal.get("run"), "bar": "each range within 3 points of its prediction, n >= 200", "line_used": cal["line"],
                                                       "frozen_k": cal["frozen_k"], "ranges": ranges},
         "pull": {"file": os.path.basename(pull_path), "fetched_at": fetched_at},
