@@ -4,170 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arc Lab</title>
+<meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏀</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#F2F4F6; --surface:#FFFFFF; --ink:#142033; --muted:#5B6878; --line:#D5DCE4;
-  --rim:#E8590C; --rim-soft:#FCE3D3; --make:#0F8F6A; --miss:#C8324B; --chip:#E9EDF2;
-  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
-  --body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
-  box-sizing:border-box;
-  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0F1724; --surface:#172234; --ink:#E7EDF4; --muted:#93A1B3; --line:#26344A;
-  --rim:#FF7A2E; --rim-soft:#3A2618; --make:#34C79A; --miss:#F0647D; --chip:#1F2C42;}}
-:root[data-theme="dark"]{
-  --bg:#0F1724; --surface:#172234; --ink:#E7EDF4; --muted:#93A1B3; --line:#26344A;
-  --rim:#FF7A2E; --rim-soft:#3A2618; --make:#34C79A; --miss:#F0647D; --chip:#1F2C42;}
-*,*::before,*::after{box-sizing:inherit}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body)}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--rim);outline-offset:2px}
-
-header{position:relative;overflow:hidden;padding:28px 20px 0;max-width:1200px;margin:0 auto}
-.arc{position:absolute;right:-60px;top:-140px;width:420px;height:420px;pointer-events:none}
-.arc path{fill:none;stroke:var(--rim);stroke-width:3;stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 1.4s ease-out .2s forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-@media (max-width:600px){.arc{width:240px;height:240px;right:-70px;top:-110px;opacity:.55}}
-@media (prefers-reduced-motion:reduce){.arc path{animation:none;stroke-dashoffset:0}}
-h1{font:700 clamp(44px,8vw,72px)/.9 var(--display);margin:0;letter-spacing:-.5px}
-.sub{color:var(--muted);margin:6px 0 18px;font-size:15px}
-nav{display:flex;gap:4px;border-bottom:1px solid var(--line);overflow-x:auto}
-nav button{font:600 19px var(--display);background:none;border:0;color:var(--muted);padding:10px 14px;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
-nav button[aria-selected="true"]{color:var(--ink);border-color:var(--rim)}
-nav .navlink{font:600 19px var(--display);color:var(--muted);padding:10px 14px;margin-left:auto;text-decoration:none;white-space:nowrap;border-bottom:3px solid transparent}
-nav .navlink::after{content:" ↗";font-size:14px}
-
-main{max-width:1200px;margin:0 auto;padding:16px 20px 60px}
-.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
-.chip{font:500 14px var(--body);background:var(--chip);color:var(--ink);border:1px solid transparent;border-radius:999px;padding:5px 12px;cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
-input[type=search],input[type=number],select{font:15px var(--body);background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px 10px}
-input[type=number]{width:64px;padding:4px 6px}
-label.inline{display:flex;gap:6px;align-items:center;color:var(--muted);font-size:14px}
-
-.outs{background:var(--surface);border-left:4px solid var(--miss);padding:8px 12px;margin-bottom:14px;font-size:14px}
-.outs strong{font-family:var(--display);font-size:16px}
-.scroll{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px}
-table{border-collapse:collapse;width:100%;font-size:14px}
-th{font:600 15px var(--display);color:var(--muted);text-align:right;padding:9px 10px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;user-select:none}
-th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--surface);z-index:1}
-td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-tr:last-child td{border-bottom:0}
-.name{font-weight:600}
-.meta{color:var(--muted);font-size:12px}
-.big{font:700 20px var(--display)}
-.ladder{display:inline-flex;gap:2px}
-.ladder span{width:40px;text-align:center;padding:3px 0;border-radius:3px;font:600 14px var(--display)}
-.spark{display:inline-flex;gap:2px;align-items:flex-end;height:22px;vertical-align:middle}
-.spark i{width:5px;background:var(--line);border-radius:1px}
-.spark i.hit{background:var(--make)}
-.flag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:999px;background:var(--rim-soft);color:var(--ink);margin-left:4px}
-.flag.q{background:var(--chip)}
-.pos{color:var(--make);font-weight:600}.neg{color:var(--miss)}
-.strip{margin:0 0 14px}
-.stripHead{font:700 20px var(--display);margin:0 0 6px}
-.stripHead span{color:var(--muted);font:500 13px var(--body);margin-left:8px}
-.stripRow{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
-.lc{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--make);border-radius:8px;padding:8px 10px;min-width:0}
-.lc .name{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.lc .nums{display:flex;gap:10px;margin:4px 0 6px;font-size:13px;color:var(--muted);flex-wrap:wrap}
-.lc .nums b{font:700 17px var(--display);color:var(--ink);margin-left:3px}
-.lc .nums .pos b{color:var(--make)}
-.lc .ladder{flex-wrap:wrap}
-.lc .ladder span{font-size:13px;line-height:1.1;padding:2px 0}
-.lc .ladder span small{display:block;font-size:10px;font-weight:500;opacity:.85}
-.lc .ladder span.tgt{outline:2px solid var(--ink);outline-offset:-2px}
-.ladder span.rev{box-shadow:inset 0 0 0 2px #c0392b;position:relative}
-.revTag{display:block;font:700 11px var(--body);letter-spacing:.03em;color:#c0392b;margin-top:3px;white-space:nowrap}
-.revNote{font:600 13px var(--body);color:#c0392b;margin:6px 0 10px}
-.stripEmpty{background:var(--surface);border:1px dashed var(--line);border-radius:8px;padding:10px 12px;color:var(--muted);font-size:14px;margin:0}
-.stripHead .fin{color:var(--ink);font-weight:700}
-.lc.graded{border-left-color:var(--line)}
-.lc.graded.over{border-left-color:var(--make)}.lc.graded.under{border-left-color:var(--miss)}
-.lc .final{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:4px 0 6px;font-size:13px;color:var(--muted);flex-wrap:wrap}
-.lc .final b{font:700 16px var(--display);color:var(--ink);margin-left:2px}
-.lc .vd{font:700 12px var(--body);border-radius:999px;padding:2px 9px;color:#fff;white-space:nowrap}
-.lc .vd.over{background:var(--make)}.lc .vd.under{background:var(--miss)}.lc .vd.push{background:var(--ink);color:var(--bg)}.lc .vd.void{background:var(--muted)}
-.lc .ladder span.hit{background:var(--make)!important;color:#fff!important}
-.lc .ladder span.miss{background:var(--chip)!important;color:var(--muted)!important;opacity:.55;text-decoration:line-through}
-.lc .ladder span.nog{background:var(--chip)!important;color:var(--muted)!important;opacity:.5}
-.lc.void{opacity:.8;border-left-color:var(--muted)}.lc.void .name{color:var(--muted)}
-.fpwrap{background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}
-#tf{table-layout:fixed;width:100%}
-#tf th,#tf td{padding:7px 8px;overflow:hidden;text-overflow:ellipsis}
-#tf th:first-child,#tf td:first-child{position:static}
-#tf .pn{display:flex;align-items:center;gap:6px;min-width:0}
-#tf .pn .name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
-#tf .meta{display:flex;align-items:center;gap:4px;min-width:0;white-space:nowrap}
-#tf .meta span.mt{overflow:hidden;text-overflow:ellipsis;min-width:0}
-#tf .meta .flag{flex:none;font-size:11px;padding:0 6px;margin-left:0}
-#tf col.c1{width:38px}#tf col.c2{width:56px}#tf col.c3{width:58px}#tf col.c4{width:48px}#tf col.c7{width:76px}#tf col.c5{width:58px}#tf col.c6{width:52px}
-#tf td .meta.d{display:block;font-size:11px}
-#tf td.dash{color:var(--muted)}
-.fn{font-size:12px;margin-top:8px}
-.v2h{font:600 19px var(--display);margin:22px 0 4px}
-#tf2 td .meta{display:block;font-size:11px}
-@media (max-width:480px){
-  #tf{font-size:13px}
-  #tf th,#tf td{padding:6px 4px}
-  #tf th{font-size:12px}
-  #tf .big{font-size:17px}
-  #tf .meta{font-size:11px}
-  #tf col.c1{width:24px}#tf col.c2{width:42px}#tf col.c3{width:44px}#tf col.c4{width:36px}#tf col.c7{width:54px}#tf col.c5{width:44px}#tf col.c6{width:42px}
-  #tf td .meta.d{font-size:10px}
-  .fpwrap{margin:0 -12px;border-radius:6px}
-}
-.rk{font:600 15px var(--display)}
-.rk.hot{color:var(--rim)}
-.heat td{font:600 15px var(--display)}
-.heat td small{display:block;font:400 11px var(--body);color:var(--muted)}
-.tag{font:700 14px var(--display);padding:2px 8px;border-radius:4px;align-self:start;color:#fff;background:var(--muted)}
-.tag.OUT,.tag.DOUBTFUL{background:var(--miss)}
-.tag.QUESTIONABLE,.tag.MIN{background:var(--rim)}
-.tag.STARTING,.tag.AVAILABLE{background:var(--make)}
-.empty{padding:28px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:8px}
-.foot{color:var(--muted);font-size:13px;margin-top:10px;max-width:72ch}
-#fresh{font-size:13px;color:var(--muted);margin-top:4px}
-#fresh .stale{color:var(--miss);font-weight:600}
-#fresh .ok{color:var(--make)}
-[hidden]{display:none!important}
-/* First Basket tab */
-.fbGame{margin:0 0 26px}.fbGame h2{margin:22px 0 4px}.fbMeta{color:var(--muted);font:500 14px var(--body)}
-.fbTop{margin:4px 0 6px;font-size:16px}.fbWhy{margin:0 0 10px;padding-left:20px;color:var(--muted);font-size:14px;max-width:80ch}
-.fbTable{max-width:760px}.fbTable.fbWide{max-width:1040px}tr.fbPick td{font-weight:700}tr.fbEdge td{background:var(--chip)}tr.fbVoid td{color:var(--muted);text-decoration:line-through}tr.fbVoid td .fbBadge{text-decoration:none}
-.fbBadge{display:inline-block;background:var(--chip);color:var(--ink);border-radius:999px;padding:1px 8px;font:600 12px var(--body);vertical-align:middle}.fbBadge.fbConf{background:var(--make);color:#fff}
-.o3Cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:0 28px}.o3Card.fbGame{margin:0 0 18px}.o3Card .fbTable{max-width:none}
-.samBanner{font:700 16px var(--body);border:2px solid var(--rim);border-radius:8px;padding:10px 14px;margin:0 0 10px;max-width:980px}
-.slDate{margin:0 0 30px}.slDate .fbGame{margin:0 0 18px}.slDate .fbGame h2{font-size:22px;margin:14px 0 2px}
-/* Results tab */
-h2{font:700 26px var(--display);margin:28px 0 8px}
-.verdict{background:var(--surface);border-left:4px solid var(--rim);padding:10px 14px;margin:0 0 14px;max-width:80ch}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
-.stat{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
-.stat b{display:block;font:700 34px/1.1 var(--display)}
-.stat span{color:var(--muted);font-size:13px}
-.chart{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px}
-.chart svg{display:block;width:100%;height:180px}
-.bar{display:inline-block;height:8px;background:var(--rim);border-radius:2px;vertical-align:middle}
-.bar.act{background:var(--make)}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("arc_theme")||"dark";}catch(e){document.documentElement.dataset.theme="dark";}</script>
 </head>
 <body>
 <header>
-  <svg class="arc" viewBox="0 0 420 420" aria-hidden="true"><path d="M30 0 V150 A180 180 0 0 0 390 150 V0"/></svg>
-  <h1>Arc Lab</h1>
-  <p class="sub" id="status">Loading tonight's slate…</p>
-  <p id="fresh"></p>
+  <div class="hline">
+    <svg class="arc" viewBox="0 0 420 420" aria-hidden="true"><path d="M30 0 V150 A180 180 0 0 0 390 150 V0"/></svg>
+    <h1>Arc Lab</h1>
+    <p class="sub" id="status">Loading tonight's slate…</p>
+    <p id="fresh"></p>
+    <button class="themeBtn" id="themeBtn" type="button" aria-label="Switch between dark and light" title="Light / dark">◐</button>
+  </div>
+  <div id="staleBanner" role="alert" hidden></div>
   <nav role="tablist">
-    <button role="tab" data-tab="ladders" aria-selected="true">Ladders</button>
-    <button role="tab" data-tab="firstbasket" aria-selected="false">First Basket</button>
-    <button role="tab" data-tab="sam" aria-selected="false">Sam Method</button>
+    <button role="tab" data-tab="lab" aria-selected="true">Lab</button>
+    <button role="tab" data-tab="ladders" aria-selected="false">Ladders</button>
+    <button role="tab" data-tab="firstbasket" aria-selected="false"><span class="lg">First Basket</span><span class="sm">First B</span></button>
+    <button role="tab" data-tab="sam" aria-selected="false">Sam</button>
     <button role="tab" data-tab="pick6" aria-selected="false">Pick6</button>
     <button role="tab" data-tab="results" aria-selected="false">Results</button>
     <a class="navlink" href="performance.html">Performance</a>
@@ -175,9 +34,18 @@ h2{font:700 26px var(--display);margin:28px 0 8px}
 </header>
 
 <main>
-  <div class="controls" id="gameChips"></div>
+  <section id="lab">
+    <h2>State of the Lab</h2>
+    <div class="ledger" id="labLedger"></div>
+    <div id="labRulings"></div>
+    <h2>Tonight</h2>
+    <div class="ledger" id="labTonight"></div>
+  </section>
 
-  <section id="ladders">
+  <section id="ladders" hidden>
+    <div class="statusline" id="stLadders"></div>
+    <div class="ledger" id="recLadders"></div>
+    <div class="chipSlot"><div class="controls" id="gameChips"></div></div>
     <div class="controls"><span id="lviewChips"></span>
       <label class="inline">Break-even % <input type="number" id="be" min="50" max="70" step="0.1"></label>
     </div>
@@ -222,11 +90,18 @@ h2{font:700 26px var(--display);margin:28px 0 8px}
     </div>
   </section>
 
+  <section id="ddboard" hidden>
+    <div class="statusline" id="stDD"></div>
+    <div id="ddBody"></div>
+  </section>
+
   <section id="pick6" hidden>
+    <div class="statusline" id="stPick6"></div>
     <p class="samBanner" id="p6Label"></p>
+    <div class="ledger" id="recPick6"></div>
     <p class="foot" id="p6Fresh"></p>
     <div class="controls" id="p6Markets"></div>
-    <div class="controls"><label class="inline">Slip size <select id="p6Size"><option>3</option><option>4</option><option selected>6</option><option>8</option></select></label>
+    <div class="controls p6Actions"><label class="inline">Slip size <select id="p6Size"><option>3</option><option>4</option><option selected>6</option><option>8</option></select></label>
       <label class="inline"><input type="checkbox" id="p6Value"> Rank by value <span class="fbMeta">(historical rate × multiplier)</span></label>
       <button class="chip" id="p6Build" aria-pressed="true">Build Parlay</button> <button class="chip" id="p6Copy" hidden>Copy</button></div>
     <div id="p6Slip"></div>
@@ -235,7 +110,9 @@ h2{font:700 26px var(--display);margin:28px 0 8px}
     <div id="p6Record"></div>
   </section>
   <section id="sam" hidden>
+    <div class="statusline" id="stSam"></div>
     <p class="samBanner" id="samBanner"></p>
+    <div class="ledger" id="recSam"></div>
     <p class="foot" id="samGate"></p>
     <div id="samTonight"></div>
     <div id="samRecord"></div>
@@ -244,9 +121,12 @@ h2{font:700 26px var(--display);margin:28px 0 8px}
     <div id="samMethod"></div>
   </section>
   <section id="firstbasket" hidden>
-    <p class="sub" id="fbNote"></p>
-    <p class="foot"><b>Hit rate measures accuracy, not profit. Edge requires comparing to prices.</b> Graded record on the <a href="performance.html#fbSec">Performance page</a>.</p>
+    <div class="statusline" id="stFB"></div>
     <p class="foot" id="fbOverride"></p>
+    <p class="foot"><b>Hit rate measures accuracy, not profit. Edge requires comparing to prices.</b> Graded record on the <a href="performance.html#fbSec">Performance page</a>.</p>
+    <div class="ledger" id="recFB"></div>
+    <div class="chipSlot"></div>
+    <p class="sub" id="fbNote"></p>
     <div id="fbGames"></div>
     <div id="opening3">
     <h2>Opening 3</h2>
@@ -261,8 +141,9 @@ h2{font:700 26px var(--display);margin:28px 0 8px}
   </section>
 
   <section id="results" hidden>
+    <div class="statusline" id="stResults"></div>
+    <div class="ledger" id="rstats"></div>
     <p class="verdict" id="verdict"></p>
-    <div class="stats" id="rstats"></div>
     <h2>Units over time</h2>
     <div id="rchart" class="chart"></div>
     <h2>Calibration</h2>
@@ -274,34 +155,40 @@ h2{font:700 26px var(--display);margin:28px 0 8px}
     <div class="scroll"><table id="rpicks"></table></div>
     <p class="foot" id="rnote"></p>
   </section>
+  <p class="foot" id="freshDetail"></p>
+  <p class="foot mobOnly"><a href="performance.html">Performance</a></p>
 </main>
 
 <script src="pick6_builder.js"></script>
 <script>
-const S = {tab:"ladders", lview:"props", game:"all", pos3:"all", stat:"pts", sortF:"fp",
+const S = {tab:"lab", lview:"props", game:"all", pos3:"all", stat:"pts", sortF:"fp",
            sort3:"p2", sortP:"mean", lines:{}, edits:{}, be:55, o3Season:null, sortO3:"win_pts"};
 try { S.be = parseFloat(localStorage.getItem("arc_be")) || 55; } catch(e) {}
 const $ = id => document.getElementById(id);
 // Site cleanup 2026-12-09 (display only): five tabs. Old hashes never land on a blank page: #threes / #props open the merged Ladders
 // tab on that view, #opening3 opens First Basket (the Opening 3 section sits below it), #fantasy / #slips / anything else = default tab.
-const TABS = ["ladders","firstbasket","sam","pick6","results"];
+// Lab-home rebuild 2026-12-10: #lab is the default view and the fallback for #fantasy / #slips / any unknown hash. #ddboard (the
+// double-double board) is a routed view reached from its home row; it has no nav button.
+const TABS = ["lab","ladders","firstbasket","sam","pick6","results","ddboard"];
 const LEGACY_HASH = {threes:["ladders","threes"], props:["ladders","props"], opening3:["firstbasket",null]};
 let pendingScroll = null;
 function showTab(){
   document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-selected", x.dataset.tab===S.tab));
   TABS.forEach(id=>$(id).hidden = id!==S.tab);
+  const slot = $(S.tab).querySelector(".chipSlot"); if(slot && $("gameChips").parentElement!==slot) slot.appendChild($("gameChips"));
   $("props").hidden = S.lview!=="props"; $("threes").hidden = S.lview!=="threes";
 }
 function route(){
   const h = location.hash.slice(1);
   if(TABS.includes(h)) S.tab = h;
   else if(LEGACY_HASH[h]){ S.tab = LEGACY_HASH[h][0]; if(LEGACY_HASH[h][1]) S.lview = LEGACY_HASH[h][1]; if(h==="opening3") pendingScroll = "opening3"; }
-  else S.tab = "ladders";
+  else S.tab = "lab";
   showTab();
 }
 route();
 const POS = ["PG","SG","SF","PF","C"];
 const LINE_KEY = {"3PM":"tpm","3PT":"tpm","PTS":"pts","REB":"reb","AST":"ast"};   // CEO ruling 2026-10-27: main UD lines for every ladder stat (Fantasy Points via fp_pricing.json; no PRA)
+let LS = null, PF, FBP = null, DD = null, SLP = null, LN = null;   // Lab home (2026-12-10): LS = lab_status.json (edited only by dated commit), PF = performance.json (undefined while loading), FBP = first_basket_performance.json, DD = dd_board.json, SLP = slips.json (first tip only), LN = lines.json
 let P = null, N = [], R = null, FB = null, FBM = null, LG = null, FBL = null, O3 = null, SM = null, P6 = null, LPL = null;   // SL = Slips tonight (docs/data/slips.json, slips.py); O3 = Opening 3 (docs/data/opening3.json, opening3.py)   // FBL = first-basket confirmed-lineup marker (docs/data/first_basket_lineups.json, health workflow)   // LG = Ladder Tonight graded overlay (docs/data/ladder_graded.json, written by the grading run)   // FBM = first-basket METHOD layer (docs/data/first_basket_method.json)
 
 const norm = s => (s||"").normalize("NFKD").replace(/[^\w ]/g,"").toLowerCase()
@@ -549,14 +436,11 @@ function renderResults(){
   else if(mkt!=null) verdict = `Closing prices give your side ${pct(mkt)}, below the ${pct(be)} break-even. Treat any profit so far as variance until this turns.`;
   else verdict = `${o.decided} graded picks. Add sharp over/under odds to lines.json to measure closing line value, which is the stronger test.`;
   $("verdict").textContent = verdict;
-  const card = (v,l)=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`;
-  $("rstats").innerHTML = [
-    card(o.decided, "graded picks"),
-    card(fmtP(o.hit_rate), `hit rate (break-even ${pct(be)})`),
-    card(`${o.units>=0?"+":""}${o.units}`, "units at break-even payout"),
-    card(fmtP(mkt), `closing market odds on your side (${o.market_n} picks)`),
-    card(fmtP(o.beat_close_rate), "picks where the line moved your way"),
-  ].join("");
+  // Results units fix 2026-12-10: no units figure is shown (the published one is assumed-payout arithmetic and no real-price field exists).
+  $("rstats").innerHTML =
+    lrow("Threes picks", "", [`${nfmt(o.decided)} graded picks`, `${nfmt(o.wins)} wins`, `${pct2(o.hit_rate)} hit rate (break-even ${pct(be)})`]) +
+    lrow("Closing market", "", [`${fmtP(mkt)} closing market odds on your side (${o.market_n} picks)`]) +
+    lrow("Line movement", "", [`${fmtP(o.beat_close_rate)} picks where the line moved your way`]);
   const sr = R.series;
   if(sr.length > 1){
     const ys = sr.map(d=>d.units), lo=Math.min(0,...ys), hi=Math.max(0,...ys), span=(hi-lo)||1;
@@ -564,16 +448,16 @@ function renderResults(){
     $("rchart").innerHTML = `<svg viewBox="0 0 600 180" preserveAspectRatio="none" role="img" aria-label="Cumulative units">
       <line x1="10" x2="590" y1="${y(0)}" y2="${y(0)}" stroke="var(--line)"/>
       <polyline fill="none" stroke="var(--rim)" stroke-width="2.5" points="${sr.map((d,i)=>`${x(i)},${y(d.units)}`).join(" ")}"/></svg>
-      <div class="meta">${sr[0].date} to ${sr[sr.length-1].date}: ${sr[sr.length-1].units} units</div>`;
+      <div class="meta">${sr[0].date} to ${sr[sr.length-1].date} · cumulative units at break-even payout (assumed prices)</div>`;
   } else $("rchart").innerHTML = `<div class="meta">The chart starts after two days of graded picks.</div>`;
   $("rcal").innerHTML = `<thead><tr><th>Model said</th><th>Props</th><th>Predicted</th><th>Actually went over</th></tr></thead><tbody>${
     R.calibration.map(c=>`<tr><td>${pct(c.lo)}–${pct(c.hi)}</td><td>${c.n}</td>
       <td>${pct(c.pred)} <span class="bar" style="width:${c.pred*80}px"></span></td>
       <td>${pct(c.actual)} <span class="bar act" style="width:${c.actual*80}px"></span></td></tr>`).join("")}</tbody>`;
   const names = {tpm:"3PM",pts:"Points",reb:"Rebounds",ast:"Assists"};
-  $("rstat").innerHTML = `<thead><tr><th>Stat</th><th>Picks</th><th>Hit rate</th><th>Units</th><th>Close odds</th><th>Proj. error</th></tr></thead><tbody>${
+  $("rstat").innerHTML = `<thead><tr><th>Stat</th><th>Picks</th><th>Hit rate</th><th>Close odds</th><th>Proj. error</th></tr></thead><tbody>${
     Object.entries(R.by_stat).map(([k,v])=>`<tr><td>${names[k]||k}</td><td>${v.decided}</td><td>${fmtP(v.hit_rate)}</td>
-      <td>${v.units}</td><td>${fmtP(v.market_close_p)}</td><td>${R.mae[k]?.mae ?? "–"}</td></tr>`).join("")}</tbody>`;
+      <td>${fmtP(v.market_close_p)}</td><td>${R.mae[k]?.mae ?? "–"}</td></tr>`).join("")}</tbody>`;
   $("rpicks").innerHTML = `<thead><tr><th>Player</th><th>Pick</th><th>Model</th><th>Close line</th><th>Close odds</th><th>Actual</th><th>Result</th></tr></thead><tbody>${
     R.recent.map(r=>`<tr><td><span class="name">${r.player}</span><div class="meta">${r.date} ${r.team} vs ${r.opp}</div></td>
       <td>${r.pick} ${r.entry_line} ${names[r.stat]||r.stat}</td><td>${r.entry_p?pct(+r.entry_p):"–"}</td>
@@ -760,10 +644,130 @@ function renderSam(){
   $("samMethod").innerHTML = `<h2>Method</h2><ol class="foot">${(SM.method || []).map(m => `<li>${esc(m)}</li>`).join("")}</ol><p class="foot">${SM.guard ? esc(SM.guard.text) + " " : ""}${(SM.readings || []).map(esc).join(" ")} Updated ${esc(SM.generated)}.</p>`;
 }
 
+// ---- Lab home, status lines, record ledgers, double-double board (site rebuild 2026-12-10; display only) ----
+// Every number below is a published field shown as published (formatted, never derived). Status wording comes only from
+// docs/data/lab_status.json or the product's own published label. A row with no published field shows status only.
+const escH = x => String(x ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pct2 = x => x==null ? "–" : (100*x).toFixed(2)+"%";
+const nfmt = x => x==null ? "–" : Number(x).toLocaleString("en-US");
+const ptClock = iso => new Date(iso).toLocaleTimeString("en-US",{timeZone:"America/Los_Angeles",hour:"numeric",minute:"2-digit"}) + " PT";
+const chipCls = s => /DO NOT PLAY|STOPPED|FAILED|STALE/.test(s) ? "bad" : /CLOSED/.test(s) ? "void" : "warn";
+const vchip = (s, cls) => s ? `<span class="vchip ${cls || chipCls(s)}">${escH(s)}</span>` : "";
+const lsStatus = k => (LS && LS[k] && LS[k].status) || "";
+const lrow = (name, chipHtml, figs, sub, go) => `<div class="lrow"${go ? ` data-go="${go}" tabindex="0" role="link"` : ""}><div class="l1"><span class="lname">${name}</span>${chipHtml || ""}</div>` +
+  `<div class="l2">${(figs || []).filter(Boolean).map(f => `<span>${f}</span>`).join("")}</div>${sub ? `<div class="l3">${sub}</div>` : ""}</div>`;
+const smallN = n => (n != null && n < 30) ? ` <span class="vchip void">small sample</span>` : "";
+const tierFigs = (t, words) => !t ? [] : [`${words}, P ≥ ${t.min_p}`, escH(t.record), pct2(t.hit_rate), `n ${nfmt(t.n)}${smallN(t.n)}`, `${nfmt(t.player_games)} player-games`, `mean P ${t.mean_p}`];
+const F = {
+  laddersChip: () => vchip(LPL && LPL.active ? LPL.label : lsStatus("ladders")),
+  playable: () => PF === undefined ? ["record loading…"] : tierFigs(PF && PF.playable && PF.playable.tiers && PF.playable.tiers[0], "playable tier"),
+  fbTop: () => { const o = FBP && FBP.overall; return !o ? [] : [`top pick ${escH(o.record)}`, pct2(o.hit_rate), `n ${nfmt(o.n)}${smallN(o.n)}`, `mean P ${o.mean_p}`]; },
+  fbCov: () => { const t = FBP && FBP.totals, c = (FBP && FBP.confirmed_lineup_rule) || {}, out = [];
+    if(t) out.push(`${nfmt(t.games_graded)} games graded (${nfmt(t.games_counted)} counted)`);
+    if(c.post_fix && c.post_fix.confirmed_share != null) out.push(`confirmed share ${pct2(c.post_fix.confirmed_share)}`);
+    if(c.read) out.push(`${nfmt(c.read.games_so_far)} of ${nfmt(c.read.at_games)} games toward the coverage read`);
+    return out; },
+  samGate: () => { const g = SM && SM.gate; return !g ? [] : [`A-fit ${g.a_fit_progress}/${g.a_fit_target}`, `A-check ${g.a_check_progress}/${g.a_check_target}`]; },
+  samZ: () => { const r = (SM && SM.record) || {}; return [r.on_schedule && r.on_schedule.z_edge != null ? `Z_edge on schedule ${r.on_schedule.z_edge}` : null, r.off_schedule && r.off_schedule.z_edge != null ? `Z_edge off schedule ${r.off_schedule.z_edge}` : null]; },
+  p6: () => { const o = P6 && P6.record && P6.record.overall; return !o ? [] : [`slips built ${nfmt(o.slips_built)}`, `graded ${nfmt(o.slips_graded)}`, `fully hit ${nfmt(o.slips_fully_hit)}`]; },
+  p6Line: () => escH((window.Pick6 && Pick6.LABELS && Pick6.LABELS.rate_product) || ""),
+  dd: () => !DD ? [] : [`${nfmt(DD.pair_count)} pairs`, `board ${escH(DD.date)}`],
+  results: () => { const o = R && R.overall; return !o || !o.n ? [] : [`decided ${nfmt(o.decided)} of ${nfmt(o.n)} logged`, `${nfmt(o.wins)} wins`, pct2(o.hit_rate), `break-even ${pct(R.breakeven)}`]; },
+  clvChip: () => R && R.overall && R.overall.market_n === 0 ? vchip("CLV NOT MEASURED", "warn") : "",
+  clvLine: () => !(R && R.overall) ? "" : R.overall.market_n === 0 ? "Closing-line value: not measured — closing odds on 0 picks." : `Closing-line value: closing odds on ${nfmt(R.overall.market_n)} picks.`,
+};
+function renderLab(){
+  $("labLedger").innerHTML =
+    lrow("Ladders", F.laddersChip(), F.playable(), "", "ladders") +
+    lrow("First Basket", vchip(lsStatus("first_basket")), F.fbTop().concat(F.fbCov()), "", "firstbasket") +
+    lrow("Sam", vchip(lsStatus("sam")), F.samGate().concat(F.samZ()), "", "sam") +
+    lrow("Pick6", vchip(lsStatus("pick6")), F.p6(), F.p6Line(), "pick6") +
+    lrow("Double-Double board", vchip(lsStatus("dd_board")), F.dd(), "", "ddboard") +
+    lrow("Results", F.clvChip(), F.results(), "", "results") +
+    (lsStatus("fantasy_points") ? lrow("Fantasy Points", vchip(lsStatus("fantasy_points")), []) : "");
+  const names = {ladders:"Ladders", first_basket:"First Basket", sam:"Sam", pick6:"Pick6", fantasy_points:"Fantasy Points", dd_board:"Double-Double board"};
+  $("labRulings").innerHTML = !LS ? "" : `<details class="more"><summary>Status rulings</summary><div class="scroll"><table class="wrapCells" data-pris="1,1,1,1"><thead><tr><th>Product</th><th class="l">Status</th><th>Date</th><th class="l">Ruling</th></tr></thead><tbody>${
+    Object.entries(LS).map(([k, v]) => `<tr><td>${escH(names[k] || k)}</td><td class="w">${escH(v.status)}</td><td>${escH(v.date)}</td><td class="w">${escH(v.ruling)}</td></tr>`).join("")}</tbody></table></div></details>`;
+  const T = [];
+  if(!P || !(P.games || []).length) T.push(lrow("Slate", "", ["Open date — no games tonight."]));
+  else {
+    const d = new Date(P.date + "T12:00:00").toLocaleDateString("en-US", {weekday:"short", month:"short", day:"numeric"}).replace(",", "");
+    const tip = SLP && SLP.today && SLP.today.date === P.date && SLP.today.earliest_tip;
+    T.push(lrow("Slate", "", [`${d} — ${P.games.length} games`, tip ? `first tip ${ptClock(tip)}` : null]));
+    const c = [];
+    if(FB && FB.date === P.date && FB.tipped != null) c.push(`games tipped ${nfmt(FB.tipped)}`);
+    if(FB && FB.date === P.date && FB.games) c.push(`First Basket: ${FB.games.length} games logged before tip`);
+    if(DD && DD.date === P.date) c.push(`Double-Double board: ${nfmt(DD.pair_count)} pairs`);
+    if(c.length) T.push(lrow("Counts", "", c));
+    T.push(lrow("Model", "", [`built ${ago(P.updated)}`]));
+  }
+  $("labTonight").innerHTML = T.join("");
+}
+function renderStatus(){
+  const ruling = k => LS && LS[k] ? `<span class="meta">${escH(LS[k].date)} · ${escH(LS[k].ruling)}</span>` : "";
+  if(S.tab === "ladders"){
+    $("stLadders").innerHTML = F.laddersChip() + (LPL && LPL.why ? `<details class="why"><summary>${escH(LPL.why)}</summary>${escH(LPL.definition || "")}${LPL.since ? " Since " + escH(LPL.since) + "." : ""}</details>` : "") + ruling("ladders");
+    const all = PF && PF.tiers && PF.tiers[0];
+    $("recLadders").innerHTML = PF === undefined ? lrow("Record", "", ["loading…"]) : (lrow("Playable tier", "", F.playable().slice(1)) + (all ? lrow("All graded rungs", "", tierFigs(all, "").slice(1)) : ""));
+    if(PF && PF.playable && PF.playable.tiers && PF.playable.tiers[0]) $("recLadders").firstChild.querySelector(".lname").textContent = `Playable tier, P ≥ ${PF.playable.tiers[0].min_p}`;
+    if(all) $("recLadders").lastChild.querySelector(".lname").textContent = `All graded rungs, P ≥ ${all.min_p}`;
+  }
+  if(S.tab === "firstbasket"){
+    $("stFB").innerHTML = vchip(lsStatus("first_basket")) + ruling("first_basket");
+    $("recFB").innerHTML = !FBP ? "" : lrow("Top pick", "", F.fbTop().map((x, i) => i ? x : x.replace("top pick ", ""))) + lrow("Coverage", "", F.fbCov()) +
+      (FBP.log_loss_v2 != null ? lrow("Log loss", "", [`v2 ${FBP.log_loss_v2}`, `uniform ${FBP.log_loss_uniform}`]) : "");
+  }
+  if(S.tab === "sam"){
+    $("stSam").innerHTML = vchip(lsStatus("sam")) + ruling("sam");
+    const g = SM && SM.gate;
+    $("recSam").innerHTML = !g ? "" : lrow("Gate", "", F.samGate().concat([`on-schedule slates ${nfmt(g.on_schedule_slates)}`, `off-schedule ${nfmt(g.off_schedule_slates)}`]));
+  }
+  if(S.tab === "pick6"){
+    $("stPick6").innerHTML = vchip(lsStatus("pick6")) + (F.p6Line() ? `<b>${F.p6Line()}</b>` : "") + ruling("pick6");
+    $("recPick6").innerHTML = F.p6().length ? lrow("Logged slips", "", F.p6()) : "";
+  }
+  if(S.tab === "results") $("stResults").innerHTML = F.clvChip() + `<span>${escH(F.clvLine())}</span>`;
+  if(S.tab === "ddboard") $("stDD").innerHTML = vchip(lsStatus("dd_board"));
+}
+function renderDD(){
+  // Reads ONLY docs/data/dd_board.json. Numbers and column headers only. The private payout log's stake, placed flag and result are
+  // not in that file and are never shown; priced slips show the payout and Kalshi columns only (CEO ruling 2026-12-10).
+  if(!DD){ $("ddBody").innerHTML = ""; return; }
+  const p1 = x => x == null ? "–" : (100 * x).toFixed(1) + "%";
+  const list = a => escH((a || []).join("; "));
+  const pairs = `<h2>Pairs <span class="fbMeta">${escH(DD.date)} · ${nfmt(DD.pair_count)}</span></h2><div class="scroll"><table id="tdd" class="wrapCells" data-pris="1,1,1,1,1,3,3,3,3,3,3,3,3,3,3,3,3,3"><thead><tr>` +
+    `<th>Player</th><th>Stat</th><th>Line</th><th>Blended</th><th class="l">Calibration</th><th>#</th><th>Team</th><th>Opp</th><th>Season</th><th>n</th><th>Career</th><th>n</th><th>Cond.</th><th>Pess.</th><th class="l">Tags</th><th class="l">Flags</th><th class="l">Out</th><th>Matchup</th></tr></thead><tbody>${
+    (DD.pairs || []).map(p => `<tr><td><span class="name">${escH(p.player)}</span></td><td>${escH(p.stat)}</td><td>${escH(p.line)}</td><td class="big">${p1(p.blended)}</td><td class="w">${escH(p.calibration)}</td><td>${escH(p.rank)}</td><td>${escH(p.team)}</td><td>${escH(p.opp || "–")}</td>` +
+      `<td>${p1(p.season_rate)}</td><td>${escH(p.season_n)}</td><td>${p1(p.career_rate)}</td><td>${escH(p.career_n)}</td><td>${p1(p.conditional)}</td><td>${p1(p.pess_rate)}</td><td class="l">${list(p.tags)}</td><td class="l">${list(p.flags)}</td><td class="l">${list(p.whos_out)}</td><td>${p.matchup ? `${escH(p.matchup.rank)}/${escH(p.matchup.of)}` : "–"}</td></tr>`).join("")}</tbody></table></div>`;
+  const x = v => v == null ? "–" : `${escH(v)}x`;
+  const slips = (title, rows, priced) => !(rows || []).length ? "" : `<h2>${title} <span class="fbMeta">${rows.length}</span></h2><div class="scroll"><table class="wrapCells" data-pris="${priced ? "1,2,1,1,1,3,1,2" : "1,2,1,1,1,3"}"><thead><tr>` +
+    `<th>Pairs</th><th>Combined</th><th>Fair</th><th>Pess. fair</th><th class="l">Calibration</th><th class="l">Tags</th>${priced ? "<th>PP payout</th><th>Kalshi</th>" : ""}</tr></thead><tbody>${
+    rows.map(s => `<tr><td>${(s.pairs || []).map(escH).join("<br>")}</td><td>${s.combined_rate == null ? "–" : pct2(s.combined_rate)}</td><td class="big">${x(s.fair)}</td><td class="big">${x(s.pess_fair)}</td><td class="w">${escH(s.calibration || "")}</td><td class="l">${list(s.tags)}</td>` +
+      (priced ? `<td>${x(s.pp_payout)}</td><td>${s.kalshi_combo == null ? "–" : typeof s.kalshi_combo === "number" ? x(s.kalshi_combo) : escH(s.kalshi_combo)}</td>` : "") + `</tr>`).join("")}</tbody></table></div>`;
+  $("ddBody").innerHTML = pairs + slips("2-pair", DD.slips_2) + slips("3-pair", DD.slips_3) + slips("Priced", DD.priced_slips, true);
+}
+// Phone tables (spec §4): every table cell carries a column priority; at 600px and under, priority-3 columns hide until the table's
+// "all columns" button is tapped. Priorities per table id, or the table's own data-pris list; default = first four columns 1, fifth 2, rest 3.
+const PRI = {tp:[1,3,3,1,2,1,3,3,3], t3:[1,3,3,1,3,2,3], to3:[1,2,3,3,1,2,2], rcal:[1,2,1,1], rstat:[1,1,1,2,3], rpicks:[1,1,2,3,3,2,1]};
+function applyPri(){
+  document.querySelectorAll("main .scroll > table").forEach(t => {
+    const cfg = t.dataset.pris ? t.dataset.pris.split(",").map(Number) : PRI[t.id];
+    let any3 = false;
+    for(const tr of t.rows){ if(tr.cells.length === 1) continue;
+      [...tr.cells].forEach((c, j) => { const p = cfg ? (cfg[j] || 3) : (j < 4 ? 1 : j < 5 ? 2 : 3); c.dataset.pri = p; if(p === 3) any3 = true; }); }
+    const wrap = t.parentElement, prev = wrap.previousElementSibling;
+    if(any3 && !(prev && prev.classList.contains("colToggle"))){
+      const b = document.createElement("button"); b.type = "button"; b.className = "chip colToggle"; b.textContent = wrap.classList.contains("allcols") ? "fewer columns" : "all columns";
+      b.onclick = () => { const on = wrap.classList.toggle("allcols"); b.textContent = on ? "fewer columns" : "all columns"; };
+      wrap.before(b);
+    }
+  });
+}
+
 function render(){
   const games = (P?.games||[]).map(g=>[[g.home,g.away].sort().join("-"), `${g.away} @ ${g.home}`]);
   chips($("gameChips"), [["all","All games"], ...games], S.game, v=>{S.game=v; render();});
-  $("gameChips").hidden = S.tab==="results"||S.tab==="sam"||S.tab==="pick6";
+  $("gameChips").hidden = S.tab!=="ladders"&&S.tab!=="firstbasket";
   chips($("lviewChips"), [["props","Props"],["threes","3PT"]], S.lview, v=>{S.lview=v; showTab(); render();});
   chips($("posChips3"), [["all","All"], ...POS.map(p=>[p,p])], S.pos3, v=>{S.pos3=v; render();});
   if(S.tab==="ladders"){ if(S.lview==="threes") renderThrees(); else renderProps(); }
@@ -771,15 +775,27 @@ function render(){
   if(S.tab==="sam") renderSam();
   if(S.tab==="pick6") renderPick6();
   if(S.tab==="results") renderResults();
+  if(S.tab==="lab") renderLab();
+  if(S.tab==="ddboard") renderDD();
+  renderStatus();
+  applyPri();
   if(pendingScroll){ const el = $(pendingScroll); pendingScroll = null; setTimeout(()=>el.scrollIntoView(), 0); }
 }
 
 document.querySelector("nav").onclick = e => {
   const b = e.target.closest("button"); if(!b) return;
   S.tab = b.dataset.tab;
+  if(location.hash.slice(1) !== S.tab) history.replaceState(null, "", "#" + S.tab);
   showTab();
   render();
+  window.scrollTo(0, 0);
 };
+// a home ledger row opens its product's view
+const goRow = e => { const r = e.target.closest("[data-go]"); if(r && (e.type === "click" || e.key === "Enter")) location.hash = r.dataset.go; };
+document.querySelector("main").addEventListener("click", goRow); document.querySelector("main").addEventListener("keydown", goRow);
+function setTheme(t){ document.documentElement.dataset.theme = t; $("themeBtn").setAttribute("aria-pressed", t === "light"); try{ localStorage.setItem("arc_theme", t); }catch(_){} }
+$("themeBtn").onclick = () => setTheme(document.documentElement.dataset.theme === "light" ? "dark" : "light");
+setTheme(document.documentElement.dataset.theme === "light" ? "light" : "dark");
 $("q3").oninput = render; $("qp").oninput = render;
 window.addEventListener("hashchange", () => { route(); render(); });
 $("stat").onchange = e => { S.stat = e.target.value; render(); };
@@ -791,6 +807,8 @@ $("be").value = S.be;
 $("be").onchange = e => { S.be = parseFloat(e.target.value)||55; try{localStorage.setItem("arc_be", S.be);}catch(_){} render(); };
 
 function freshness(L){
+  // Header pill: green "board N min old" / red "BOARD STALE — N h" past 45 minutes (lines.json updated), with a one-line banner under
+  // the header on every view while stale. The detail line at the foot of the page keeps the phone and lines wording.
   const last = N.length ? (N[N.length-1].received || N[N.length-1].ts) : null;
   const phone = last ? `Phone: last alert ${ago(last)}` : "Phone: no alerts yet";
   const upd = L && L.updated ? new Date(L.updated) : null;
@@ -798,25 +816,31 @@ function freshness(L){
   const n = (L?.lines||[]).length;
   const lines = !upd ? "Lines: none from Underdog yet" : `Lines: ${n} from Underdog, updated ${ago(L.updated)}`;
   const cls = !upd ? "" : age > 45 ? "stale" : "ok";
-  $("fresh").innerHTML = `<span>${phone}</span> &middot; <span class="${cls}" title="${upd? upd.toISOString():""}">${lines}${cls==="stale"?" (stale)":""}</span>`;
+  const dur = m => m < 60 ? `${Math.max(0, Math.round(m))} min` : m < 2880 ? `${Math.round(m/60)} h` : `${Math.round(m/1440)} d`;
+  $("fresh").innerHTML = !upd ? `<span class="pill warn">no board yet</span>` : cls==="stale" ? `<span class="pill stale" title="${upd.toISOString()}">BOARD STALE — ${dur(age)}</span>` : `<span class="pill ok" title="${upd.toISOString()}">board ${dur(age)} old</span>`;
+  $("staleBanner").hidden = cls!=="stale";
+  $("staleBanner").textContent = cls==="stale" ? `BOARD STALE — ${lines} (stale)` : "";
+  const model = P ? ` &middot; <span>${P.players.filter(p=>!p.inactive).length} players projected, model updated ${ago(P.updated)}</span>` : "";
+  $("freshDetail").innerHTML = `<span>${phone}</span> &middot; <span class="${cls}" title="${upd? upd.toISOString():""}">${lines}${cls==="stale"?" (stale)":""}</span>${model}`;
 }
 
 async function boot(){
   [P, N, R, FB] = await Promise.all([load("data/projections.json", null), load("data/news.json", []), load("data/results.json", null), load("data/first_basket_today.json", null)]);
-  const L = await load("data/lines.json", null); FBM = await load("data/first_basket_method.json", null); LG = await load("data/ladder_graded.json", null); FBL = await load("data/first_basket_lineups.json", null); SM = await load("data/sam_method.json", null); LPL = await load("data/ladder_playable.json", null); P6 = await load("data/pick6_tonight.json", null); O3 = await load("data/opening3.json", null);
+  [LS, FBP, DD, SLP] = await Promise.all([load("data/lab_status.json", null), load("data/first_basket_performance.json", null), load("data/dd_board.json", null), load("data/slips.json", null)]);
+  load("data/performance.json", null).then(x => { PF = x; render(); });   // large file: the playable-tier record fills in when it arrives
+  const L = LN = await load("data/lines.json", null); FBM = await load("data/first_basket_method.json", null); LG = await load("data/ladder_graded.json", null); FBL = await load("data/first_basket_lineups.json", null); SM = await load("data/sam_method.json", null); LPL = await load("data/ladder_playable.json", null); P6 = await load("data/pick6_tonight.json", null); O3 = await load("data/opening3.json", null);
   S.lines = {};
   freshness(L);
   for(const l of (L?.lines||[])){ const k = LINE_KEY[String(l.stat).toUpperCase()]; if(k) S.lines[`${norm(l.player)}:${k}`] = +l.line; }
   if(!P){ $("status").textContent = "No projections yet. Run the Update data workflow once to build them."; }
   else {
-    const n = P.players.filter(p=>!p.inactive).length;
-    const d = new Date(P.date+"T12:00:00").toLocaleDateString(undefined,{weekday:"long",month:"short",day:"numeric"});
-    $("status").textContent = `${d}: ${P.games.length} games, ${n} players projected. Updated ${ago(P.updated)}.`;
+    const d = new Date(P.date+"T12:00:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"}).replace(",","");
+    $("status").textContent = (P.games||[]).length ? `${d} — ${P.games.length} games` : `${d} — open date`;
   }
   render();
 }
 boot();
-setInterval(async()=>{ N = await load("data/news.json", N); P = await load("data/projections.json", P); FB = await load("data/first_basket_today.json", FB); FBM = await load("data/first_basket_method.json", FBM); LG = await load("data/ladder_graded.json", LG); FBL = await load("data/first_basket_lineups.json", FBL); SM = await load("data/sam_method.json", SM); LPL = await load("data/ladder_playable.json", LPL); P6 = await load("data/pick6_tonight.json", P6); O3 = await load("data/opening3.json", O3); render(); }, 60000);
+setInterval(async()=>{ N = await load("data/news.json", N); P = await load("data/projections.json", P); FB = await load("data/first_basket_today.json", FB); FBM = await load("data/first_basket_method.json", FBM); LG = await load("data/ladder_graded.json", LG); FBL = await load("data/first_basket_lineups.json", FBL); SM = await load("data/sam_method.json", SM); LPL = await load("data/ladder_playable.json", LPL); P6 = await load("data/pick6_tonight.json", P6); O3 = await load("data/opening3.json", O3); DD = await load("data/dd_board.json", DD); FBP = await load("data/first_basket_performance.json", FBP); R = await load("data/results.json", R); freshness(LN); render(); }, 60000);
 </script>
 </body>
 </html>

@@ -1,0 +1,32 @@
+{
+  "ladders": {
+    "status": "UNDER REVIEW — DO NOT PLAY",
+    "date": "2026-12-09",
+    "ruling": "Playable tier under review; agreement-slice price test pending Step 0 alt-rung capture (Dec 9 rulings)."
+  },
+  "first_basket": {
+    "status": "STAKING STOPPED — PAPER ONLY",
+    "date": "2026-12-09",
+    "ruling": "First-basket staking stopped 2026-12-09 (Dec 9 stop list); paper record continues. Was live on CEO override while v2 trailed uniform."
+  },
+  "sam": {
+    "status": "VALIDATION STOPPED — PRE-GATE SHADOW — PAPER ONLY",
+    "date": "2026-12-09",
+    "ruling": "Sam ends as a validation track 2026-12-09 (Dec 9 stop list). Record stands as published; no further validation runs."
+  },
+  "pick6": {
+    "status": "GRADING PAUSED",
+    "date": "2026-12-09",
+    "ruling": "Pick6 grading paused until capture works (Dec 9 stop list); trigger watch still logs."
+  },
+  "fantasy_points": {
+    "status": "CLOSED",
+    "date": "2026-12-09",
+    "ruling": "Book-implied FP closed 2026-12-09 on Stage 0 evidence (closed on the pre-read, not a failed test); the forward log still grades repo-side as a record. FP gate narration ended."
+  },
+  "dd_board": {
+    "status": "BOARD LIVE - RATES 15%+ FAILED CALIBRATION",
+    "date": "2026-12-10",
+    "ruling": "Nightly double-double board. Calibration 2026-12-10: rates under 15% calibrated; rates 15% and above failed calibration."
+  }
+}
