@@ -11,7 +11,7 @@ Inputs (repo files only): data/player_games.csv, data/positions.csv, docs/data/p
 <data-repo>/pp_raw/prizepicks-nba-YYYYMMDD-HHMM.json (HHMM Pacific), <data-repo>/dd/dd-payout-log.csv (PRIVATE: stake, placed
 and result are never copied into anything this script publishes).
 Outputs: docs/data/dd_board.json (public) and <data-repo>/dd/dd_board_YYYY-MM-DD.md (private copy for the chat).
-No spreads source exists in the repo (the feed was removed 2026-11-12), so the blowout flag is reported as not available.
+No spreads source exists in the repo (the feed was removed 2026-11-12), so the blowout flag is reported as unavailable.
 """
 import argparse
 import csv
@@ -38,7 +38,11 @@ BAND = (0.25, 0.45)      # IN BAND
 SLIP_FLOOR = 0.25        # a suggested slip never holds a pair under this blended rate
 SLIP_POOL = 6            # 3-pair round robin: top 6 qualifying pairs, at most C(6,3) = 20 slips
 MARGIN = 1.25            # placement-bar margin, LOCKED by the CEO 2026-12-10 (revisit at 30 logged slips)
-CALIBRATION_LABEL = "uncalibrated"
+# Calibration labels (reviewer edit 2026-12-10, after the backtest returned): the under-25% ranges passed, every range from 25% up failed.
+CAL_OK = "calibrated"
+CAL_FAILED = "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower"
+CAL_SPLIT = 0.25
+CENTER_OVERRIDES = DATA_DIR / "dd_center_overrides.csv"   # starting centers positions.csv lists at another position; read by this script only
 STATS = {"Rebounds": "reb", "Assists": "ast"}
 DEFAULT_DATA_REPO = Path(os.environ.get("ARC_LAB_DATA_DIR") or Path.home() / "arc-lab-data")
 OUT_JSON = SITE_DATA / "dd_board.json"
@@ -46,14 +50,27 @@ CALIBRATION_FILE = DATA_DIR / "dd_calibration.json"   # written by `backtest --o
 
 
 # ---------------- game log ----------------
-def load_log():
+def load_log(history=False):
+    """history=True prepends data/player_games_history.csv (2023-24, 2024-25) so the career lens reaches back before 2025-26."""
     df = pd.read_csv(DATA_DIR / "player_games.csv", dtype={"player_id": str, "event_id": str})
+    if history:
+        df = pd.concat([pd.read_csv(DATA_DIR / "player_games_history.csv", dtype={"player_id": str, "event_id": str}), df], ignore_index=True)
     df["date"] = pd.to_datetime(df["date"])
     df = df[df["min"] > 0].copy()
     df["dd"] = ((df[["pts", "reb", "ast", "stl", "blk"]] >= 10).sum(axis=1) >= 2).astype(int)
     pos = pd.read_csv(DATA_DIR / "positions.csv", dtype={"player_id": str}).set_index("player_id")["pos"]   # the log's own pos column is corrupt
     df["pos"] = df["player_id"].map(pos)
     return df.sort_values(["player_id", "date"]).reset_index(drop=True)
+
+
+def cal_label(rate):
+    return CAL_FAILED if rate >= CAL_SPLIT else CAL_OK
+
+
+def center_overrides():
+    if not CENTER_OVERRIDES.exists():
+        return set()
+    return {r["player_id"] for r in csv.DictReader(open(CENTER_OVERRIDES, encoding="utf-8", newline=""))}
 
 
 def wilson_lower(k, n, z=1.96):
@@ -184,8 +201,10 @@ def build_board(date, pull_path, data_repo, df=None):
     def out_names(team):
         return {n for n, s in status.items() if s == "OUT"} & {norm_name(x) for x in cur[cur.player_id.isin(team_now[team_now == team].index)].player.unique()}
 
+    centers = center_overrides()
+
     def usual_center(team):
-        c = cur[(cur.player_id.isin(team_now[team_now == team].index)) & (cur.pos == "C") & (cur.starter == 1)]
+        c = cur[(cur.player_id.isin(team_now[team_now == team].index)) & ((cur.pos == "C") | cur.player_id.isin(centers)) & (cur.starter == 1)]
         return c.groupby("player").size().idxmax() if len(c) else None
 
     pairs, dropped, ctx = [], [], {}
@@ -250,13 +269,14 @@ def build_board(date, pull_path, data_repo, df=None):
                 tags.append("LINE ≤ TYPICAL")
             if BAND[0] <= r["blended"] <= BAND[1]:
                 tags.append("IN BAND")
-            if stat == "reb" and pos == "C" and starter:
+            if stat == "reb" and (pos == "C" or pid in centers) and starter:
                 tags.append("CENTER REB")
             m = gen.get((opp, pos, stat)) if opp and pos else None
             pairs.append({"player": e["name"], "player_id": pid, "team": e["team"], "opp": opp, "game": game, "pos": pos, "stat": stat.upper(), "line": line, "needs": need,
                           "blended": round(r["blended"], 4), "season_rate": None if r["season_rate"] is None else round(r["season_rate"], 4), "season_n": r["season_n"],
                           "season_joints": r["season_joints"], "career_rate": round(r["career_rate"], 4), "career_n": r["career_n"], "career_joints": r["career_joints"],
                           "conditional": None if r["conditional"] is None else round(r["conditional"], 4), "pess_rate": round(r["pess_rate"], 4),
+                          "calibration": cal_label(r["blended"]),
                           "tags": tags, "flags": flags, "whos_out": notes, "matchup": m, "_b": r["blended"], "_p": r["pess_rate"]})
     pairs.sort(key=lambda p: -p["_b"])
     for i in range(len(pairs) - 1):   # matchup is a tiebreaker only: adjacent pairs within 1 point, more generous opponent first
@@ -284,6 +304,7 @@ def build_board(date, pull_path, data_repo, df=None):
         return {"pairs": [f"{p['player']} DD+{p['stat']} {p['line']:g}" for p in combo], "ranks": [p["rank"] for p in combo],
                 "combined_rate": round(comb, 6), "fair": round(1 / comb, 1), "pess_fair": round(1 / pess, 1) if pess else None,
                 "tags": sorted({t for p in combo for t in p["tags"] if t == "CENTER REB"}),
+                "calibration": CAL_FAILED if any(p["_b"] >= CAL_SPLIT for p in combo) else CAL_OK,
                 "pp_payout": num(row["pp_payout"]) if row else None,
                 "kalshi_combo": (num(row["kalshi_combo"]) if num(row["kalshi_combo"]) is not None else (row["kalshi_combo"] or None)) if row else None,
                 "kalshi_legs": (row["kalshi_legs"] or None) if row else None}
@@ -333,13 +354,14 @@ def build_board(date, pull_path, data_repo, df=None):
             p.pop(k, None)
     return {
         "date": date, "generated": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
-        "calibration": CALIBRATION_LABEL, "shrink_k": SHRINK_K, "season": season,
+        "calibration": f"rates under 25%: {CAL_OK}; rates 25%+: {CAL_FAILED}",
+        "calibration_labels": {"under_25": CAL_OK, "25_plus": CAL_FAILED}, "shrink_k": SHRINK_K, "season": season,
         "calibration_backtest": None if not cal else {"run": cal.get("run"), "bar": "each range within 3 points of its prediction, n >= 200", "line_used": cal["line"],
                                                       "frozen_k": cal["frozen_k"], "ranges": ranges},
         "pull": {"file": os.path.basename(pull_path), "fetched_at": fetched_at},
         "game_log_through": df.date.max().date().isoformat(),
         "status_source": "docs/data/projections.json players[].status" + ("" if slate_ok else f" (NOT USED: that file is dated {proj.get('date')})"),
-        "blowout_flag": "not available: no spreads source in the repo",
+        "blowout_flag": "unavailable",
         "pair_count": len(pairs), "pairs": pairs, "excluded": dropped,
         "slip_rule": {"top_half_rank": half, "floor": SLIP_FLOOR, "pool": SLIP_POOL, "qualifying_pairs": len(qual)},
         "slips_2": two, "slips_3": three, "priced_slips": priced,
@@ -357,17 +379,17 @@ def markdown(b, data_repo):
          f"Blowout flag {b['blowout_flag']}.", "",
          *([] if not b.get("calibration_backtest") else ["Calibration backtest by rate range (this season | pooled): " + "; ".join(
              f"{r['range']} {r['this_season']['verdict']} | {r['pooled']['verdict']}" for r in b["calibration_backtest"]["ranges"]) + ".", ""]),
-         "| # | Player | Team | Opp | Stat + line | Blended | Season (n) | Career (n) | Cond. | Tags | Minutes flags | Who's out | Matchup |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+         "| # | Player | Team | Opp | Stat + line | Blended | Season (n) | Career (n) | Cond. | Calibration | Tags | Minutes flags | Who's out | Matchup |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for p in b["pairs"]:
         m = p["matchup"]
         L.append(f"| {p['rank']} | {p['player']} | {p['team']} | {p['opp'] or '–'} | {p['stat']} {p['line']:g} | {pct(p['blended'])} | {pct(p['season_rate'])} ({p['season_n']}) | "
-                 f"{pct(p['career_rate'])} ({p['career_n']}) | {pct(p['conditional'])} | {', '.join(p['tags'])} | {'; '.join(p['flags'])} | {'; '.join(p['whos_out'])} | "
+                 f"{pct(p['career_rate'])} ({p['career_n']}) | {pct(p['conditional'])} | {p['calibration']} | {', '.join(p['tags'])} | {'; '.join(p['flags'])} | {'; '.join(p['whos_out'])} | "
                  f"{'–' if not m else str(m['rank']) + '/' + str(m['of'])} |")
 
     def table(title, slips, bar=False):
-        L.extend(["", f"## {title}", "", "| Pairs | Combined | Fair | Pess. fair | PP payout | Kalshi | Tags |" + (" Bar | Clears |" if bar else ""), "|---|---|---|---|---|---|---|" + ("---|---|" if bar else "")])
+        L.extend(["", f"## {title}", "", "| Pairs | Combined | Fair | Pess. fair | PP payout | Kalshi | Tags | Calibration |" + (" Bar | Clears |" if bar else ""), "|---|---|---|---|---|---|---|---|" + ("---|---|" if bar else "")])
         for s in slips:
-            row = f"| {'; '.join(s['pairs'])} | {pct(s.get('combined_rate'))} | {s.get('fair', '–')}x | {s.get('pess_fair', '–')}x | {s.get('pp_payout') or ''} | {s.get('kalshi_combo') or ''} | {', '.join(s.get('tags', []))} |"
+            row = f"| {'; '.join(s['pairs'])} | {pct(s.get('combined_rate'))} | {s.get('fair', '–')}x | {s.get('pess_fair', '–')}x | {s.get('pp_payout') or ''} | {s.get('kalshi_combo') or ''} | {', '.join(s.get('tags', []))} | {s.get('calibration', '')} |"
             if bar:
                 k = s.get("kalshi_combo") if isinstance(s.get("kalshi_combo"), float) else None
                 if s.get("pess_fair"):
@@ -440,11 +462,13 @@ def bucket_table(x, p, rng):
     return out
 
 
-def backtest():
-    df = load_log()
+def backtest(history=False):
+    """history=True (rerun approved by the CEO 2026-12-10): the career lens counts the 2023-24 and 2024-25 logs too, games before each
+    date only. Graded rows stay 2025-26 and 2026-27. K is chosen by lowest log loss on 2025-26 alone."""
+    df = load_log(history)
     x = walk_forward(df)
-    x = x[~x.excluded].copy()
-    res = {"run": dt.date.today().isoformat(), "game_log_through": df.date.max().date().isoformat(), "rows": len(x), "line": "ceil = 10 for REB and AST on every date (no PrizePicks pull on file for any graded date)", "k": {}}
+    x = x[~x.excluded & (x.season >= 2026)].copy()
+    res = {"run": dt.date.today().isoformat(), "career_lens": "player_games_history.csv (2024, 2025) + player_games.csv" if history else "player_games.csv only", "game_log_through": df.date.max().date().isoformat(), "rows": len(x), "line": "ceil = 10 for REB and AST on every date (no PrizePicks pull on file for any graded date)", "k": {}}
     for k in (5, 15, 30):
         p = blended(x, k)
         res["k"][k] = {"log_loss_2026": log_loss(p[x.season == 2026], x.y[x.season == 2026]), "log_loss_2027": log_loss(p[x.season == 2027], x.y[x.season == 2027])}
@@ -480,9 +504,10 @@ def main():
     b.add_argument("--no-write", action="store_true")
     t = sub.add_parser("backtest")
     t.add_argument("--out")
+    t.add_argument("--history", action="store_true", help="career lens includes data/player_games_history.csv")
     a = ap.parse_args()
     if a.cmd == "backtest":
-        res = backtest()
+        res = backtest(a.history)
         text = json.dumps(res, indent=1)
         if a.out:
             Path(a.out).write_text(text, encoding="utf-8")

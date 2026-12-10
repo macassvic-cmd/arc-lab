@@ -1,7 +1,11 @@
 {
  "date": "2026-12-10",
- "generated": "2026-12-10T20:43:41Z",
- "calibration": "uncalibrated",
+ "generated": "2026-12-10T22:21:41Z",
+ "calibration": "rates under 25%: calibrated; rates 25%+: FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
+ "calibration_labels": {
+  "under_25": "calibrated",
+  "25_plus": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower"
+ },
  "shrink_k": 15,
  "season": 2027,
  "calibration_backtest": {
@@ -98,13 +102,13 @@
   ]
  },
  "pull": {
-  "file": "prizepicks-nba-20261210-0027.json",
-  "fetched_at": "2026-12-10T08:27:05.416959+00:00"
+  "file": "prizepicks-nba-20261210-1419.json",
+  "fetched_at": "2026-12-10T22:19:47.391995+00:00"
  },
  "game_log_through": "2026-12-08",
  "status_source": "docs/data/projections.json players[].status",
- "blowout_flag": "not available: no spreads source in the repo",
- "pair_count": 135,
+ "blowout_flag": "unavailable",
+ "pair_count": 144,
  "pairs": [
   {
    "player": "Trae Young",
@@ -113,8 +117,8 @@
    "game": "IND@WSH",
    "pos": "PG",
    "stat": "AST",
-   "line": 8.5,
-   "needs": 9,
+   "line": 9.5,
+   "needs": 10,
    "blended": 0.3982,
    "season_rate": 0.4348,
    "season_n": 23,
@@ -122,11 +126,12 @@
    "career_rate": 0.3421,
    "career_n": 38,
    "career_joints": 13,
-   "conditional": 0.6842,
+   "conditional": 0.8667,
    "pess_rate": 0.2589,
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "tags": [
+    "ONE-LEG",
     "PROFILE",
-    "LINE ≤ TYPICAL",
     "IN BAND"
    ],
    "flags": [],
@@ -158,6 +163,7 @@
    "career_joints": 31,
    "conditional": 0.7209,
    "pess_rate": 0.2149,
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "tags": [
     "PROFILE",
     "LINE ≤ TYPICAL",
@@ -192,6 +198,7 @@
    "career_joints": 15,
    "conditional": 0.7895,
    "pess_rate": 0.206,
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "tags": [
     "PROFILE",
     "IN BAND"
@@ -225,6 +232,7 @@
    "career_joints": 2,
    "conditional": 1.0,
    "pess_rate": 0.1719,
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "tags": [
     "ONE-LEG",
     "PROFILE",
@@ -248,8 +256,8 @@
    "game": "UTAH@LAL",
    "pos": "C",
    "stat": "REB",
-   "line": 8.5,
-   "needs": 9,
+   "line": 9.5,
+   "needs": 10,
    "blended": 0.3272,
    "season_rate": 0.2,
    "season_n": 5,
@@ -257,11 +265,11 @@
    "career_rate": 0.3696,
    "career_n": 46,
    "career_joints": 17,
-   "conditional": 0.5667,
+   "conditional": 0.68,
    "pess_rate": 0.1646,
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "tags": [
     "ROLE BUMP",
-    "LINE ≤ TYPICAL",
     "IN BAND",
     "CENTER REB"
    ],
@@ -296,9 +304,11 @@
    "career_joints": 23,
    "conditional": 0.697,
    "pess_rate": 0.1689,
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "tags": [
     "LINE ≤ TYPICAL",
-    "IN BAND"
+    "IN BAND",
+    "CENTER REB"
    ],
    "flags": [],
    "whos_out": [],
@@ -329,6 +339,7 @@
    "career_joints": 25,
    "conditional": 0.8621,
    "pess_rate": 0.1618,
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -366,6 +377,7 @@
    "career_joints": 5,
    "conditional": 0.7143,
    "pess_rate": 0.1545,
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "tags": [
     "ROLE BUMP",
     "IN BAND"
@@ -403,6 +415,7 @@
    "career_joints": 14,
    "conditional": 0.875,
    "pess_rate": 0.1615,
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "tags": [
     "ONE-LEG",
     "IN BAND",
@@ -416,6 +429,44 @@
     "factor": 0.92
    },
    "rank": 9,
+   "range": "25–35%",
+   "range_verdict": "MISS"
+  },
+  {
+   "player": "Ja Morant",
+   "team": "POR",
+   "opp": "DAL",
+   "game": "POR@DAL",
+   "pos": "PG",
+   "stat": "AST",
+   "line": 9.5,
+   "needs": 10,
+   "blended": 0.2531,
+   "season_rate": 0.125,
+   "season_n": 8,
+   "season_joints": 1,
+   "career_rate": 0.3214,
+   "career_n": 28,
+   "career_joints": 9,
+   "conditional": 1.0,
+   "pess_rate": 0.1202,
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
+   "tags": [
+    "ROLE BUMP",
+    "ONE-LEG",
+    "PROFILE",
+    "IN BAND"
+   ],
+   "flags": [],
+   "whos_out": [
+    "out: Jrue Holiday (top 3 AST on team)"
+   ],
+   "matchup": {
+    "rank": 15,
+    "of": 30,
+    "factor": 0.994
+   },
+   "rank": 10,
    "range": "25–35%",
    "range_verdict": "MISS"
   },
@@ -437,6 +488,7 @@
    "career_joints": 34,
    "conditional": 0.5862,
    "pess_rate": 0.1377,
+   "calibration": "calibrated",
    "tags": [
     "CENTER REB"
    ],
@@ -447,7 +499,7 @@
     "of": 30,
     "factor": 1.041
    },
-   "rank": 10,
+   "rank": 11,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -469,6 +521,7 @@
    "career_joints": 23,
    "conditional": 1.0,
    "pess_rate": 0.1345,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -483,44 +536,47 @@
     "of": 30,
     "factor": 1.039
    },
-   "rank": 11,
+   "rank": 12,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
   {
-   "player": "Ja Morant",
-   "team": "POR",
-   "opp": "DAL",
-   "game": "POR@DAL",
-   "pos": "PG",
-   "stat": "AST",
-   "line": 9.5,
-   "needs": 10,
-   "blended": 0.2531,
-   "season_rate": 0.125,
-   "season_n": 8,
-   "season_joints": 1,
-   "career_rate": 0.3214,
-   "career_n": 28,
-   "career_joints": 9,
-   "conditional": 1.0,
-   "pess_rate": 0.1202,
+   "player": "Kel'el Ware",
+   "team": "MIL",
+   "opp": "TOR",
+   "game": "TOR@MIL",
+   "pos": "C",
+   "stat": "REB",
+   "line": 10.5,
+   "needs": 11,
+   "blended": 0.2567,
+   "season_rate": 0.25,
+   "season_n": 24,
+   "season_joints": 6,
+   "career_rate": 0.2673,
+   "career_n": 101,
+   "career_joints": 27,
+   "conditional": 0.7941,
+   "pess_rate": 0.1459,
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "tags": [
     "ROLE BUMP",
-    "ONE-LEG",
-    "PROFILE",
-    "IN BAND"
+    "NEW ROLE",
+    "IN BAND",
+    "CENTER REB"
    ],
-   "flags": [],
+   "flags": [
+    "unstable (up: last 5 28.4 min vs season 21.1)"
+   ],
    "whos_out": [
-    "out: Jrue Holiday (top 3 AST on team)"
+    "out: Myles Turner (top 3 REB on team)"
    ],
    "matchup": {
-    "rank": 15,
+    "rank": 19,
     "of": 30,
-    "factor": 0.994
+    "factor": 0.991
    },
-   "rank": 12,
+   "rank": 13,
    "range": "25–35%",
    "range_verdict": "MISS"
   },
@@ -542,6 +598,7 @@
    "career_joints": 24,
    "conditional": 1.0,
    "pess_rate": 0.1249,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -553,7 +610,7 @@
     "of": 30,
     "factor": 1.022
    },
-   "rank": 13,
+   "rank": 14,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -575,6 +632,7 @@
    "career_joints": 26,
    "conditional": 1.0,
    "pess_rate": 0.1154,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG"
@@ -589,7 +647,42 @@
     "of": 30,
     "factor": 1.062
    },
-   "rank": 14,
+   "rank": 15,
+   "range": "15–25%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Derik Queen",
+   "team": "NO",
+   "opp": "BKN",
+   "game": "NO@BKN",
+   "pos": "C",
+   "stat": "REB",
+   "line": 9.5,
+   "needs": 10,
+   "blended": 0.2234,
+   "season_rate": 0.25,
+   "season_n": 24,
+   "season_joints": 6,
+   "career_rate": 0.181,
+   "career_n": 105,
+   "career_joints": 19,
+   "conditional": 0.9048,
+   "pess_rate": 0.1211,
+   "calibration": "calibrated",
+   "tags": [
+    "ONE-LEG"
+   ],
+   "flags": [
+    "non-starter"
+   ],
+   "whos_out": [],
+   "matchup": {
+    "rank": 27,
+    "of": 30,
+    "factor": 0.93
+   },
+   "rank": 16,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -600,8 +693,8 @@
    "game": "CHI@ORL",
    "pos": "PF",
    "stat": "REB",
-   "line": 8.5,
-   "needs": 9,
+   "line": 9.5,
+   "needs": 10,
    "blended": 0.2328,
    "season_rate": 0.2632,
    "season_n": 19,
@@ -609,8 +702,9 @@
    "career_rate": 0.1944,
    "career_n": 72,
    "career_joints": 14,
-   "conditional": 0.5385,
+   "conditional": 0.7368,
    "pess_rate": 0.1226,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP"
    ],
@@ -623,7 +717,7 @@
     "of": 30,
     "factor": 0.919
    },
-   "rank": 15,
+   "rank": 17,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -634,8 +728,8 @@
    "game": "TOR@MIL",
    "pos": "C",
    "stat": "REB",
-   "line": 9.5,
-   "needs": 10,
+   "line": 8.5,
+   "needs": 9,
    "blended": 0.2208,
    "season_rate": 0.25,
    "season_n": 20,
@@ -643,11 +737,12 @@
    "career_rate": 0.1818,
    "career_n": 66,
    "career_joints": 12,
-   "conditional": 0.8571,
+   "conditional": 0.48,
    "pess_rate": 0.1151,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
-    "ONE-LEG",
+    "LINE ≤ TYPICAL",
     "CENTER REB"
    ],
    "flags": [
@@ -662,7 +757,7 @@
     "of": 30,
     "factor": 1.077
    },
-   "rank": 16,
+   "rank": 18,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -684,6 +779,7 @@
    "career_joints": 17,
    "conditional": 0.9444,
    "pess_rate": 0.1108,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -695,39 +791,7 @@
     "of": 30,
     "factor": 1.101
    },
-   "rank": 17,
-   "range": "15–25%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Day'Ron Sharpe",
-   "team": "BKN",
-   "opp": "NO",
-   "game": "NO@BKN",
-   "pos": "C",
-   "stat": "REB",
-   "line": 9.5,
-   "needs": 10,
-   "blended": 0.2153,
-   "season_rate": 0.2727,
-   "season_n": 22,
-   "season_joints": 6,
-   "career_rate": 0.131,
-   "career_n": 84,
-   "career_joints": 11,
-   "conditional": 0.7857,
-   "pess_rate": 0.1132,
-   "tags": [
-    "CENTER REB"
-   ],
-   "flags": [],
-   "whos_out": [],
-   "matchup": {
-    "rank": 4,
-    "of": 30,
-    "factor": 1.056
-   },
-   "rank": 18,
+   "rank": 19,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -749,6 +813,7 @@
    "career_joints": 6,
    "conditional": 1.0,
    "pess_rate": 0.1099,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -763,79 +828,38 @@
     "of": 30,
     "factor": 1.14
    },
-   "rank": 19,
-   "range": "15–25%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "AJ Dybantsa",
-   "team": "WSH",
-   "opp": "IND",
-   "game": "IND@WSH",
-   "pos": "PF",
-   "stat": "REB",
-   "line": 9.5,
-   "needs": 10,
-   "blended": 0.2105,
-   "season_rate": 0.2105,
-   "season_n": 19,
-   "season_joints": 4,
-   "career_rate": 0.2105,
-   "career_n": 19,
-   "career_joints": 4,
-   "conditional": 1.0,
-   "pess_rate": 0.1067,
-   "tags": [
-    "ROLE BUMP",
-    "ONE-LEG"
-   ],
-   "flags": [],
-   "whos_out": [
-    "out: Justin Champagnie (top 3 REB on team)"
-   ],
-   "matchup": {
-    "rank": 13,
-    "of": 30,
-    "factor": 1.021
-   },
    "rank": 20,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
   {
-   "player": "Kel'el Ware",
-   "team": "MIL",
-   "opp": "TOR",
-   "game": "TOR@MIL",
+   "player": "Day'Ron Sharpe",
+   "team": "BKN",
+   "opp": "NO",
+   "game": "NO@BKN",
    "pos": "C",
    "stat": "REB",
-   "line": 11.5,
-   "needs": 12,
-   "blended": 0.2196,
-   "season_rate": 0.2083,
-   "season_n": 24,
-   "season_joints": 5,
-   "career_rate": 0.2376,
-   "career_n": 101,
-   "career_joints": 24,
-   "conditional": 0.8276,
-   "pess_rate": 0.1183,
+   "line": 9.5,
+   "needs": 10,
+   "blended": 0.2153,
+   "season_rate": 0.2727,
+   "season_n": 22,
+   "season_joints": 6,
+   "career_rate": 0.131,
+   "career_n": 84,
+   "career_joints": 11,
+   "conditional": 0.7857,
+   "pess_rate": 0.1132,
+   "calibration": "calibrated",
    "tags": [
-    "ROLE BUMP",
-    "NEW ROLE",
-    "ONE-LEG",
     "CENTER REB"
    ],
-   "flags": [
-    "unstable (up: last 5 28.4 min vs season 21.1)"
-   ],
-   "whos_out": [
-    "out: Myles Turner (top 3 REB on team)"
-   ],
+   "flags": [],
+   "whos_out": [],
    "matchup": {
-    "rank": 19,
+    "rank": 4,
     "of": 30,
-    "factor": 0.991
+    "factor": 1.056
    },
    "rank": 21,
    "range": "15–25%",
@@ -859,6 +883,7 @@
    "career_joints": 9,
    "conditional": 0.5,
    "pess_rate": 0.106,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "PROFILE"
@@ -873,6 +898,42 @@
     "factor": 1.086
    },
    "rank": 22,
+   "range": "15–25%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "AJ Dybantsa",
+   "team": "WSH",
+   "opp": "IND",
+   "game": "IND@WSH",
+   "pos": "PF",
+   "stat": "REB",
+   "line": 9.5,
+   "needs": 10,
+   "blended": 0.2105,
+   "season_rate": 0.2105,
+   "season_n": 19,
+   "season_joints": 4,
+   "career_rate": 0.2105,
+   "career_n": 19,
+   "career_joints": 4,
+   "conditional": 1.0,
+   "pess_rate": 0.1067,
+   "calibration": "calibrated",
+   "tags": [
+    "ROLE BUMP",
+    "ONE-LEG"
+   ],
+   "flags": [],
+   "whos_out": [
+    "out: Justin Champagnie (top 3 REB on team)"
+   ],
+   "matchup": {
+    "rank": 13,
+    "of": 30,
+    "factor": 1.021
+   },
+   "rank": 23,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -894,6 +955,7 @@
    "career_joints": 6,
    "conditional": 0.75,
    "pess_rate": 0.095,
+   "calibration": "calibrated",
    "tags": [
     "NEW ROLE",
     "CENTER REB"
@@ -907,7 +969,7 @@
     "of": 30,
     "factor": 1.051
    },
-   "rank": 23,
+   "rank": 24,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -929,6 +991,7 @@
    "career_joints": 19,
    "conditional": 0.95,
    "pess_rate": 0.0995,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -940,7 +1003,7 @@
     "of": 30,
     "factor": 0.921
    },
-   "rank": 24,
+   "rank": 25,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -962,6 +1025,7 @@
    "career_joints": 15,
    "conditional": 0.6818,
    "pess_rate": 0.0896,
+   "calibration": "calibrated",
    "tags": [],
    "flags": [],
    "whos_out": [],
@@ -970,7 +1034,7 @@
     "of": 30,
     "factor": 0.971
    },
-   "rank": 25,
+   "rank": 26,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -992,6 +1056,7 @@
    "career_joints": 18,
    "conditional": 0.9474,
    "pess_rate": 0.0868,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -1003,7 +1068,7 @@
     "of": 30,
     "factor": 1.01
    },
-   "rank": 26,
+   "rank": 27,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -1025,6 +1090,7 @@
    "career_joints": 12,
    "conditional": 0.4286,
    "pess_rate": 0.0845,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "LINE ≤ TYPICAL",
@@ -1039,7 +1105,7 @@
     "of": 30,
     "factor": 1.082
    },
-   "rank": 27,
+   "rank": 28,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -1061,6 +1127,7 @@
    "career_joints": 4,
    "conditional": 1.0,
    "pess_rate": 0.0897,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -1072,7 +1139,7 @@
     "of": 30,
     "factor": 0.949
    },
-   "rank": 28,
+   "rank": 29,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -1094,6 +1161,7 @@
    "career_joints": 15,
    "conditional": 1.0,
    "pess_rate": 0.0802,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG"
    ],
@@ -1104,7 +1172,7 @@
     "of": 30,
     "factor": 1.06
    },
-   "rank": 29,
+   "rank": 30,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -1126,6 +1194,7 @@
    "career_joints": 15,
    "conditional": 1.0,
    "pess_rate": 0.0712,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -1140,7 +1209,7 @@
     "of": 30,
     "factor": 1.134
    },
-   "rank": 30,
+   "rank": 31,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -1162,6 +1231,7 @@
    "career_joints": 12,
    "conditional": 1.0,
    "pess_rate": 0.0733,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -1173,7 +1243,7 @@
     "of": 30,
     "factor": 1.028
    },
-   "rank": 31,
+   "rank": 32,
    "range": "15–25%",
    "range_verdict": "within 3"
   },
@@ -1195,6 +1265,7 @@
    "career_joints": 15,
    "conditional": 0.4545,
    "pess_rate": 0.0656,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "CENTER REB"
@@ -1207,39 +1278,6 @@
     "rank": 9,
     "of": 30,
     "factor": 1.046
-   },
-   "rank": 32,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Keyonte George",
-   "team": "UTAH",
-   "opp": "LAL",
-   "game": "UTAH@LAL",
-   "pos": "PG",
-   "stat": "AST",
-   "line": 9.5,
-   "needs": 10,
-   "blended": 0.1463,
-   "season_rate": 0.1739,
-   "season_n": 23,
-   "season_joints": 4,
-   "career_rate": 0.1039,
-   "career_n": 77,
-   "career_joints": 8,
-   "conditional": 1.0,
-   "pess_rate": 0.0669,
-   "tags": [
-    "ONE-LEG",
-    "PROFILE"
-   ],
-   "flags": [],
-   "whos_out": [],
-   "matchup": {
-    "rank": 7,
-    "of": 30,
-    "factor": 1.054
    },
    "rank": 33,
    "range": "<15%",
@@ -1263,6 +1301,7 @@
    "career_joints": 15,
    "conditional": 0.75,
    "pess_rate": 0.0599,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -1295,6 +1334,7 @@
    "career_joints": 14,
    "conditional": 1.0,
    "pess_rate": 0.0662,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -1317,8 +1357,8 @@
    "game": "DEN@GS",
    "pos": "PF",
    "stat": "REB",
-   "line": 8.5,
-   "needs": 9,
+   "line": 9.5,
+   "needs": 10,
    "blended": 0.1364,
    "season_rate": 0.1364,
    "season_n": 22,
@@ -1326,9 +1366,12 @@
    "career_rate": 0.1364,
    "career_n": 22,
    "career_joints": 3,
-   "conditional": 0.5,
+   "conditional": 1.0,
    "pess_rate": 0.0599,
-   "tags": [],
+   "calibration": "calibrated",
+   "tags": [
+    "ONE-LEG"
+   ],
    "flags": [],
    "whos_out": [],
    "matchup": {
@@ -1358,6 +1401,7 @@
    "career_joints": 9,
    "conditional": 0.8182,
    "pess_rate": 0.0557,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -1391,6 +1435,7 @@
    "career_joints": 7,
    "conditional": 1.0,
    "pess_rate": 0.0544,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -1428,6 +1473,7 @@
    "career_joints": 6,
    "conditional": 1.0,
    "pess_rate": 0.0606,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -1461,6 +1507,7 @@
    "career_joints": 5,
    "conditional": 0.8333,
    "pess_rate": 0.0499,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG"
    ],
@@ -1493,6 +1540,7 @@
    "career_joints": 12,
    "conditional": 0.8,
    "pess_rate": 0.0482,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "CENTER REB"
@@ -1505,40 +1553,6 @@
     "factor": 1.036
    },
    "rank": 41,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Derik Queen",
-   "team": "NO",
-   "opp": "BKN",
-   "game": "NO@BKN",
-   "pos": "C",
-   "stat": "REB",
-   "line": 11.5,
-   "needs": 12,
-   "blended": 0.1136,
-   "season_rate": 0.125,
-   "season_n": 24,
-   "season_joints": 3,
-   "career_rate": 0.0952,
-   "career_n": 105,
-   "career_joints": 10,
-   "conditional": 1.0,
-   "pess_rate": 0.0471,
-   "tags": [
-    "ONE-LEG"
-   ],
-   "flags": [
-    "non-starter"
-   ],
-   "whos_out": [],
-   "matchup": {
-    "rank": 27,
-    "of": 30,
-    "factor": 0.93
-   },
-   "rank": 42,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -1560,6 +1574,7 @@
    "career_joints": 10,
    "conditional": 0.7692,
    "pess_rate": 0.0449,
+   "calibration": "calibrated",
    "tags": [],
    "flags": [],
    "whos_out": [],
@@ -1568,7 +1583,7 @@
     "of": 30,
     "factor": 1.041
    },
-   "rank": 43,
+   "rank": 42,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -1590,6 +1605,7 @@
    "career_joints": 9,
    "conditional": 1.0,
    "pess_rate": 0.0431,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -1601,7 +1617,7 @@
     "of": 30,
     "factor": 0.979
    },
-   "rank": 44,
+   "rank": 43,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -1623,6 +1639,7 @@
    "career_joints": 6,
    "conditional": 1.0,
    "pess_rate": 0.043,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG"
    ],
@@ -1636,7 +1653,7 @@
     "of": 30,
     "factor": 1.021
    },
-   "rank": 45,
+   "rank": 44,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -1658,6 +1675,7 @@
    "career_joints": 11,
    "conditional": 1.0,
    "pess_rate": 0.0423,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -1669,7 +1687,7 @@
     "of": 30,
     "factor": 0.987
    },
-   "rank": 46,
+   "rank": 45,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -1691,6 +1709,7 @@
    "career_joints": 7,
    "conditional": 1.0,
    "pess_rate": 0.0423,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -1702,7 +1721,7 @@
     "of": 30,
     "factor": 1.01
    },
-   "rank": 47,
+   "rank": 46,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -1724,6 +1743,7 @@
    "career_joints": 4,
    "conditional": 0.8,
    "pess_rate": 0.0348,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -1735,7 +1755,7 @@
     "of": 30,
     "factor": 0.852
    },
-   "rank": 48,
+   "rank": 47,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -1757,6 +1777,7 @@
    "career_joints": 13,
    "conditional": 0.9286,
    "pess_rate": 0.0395,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -1771,7 +1792,7 @@
     "of": 30,
     "factor": 1.057
    },
-   "rank": 49,
+   "rank": 48,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -1793,6 +1814,7 @@
    "career_joints": 3,
    "conditional": 1.0,
    "pess_rate": 0.0359,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -1807,7 +1829,7 @@
     "of": 30,
     "factor": 0.954
    },
-   "rank": 50,
+   "rank": 49,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -1829,6 +1851,7 @@
    "career_joints": 13,
    "conditional": 0.7222,
    "pess_rate": 0.0323,
+   "calibration": "calibrated",
    "tags": [],
    "flags": [
     "non-starter"
@@ -1839,7 +1862,7 @@
     "of": 30,
     "factor": 0.993
    },
-   "rank": 51,
+   "rank": 50,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -1861,6 +1884,7 @@
    "career_joints": 3,
    "conditional": 1.0,
    "pess_rate": 0.0338,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -1872,7 +1896,7 @@
     "of": 30,
     "factor": 0.943
    },
-   "rank": 52,
+   "rank": 51,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -1894,6 +1918,7 @@
    "career_joints": 3,
    "conditional": 0.75,
    "pess_rate": 0.0323,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -1904,7 +1929,7 @@
     "of": 30,
     "factor": 1.033
    },
-   "rank": 53,
+   "rank": 52,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -1926,6 +1951,7 @@
    "career_joints": 19,
    "conditional": 0.95,
    "pess_rate": 0.0307,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -1940,7 +1966,7 @@
     "of": 30,
     "factor": 1.082
    },
-   "rank": 54,
+   "rank": 53,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -1962,6 +1988,7 @@
    "career_joints": 8,
    "conditional": 1.0,
    "pess_rate": 0.0354,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG"
    ],
@@ -1972,7 +1999,7 @@
     "of": 30,
     "factor": 0.911
    },
-   "rank": 55,
+   "rank": 54,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -1983,8 +2010,8 @@
    "game": "TOR@MIL",
    "pos": "SG",
    "stat": "REB",
-   "line": 8.5,
-   "needs": 9,
+   "line": 9.5,
+   "needs": 10,
    "blended": 0.0833,
    "season_rate": 0.0833,
    "season_n": 24,
@@ -1992,10 +2019,12 @@
    "career_rate": 0.0833,
    "career_n": 24,
    "career_joints": 2,
-   "conditional": 0.5,
+   "conditional": 1.0,
    "pess_rate": 0.0299,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
+    "ONE-LEG",
     "PROFILE"
    ],
    "flags": [
@@ -2009,7 +2038,7 @@
     "of": 30,
     "factor": 0.991
    },
-   "rank": 56,
+   "rank": 55,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2031,6 +2060,7 @@
    "career_joints": 4,
    "conditional": 0.8,
    "pess_rate": 0.0268,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -2042,7 +2072,7 @@
     "of": 30,
     "factor": 1.039
    },
-   "rank": 57,
+   "rank": 56,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2064,6 +2094,7 @@
    "career_joints": 6,
    "conditional": 0.4615,
    "pess_rate": 0.0231,
+   "calibration": "calibrated",
    "tags": [
     "CENTER REB"
    ],
@@ -2074,7 +2105,7 @@
     "of": 30,
     "factor": 0.93
    },
-   "rank": 58,
+   "rank": 57,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2096,6 +2127,7 @@
    "career_joints": 13,
    "conditional": 1.0,
    "pess_rate": 0.027,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -2107,7 +2139,7 @@
     "of": 30,
     "factor": 1.127
    },
-   "rank": 59,
+   "rank": 58,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2129,6 +2161,7 @@
    "career_joints": 13,
    "conditional": 0.9286,
    "pess_rate": 0.0271,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -2140,7 +2173,7 @@
     "of": 30,
     "factor": 1.039
    },
-   "rank": 60,
+   "rank": 59,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2162,6 +2195,7 @@
    "career_joints": 17,
    "conditional": 1.0,
    "pess_rate": 0.025,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -2173,7 +2207,7 @@
     "of": 30,
     "factor": 1.024
    },
-   "rank": 61,
+   "rank": 60,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2195,6 +2229,7 @@
    "career_joints": 5,
    "conditional": 0.8333,
    "pess_rate": 0.0255,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -2209,7 +2244,7 @@
     "of": 30,
     "factor": 1.007
    },
-   "rank": 62,
+   "rank": 61,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2231,6 +2266,7 @@
    "career_joints": 5,
    "conditional": 0.7143,
    "pess_rate": 0.0209,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "PROFILE"
@@ -2244,7 +2280,7 @@
     "of": 30,
     "factor": 0.995
    },
-   "rank": 63,
+   "rank": 62,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2266,6 +2302,7 @@
    "career_joints": 7,
    "conditional": 1.0,
    "pess_rate": 0.0291,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -2280,7 +2317,7 @@
     "of": 30,
     "factor": 0.902
    },
-   "rank": 64,
+   "rank": 63,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2302,6 +2339,7 @@
    "career_joints": 2,
    "conditional": 1.0,
    "pess_rate": 0.0224,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -2315,6 +2353,43 @@
     "rank": 7,
     "of": 30,
     "factor": 1.051
+   },
+   "rank": 64,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Jaxson Hayes",
+   "team": "UTAH",
+   "opp": "LAL",
+   "game": "UTAH@LAL",
+   "pos": "C",
+   "stat": "REB",
+   "line": 9.5,
+   "needs": 10,
+   "blended": 0.0721,
+   "season_rate": 0.1,
+   "season_n": 20,
+   "season_joints": 2,
+   "career_rate": 0.0349,
+   "career_n": 86,
+   "career_joints": 3,
+   "conditional": 0.6,
+   "pess_rate": 0.0227,
+   "calibration": "calibrated",
+   "tags": [
+    "ROLE BUMP"
+   ],
+   "flags": [
+    "non-starter"
+   ],
+   "whos_out": [
+    "out: Lauri Markkanen (top 3 REB on team)"
+   ],
+   "matchup": {
+    "rank": 12,
+    "of": 30,
+    "factor": 1.032
    },
    "rank": 65,
    "range": "<15%",
@@ -2338,6 +2413,7 @@
    "career_joints": 2,
    "conditional": 0.4,
    "pess_rate": 0.0218,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "PROFILE"
@@ -2352,38 +2428,6 @@
     "factor": 0.991
    },
    "rank": 66,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Robert Williams III",
-   "team": "POR",
-   "opp": "DAL",
-   "game": "POR@DAL",
-   "pos": "C",
-   "stat": "REB",
-   "line": 9.5,
-   "needs": 10,
-   "blended": 0.0683,
-   "season_rate": 0.0588,
-   "season_n": 17,
-   "season_joints": 1,
-   "career_rate": 0.0789,
-   "career_n": 76,
-   "career_joints": 6,
-   "conditional": 0.3158,
-   "pess_rate": 0.0199,
-   "tags": [],
-   "flags": [
-    "non-starter"
-   ],
-   "whos_out": [],
-   "matchup": {
-    "rank": 17,
-    "of": 30,
-    "factor": 0.998
-   },
-   "rank": 67,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2405,6 +2449,7 @@
    "career_joints": 5,
    "conditional": 1.0,
    "pess_rate": 0.0202,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -2416,39 +2461,40 @@
     "of": 30,
     "factor": 1.041
    },
-   "rank": 68,
+   "rank": 67,
    "range": "<15%",
    "range_verdict": "within 3"
   },
   {
-   "player": "Keegan Murray",
-   "team": "SAC",
-   "opp": "MIN",
-   "game": "MIN@SAC",
-   "pos": "SF",
+   "player": "Robert Williams III",
+   "team": "POR",
+   "opp": "DAL",
+   "game": "POR@DAL",
+   "pos": "C",
    "stat": "REB",
    "line": 9.5,
    "needs": 10,
-   "blended": 0.0728,
-   "season_rate": 0.0667,
-   "season_n": 15,
+   "blended": 0.0683,
+   "season_rate": 0.0588,
+   "season_n": 17,
    "season_joints": 1,
    "career_rate": 0.0789,
-   "career_n": 38,
-   "career_joints": 3,
-   "conditional": 0.6,
-   "pess_rate": 0.0212,
-   "tags": [
-    "PROFILE"
+   "career_n": 76,
+   "career_joints": 6,
+   "conditional": 0.3158,
+   "pess_rate": 0.0199,
+   "calibration": "calibrated",
+   "tags": [],
+   "flags": [
+    "non-starter"
    ],
-   "flags": [],
    "whos_out": [],
    "matchup": {
-    "rank": 18,
+    "rank": 17,
     "of": 30,
-    "factor": 0.983
+    "factor": 0.998
    },
-   "rank": 69,
+   "rank": 68,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2470,6 +2516,7 @@
    "career_joints": 3,
    "conditional": 0.75,
    "pess_rate": 0.0197,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "PROFILE"
@@ -2483,7 +2530,7 @@
     "of": 30,
     "factor": 1.032
    },
-   "rank": 70,
+   "rank": 69,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2505,6 +2552,7 @@
    "career_joints": 3,
    "conditional": 0.75,
    "pess_rate": 0.0207,
+   "calibration": "calibrated",
    "tags": [
     "CENTER REB"
    ],
@@ -2515,7 +2563,7 @@
     "of": 30,
     "factor": 0.94
    },
-   "rank": 71,
+   "rank": 70,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2537,6 +2585,7 @@
    "career_joints": 8,
    "conditional": 1.0,
    "pess_rate": 0.018,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -2547,6 +2596,39 @@
     "rank": 19,
     "of": 30,
     "factor": 0.969
+   },
+   "rank": 71,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Keegan Murray",
+   "team": "SAC",
+   "opp": "MIN",
+   "game": "MIN@SAC",
+   "pos": "SF",
+   "stat": "REB",
+   "line": 10.5,
+   "needs": 11,
+   "blended": 0.0596,
+   "season_rate": 0.0667,
+   "season_n": 15,
+   "season_joints": 1,
+   "career_rate": 0.0526,
+   "career_n": 38,
+   "career_joints": 2,
+   "conditional": 0.5,
+   "pess_rate": 0.0155,
+   "calibration": "calibrated",
+   "tags": [
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [],
+   "matchup": {
+    "rank": 18,
+    "of": 30,
+    "factor": 0.983
    },
    "rank": 72,
    "range": "<15%",
@@ -2570,6 +2652,7 @@
    "career_joints": 8,
    "conditional": 1.0,
    "pess_rate": 0.019,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -2582,71 +2665,6 @@
     "factor": 0.937
    },
    "rank": 73,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Brandon Miller",
-   "team": "CHA",
-   "opp": "NY",
-   "game": "NY@CHA",
-   "pos": "SF",
-   "stat": "REB",
-   "line": 8.5,
-   "needs": 9,
-   "blended": 0.0504,
-   "season_rate": 0.0526,
-   "season_n": 19,
-   "season_joints": 1,
-   "career_rate": 0.0476,
-   "career_n": 84,
-   "career_joints": 4,
-   "conditional": 0.5714,
-   "pess_rate": 0.0127,
-   "tags": [
-    "PROFILE"
-   ],
-   "flags": [],
-   "whos_out": [],
-   "matchup": {
-    "rank": 5,
-    "of": 30,
-    "factor": 1.066
-   },
-   "rank": 74,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Scottie Barnes",
-   "team": "TOR",
-   "opp": "MIL",
-   "game": "TOR@MIL",
-   "pos": "PF",
-   "stat": "AST",
-   "line": 9.5,
-   "needs": 10,
-   "blended": 0.0504,
-   "season_rate": 0.0,
-   "season_n": 16,
-   "season_joints": 0,
-   "career_rate": 0.1042,
-   "career_n": 96,
-   "career_joints": 10,
-   "conditional": 0.8333,
-   "pess_rate": 0.012,
-   "tags": [
-    "ONE-LEG",
-    "PROFILE"
-   ],
-   "flags": [],
-   "whos_out": [],
-   "matchup": {
-    "rank": 19,
-    "of": 30,
-    "factor": 0.978
-   },
-   "rank": 75,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2668,6 +2686,7 @@
    "career_joints": 6,
    "conditional": 1.0,
    "pess_rate": 0.0136,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -2683,7 +2702,111 @@
     "of": 30,
     "factor": 0.954
    },
+   "rank": 74,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Brandon Miller",
+   "team": "CHA",
+   "opp": "NY",
+   "game": "NY@CHA",
+   "pos": "SF",
+   "stat": "REB",
+   "line": 8.5,
+   "needs": 9,
+   "blended": 0.0504,
+   "season_rate": 0.0526,
+   "season_n": 19,
+   "season_joints": 1,
+   "career_rate": 0.0476,
+   "career_n": 84,
+   "career_joints": 4,
+   "conditional": 0.5714,
+   "pess_rate": 0.0127,
+   "calibration": "calibrated",
+   "tags": [
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [],
+   "matchup": {
+    "rank": 5,
+    "of": 30,
+    "factor": 1.066
+   },
+   "rank": 75,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Saddiq Bey",
+   "team": "NO",
+   "opp": "BKN",
+   "game": "NO@BKN",
+   "pos": "SG",
+   "stat": "REB",
+   "line": 8.5,
+   "needs": 9,
+   "blended": 0.0577,
+   "season_rate": 0.0417,
+   "season_n": 24,
+   "season_joints": 1,
+   "career_rate": 0.0833,
+   "career_n": 96,
+   "career_joints": 8,
+   "conditional": 0.6667,
+   "pess_rate": 0.0171,
+   "calibration": "calibrated",
+   "tags": [
+    "PROFILE"
+   ],
+   "flags": [
+    "non-starter"
+   ],
+   "whos_out": [],
+   "matchup": {
+    "rank": 27,
+    "of": 30,
+    "factor": 0.921
+   },
    "rank": 76,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Donovan Mitchell",
+   "team": "CLE",
+   "opp": "MIA",
+   "game": "CLE@MIA",
+   "pos": "PG",
+   "stat": "REB",
+   "line": 8.5,
+   "needs": 9,
+   "blended": 0.0447,
+   "season_rate": 0.0455,
+   "season_n": 22,
+   "season_joints": 1,
+   "career_rate": 0.0435,
+   "career_n": 92,
+   "career_joints": 4,
+   "conditional": 0.6667,
+   "pess_rate": 0.011,
+   "calibration": "calibrated",
+   "tags": [
+    "ROLE BUMP",
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [
+    "out: Evan Mobley (top 3 REB on team)"
+   ],
+   "matchup": {
+    "rank": 13,
+    "of": 30,
+    "factor": 1.025
+   },
+   "rank": 77,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2705,6 +2828,7 @@
    "career_joints": 4,
    "conditional": 1.0,
    "pess_rate": 0.011,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -2718,43 +2842,6 @@
     "rank": 4,
     "of": 30,
     "factor": 1.082
-   },
-   "rank": 77,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Immanuel Quickley",
-   "team": "TOR",
-   "opp": "MIL",
-   "game": "TOR@MIL",
-   "pos": "PG",
-   "stat": "REB",
-   "line": 8.5,
-   "needs": 9,
-   "blended": 0.0443,
-   "season_rate": 0.0526,
-   "season_n": 19,
-   "season_joints": 1,
-   "career_rate": 0.0337,
-   "career_n": 89,
-   "career_joints": 3,
-   "conditional": 1.0,
-   "pess_rate": 0.0103,
-   "tags": [
-    "ROLE BUMP",
-    "ONE-LEG",
-    "PROFILE"
-   ],
-   "flags": [],
-   "whos_out": [
-    "out: Kawhi Leonard (top 3 REB on team)",
-    "opp C out (+~5pp on 10+ REB — flag, not settled)"
-   ],
-   "matchup": {
-    "rank": 14,
-    "of": 30,
-    "factor": 1.019
    },
    "rank": 78,
    "range": "<15%",
@@ -2778,6 +2865,7 @@
    "career_joints": 4,
    "conditional": 0.8,
    "pess_rate": 0.0109,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -2814,6 +2902,7 @@
    "career_joints": 2,
    "conditional": 1.0,
    "pess_rate": 0.0094,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -2852,6 +2941,7 @@
    "career_joints": 1,
    "conditional": 1.0,
    "pess_rate": 0.0102,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -2867,42 +2957,6 @@
     "factor": 1.032
    },
    "rank": 81,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Donovan Mitchell",
-   "team": "CLE",
-   "opp": "MIA",
-   "game": "CLE@MIA",
-   "pos": "PG",
-   "stat": "REB",
-   "line": 9.5,
-   "needs": 10,
-   "blended": 0.0402,
-   "season_rate": 0.0455,
-   "season_n": 22,
-   "season_joints": 1,
-   "career_rate": 0.0326,
-   "career_n": 92,
-   "career_joints": 3,
-   "conditional": 1.0,
-   "pess_rate": 0.0093,
-   "tags": [
-    "ROLE BUMP",
-    "ONE-LEG",
-    "PROFILE"
-   ],
-   "flags": [],
-   "whos_out": [
-    "out: Evan Mobley (top 3 REB on team)"
-   ],
-   "matchup": {
-    "rank": 13,
-    "of": 30,
-    "factor": 1.025
-   },
-   "rank": 82,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2924,6 +2978,7 @@
    "career_joints": 4,
    "conditional": 1.0,
    "pess_rate": 0.0096,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -2935,7 +2990,7 @@
     "of": 30,
     "factor": 0.921
    },
-   "rank": 83,
+   "rank": 82,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -2957,6 +3012,7 @@
    "career_joints": 2,
    "conditional": 0.6667,
    "pess_rate": 0.0093,
+   "calibration": "calibrated",
    "tags": [],
    "flags": [],
    "whos_out": [],
@@ -2965,39 +3021,7 @@
     "of": 30,
     "factor": 0.979
    },
-   "rank": 84,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Rui Hachimura",
-   "team": "LAC",
-   "opp": "HOU",
-   "game": "HOU@LAC",
-   "pos": "SF",
-   "stat": "REB",
-   "line": 9.5,
-   "needs": 10,
-   "blended": 0.0396,
-   "season_rate": 0.0526,
-   "season_n": 19,
-   "season_joints": 1,
-   "career_rate": 0.023,
-   "career_n": 87,
-   "career_joints": 2,
-   "conditional": 0.6667,
-   "pess_rate": 0.0086,
-   "tags": [
-    "PROFILE"
-   ],
-   "flags": [],
-   "whos_out": [],
-   "matchup": {
-    "rank": 19,
-    "of": 30,
-    "factor": 0.983
-   },
-   "rank": 85,
+   "rank": 83,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3019,6 +3043,7 @@
    "career_joints": 5,
    "conditional": 0.5556,
    "pess_rate": 0.0129,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "PROFILE"
@@ -3032,7 +3057,7 @@
     "of": 30,
     "factor": 0.902
    },
-   "rank": 86,
+   "rank": 84,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3054,6 +3079,7 @@
    "career_joints": 3,
    "conditional": 0.6,
    "pess_rate": 0.0088,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -3064,7 +3090,41 @@
     "of": 30,
     "factor": 1.018
    },
-   "rank": 87,
+   "rank": 85,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Keyonte George",
+   "team": "UTAH",
+   "opp": "LAL",
+   "game": "UTAH@LAL",
+   "pos": "PG",
+   "stat": "AST",
+   "line": 10.5,
+   "needs": 11,
+   "blended": 0.0366,
+   "season_rate": 0.0435,
+   "season_n": 23,
+   "season_joints": 1,
+   "career_rate": 0.026,
+   "career_n": 77,
+   "career_joints": 2,
+   "conditional": 1.0,
+   "pess_rate": 0.0081,
+   "calibration": "calibrated",
+   "tags": [
+    "ONE-LEG",
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [],
+   "matchup": {
+    "rank": 7,
+    "of": 30,
+    "factor": 1.054
+   },
+   "rank": 86,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3086,6 +3146,7 @@
    "career_joints": 1,
    "conditional": 1.0,
    "pess_rate": 0.0072,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -3097,110 +3158,7 @@
     "of": 30,
     "factor": 0.983
    },
-   "rank": 88,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Tyler Herro",
-   "team": "MIL",
-   "opp": "TOR",
-   "game": "TOR@MIL",
-   "pos": "SG",
-   "stat": "AST",
-   "line": 9.5,
-   "needs": 10,
-   "blended": 0.0344,
-   "season_rate": 0.0455,
-   "season_n": 22,
-   "season_joints": 1,
-   "career_rate": 0.0182,
-   "career_n": 55,
-   "career_joints": 1,
-   "conditional": 1.0,
-   "pess_rate": 0.0072,
-   "tags": [
-    "ONE-LEG",
-    "PROFILE"
-   ],
-   "flags": [],
-   "whos_out": [],
-   "matchup": {
-    "rank": 15,
-    "of": 30,
-    "factor": 1.007
-   },
-   "rank": 89,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Jaxson Hayes",
-   "team": "UTAH",
-   "opp": "LAL",
-   "game": "UTAH@LAL",
-   "pos": "C",
-   "stat": "REB",
-   "line": 11.5,
-   "needs": 12,
-   "blended": 0.0336,
-   "season_rate": 0.05,
-   "season_n": 20,
-   "season_joints": 1,
-   "career_rate": 0.0116,
-   "career_n": 86,
-   "career_joints": 1,
-   "conditional": 1.0,
-   "pess_rate": 0.0066,
-   "tags": [
-    "ROLE BUMP",
-    "ONE-LEG"
-   ],
-   "flags": [
-    "non-starter"
-   ],
-   "whos_out": [
-    "out: Lauri Markkanen (top 3 REB on team)"
-   ],
-   "matchup": {
-    "rank": 12,
-    "of": 30,
-    "factor": 1.032
-   },
-   "rank": 90,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Day'Ron Sharpe",
-   "team": "BKN",
-   "opp": "NO",
-   "game": "NO@BKN",
-   "pos": "C",
-   "stat": "AST",
-   "line": 8.5,
-   "needs": 9,
-   "blended": 0.0319,
-   "season_rate": 0.0455,
-   "season_n": 22,
-   "season_joints": 1,
-   "career_rate": 0.0119,
-   "career_n": 84,
-   "career_joints": 1,
-   "conditional": 1.0,
-   "pess_rate": 0.0063,
-   "tags": [
-    "ONE-LEG",
-    "PROFILE"
-   ],
-   "flags": [],
-   "whos_out": [],
-   "matchup": {
-    "rank": 11,
-    "of": 30,
-    "factor": 1.019
-   },
-   "rank": 91,
+   "rank": 87,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3222,6 +3180,7 @@
    "career_joints": 2,
    "conditional": 0.4,
    "pess_rate": 0.0088,
+   "calibration": "calibrated",
    "tags": [],
    "flags": [
     "non-starter"
@@ -3232,7 +3191,218 @@
     "of": 30,
     "factor": 0.977
    },
+   "rank": 88,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Rui Hachimura",
+   "team": "LAC",
+   "opp": "HOU",
+   "game": "HOU@LAC",
+   "pos": "SF",
+   "stat": "REB",
+   "line": 10.5,
+   "needs": 11,
+   "blended": 0.0345,
+   "season_rate": 0.0526,
+   "season_n": 19,
+   "season_joints": 1,
+   "career_rate": 0.0115,
+   "career_n": 87,
+   "career_joints": 1,
+   "conditional": 0.5,
+   "pess_rate": 0.0068,
+   "calibration": "calibrated",
+   "tags": [
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [],
+   "matchup": {
+    "rank": 19,
+    "of": 30,
+    "factor": 0.983
+   },
+   "rank": 89,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Tyler Herro",
+   "team": "MIL",
+   "opp": "TOR",
+   "game": "TOR@MIL",
+   "pos": "SG",
+   "stat": "AST",
+   "line": 9.5,
+   "needs": 10,
+   "blended": 0.0344,
+   "season_rate": 0.0455,
+   "season_n": 22,
+   "season_joints": 1,
+   "career_rate": 0.0182,
+   "career_n": 55,
+   "career_joints": 1,
+   "conditional": 1.0,
+   "pess_rate": 0.0072,
+   "calibration": "calibrated",
+   "tags": [
+    "ONE-LEG",
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [],
+   "matchup": {
+    "rank": 15,
+    "of": 30,
+    "factor": 1.007
+   },
+   "rank": 90,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "opp": "CHI",
+   "game": "CHI@ORL",
+   "pos": "SF",
+   "stat": "REB",
+   "line": 8.5,
+   "needs": 9,
+   "blended": 0.034,
+   "season_rate": 0.0526,
+   "season_n": 19,
+   "season_joints": 1,
+   "career_rate": 0.0104,
+   "career_n": 96,
+   "career_joints": 1,
+   "conditional": 0.25,
+   "pess_rate": 0.0067,
+   "calibration": "calibrated",
+   "tags": [
+    "ROLE BUMP",
+    "PROFILE"
+   ],
+   "flags": [
+    "non-starter"
+   ],
+   "whos_out": [
+    "out: Paolo Banchero (top 3 REB on team)"
+   ],
+   "matchup": {
+    "rank": 7,
+    "of": 30,
+    "factor": 1.051
+   },
+   "rank": 91,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Day'Ron Sharpe",
+   "team": "BKN",
+   "opp": "NO",
+   "game": "NO@BKN",
+   "pos": "C",
+   "stat": "AST",
+   "line": 8.5,
+   "needs": 9,
+   "blended": 0.0319,
+   "season_rate": 0.0455,
+   "season_n": 22,
+   "season_joints": 1,
+   "career_rate": 0.0119,
+   "career_n": 84,
+   "career_joints": 1,
+   "conditional": 1.0,
+   "pess_rate": 0.0063,
+   "calibration": "calibrated",
+   "tags": [
+    "ONE-LEG",
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [],
+   "matchup": {
+    "rank": 11,
+    "of": 30,
+    "factor": 1.019
+   },
    "rank": 92,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Jake LaRavia",
+   "team": "LAL",
+   "opp": "UTAH",
+   "game": "UTAH@LAL",
+   "pos": "SF",
+   "stat": "REB",
+   "line": 9.5,
+   "needs": 10,
+   "blended": 0.0348,
+   "season_rate": 0.0455,
+   "season_n": 22,
+   "season_joints": 1,
+   "career_rate": 0.0192,
+   "career_n": 104,
+   "career_joints": 2,
+   "conditional": 0.6667,
+   "pess_rate": 0.0073,
+   "calibration": "calibrated",
+   "tags": [
+    "ROLE BUMP",
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [
+    "out: Luka Doncic (top 3 REB on team)"
+   ],
+   "matchup": {
+    "rank": 25,
+    "of": 30,
+    "factor": 0.94
+   },
+   "rank": 93,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Kelly Oubre Jr.",
+   "team": "IND",
+   "opp": "WSH",
+   "game": "IND@WSH",
+   "pos": "SG",
+   "stat": "REB",
+   "line": 8.5,
+   "needs": 9,
+   "blended": 0.0293,
+   "season_rate": 0.0,
+   "season_n": 21,
+   "season_joints": 0,
+   "career_rate": 0.0704,
+   "career_n": 71,
+   "career_joints": 5,
+   "conditional": 0.8333,
+   "pess_rate": 0.0054,
+   "calibration": "calibrated",
+   "tags": [
+    "ONE-LEG",
+    "PROFILE"
+   ],
+   "flags": [
+    "non-starter"
+   ],
+   "whos_out": [],
+   "matchup": {
+    "rank": 20,
+    "of": 30,
+    "factor": 0.984
+   },
+   "rank": 94,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3254,6 +3424,7 @@
    "career_joints": 4,
    "conditional": 1.0,
    "pess_rate": 0.0045,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -3268,7 +3439,77 @@
     "of": 30,
     "factor": 0.975
    },
-   "rank": 93,
+   "rank": 95,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Tyrese Maxey",
+   "team": "PHI",
+   "opp": "DET",
+   "game": "DET@PHI",
+   "pos": "PG",
+   "stat": "REB",
+   "line": 8.5,
+   "needs": 9,
+   "blended": 0.0306,
+   "season_rate": 0.0435,
+   "season_n": 23,
+   "season_joints": 1,
+   "career_rate": 0.0108,
+   "career_n": 93,
+   "career_joints": 1,
+   "conditional": 0.25,
+   "pess_rate": 0.006,
+   "calibration": "calibrated",
+   "tags": [
+    "ROLE BUMP",
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [
+    "out: Jaylen Brown (top 3 REB on team)",
+    "opp C out (+~5pp on 10+ REB — flag, not settled)"
+   ],
+   "matchup": {
+    "rank": 27,
+    "of": 30,
+    "factor": 0.893
+   },
+   "rank": 96,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Scottie Barnes",
+   "team": "TOR",
+   "opp": "MIL",
+   "game": "TOR@MIL",
+   "pos": "PF",
+   "stat": "AST",
+   "line": 10.5,
+   "needs": 11,
+   "blended": 0.0252,
+   "season_rate": 0.0,
+   "season_n": 16,
+   "season_joints": 0,
+   "career_rate": 0.0521,
+   "career_n": 96,
+   "career_joints": 5,
+   "conditional": 0.7143,
+   "pess_rate": 0.0037,
+   "calibration": "calibrated",
+   "tags": [
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [],
+   "matchup": {
+    "rank": 19,
+    "of": 30,
+    "factor": 0.978
+   },
+   "rank": 97,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3290,6 +3531,7 @@
    "career_joints": 4,
    "conditional": 1.0,
    "pess_rate": 0.0035,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -3301,7 +3543,7 @@
     "of": 30,
     "factor": 1.039
    },
-   "rank": 94,
+   "rank": 98,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3323,6 +3565,7 @@
    "career_joints": 6,
    "conditional": 1.0,
    "pess_rate": 0.0039,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -3334,7 +3577,7 @@
     "of": 30,
     "factor": 1.044
    },
-   "rank": 95,
+   "rank": 99,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3356,6 +3599,7 @@
    "career_joints": 1,
    "conditional": 0.5,
    "pess_rate": 0.0035,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -3366,7 +3610,7 @@
     "of": 30,
     "factor": 0.928
    },
-   "rank": 96,
+   "rank": 100,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3388,6 +3632,7 @@
    "career_joints": 5,
    "conditional": 0.8333,
    "pess_rate": 0.0037,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -3402,7 +3647,7 @@
     "of": 30,
     "factor": 0.977
    },
-   "rank": 97,
+   "rank": 101,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3424,6 +3669,7 @@
    "career_joints": 2,
    "conditional": 0.5,
    "pess_rate": 0.0024,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -3434,7 +3680,7 @@
     "of": 30,
     "factor": 1.023
    },
-   "rank": 98,
+   "rank": 102,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3456,6 +3702,7 @@
    "career_joints": 5,
    "conditional": 1.0,
    "pess_rate": 0.003,
+   "calibration": "calibrated",
    "tags": [
     "ONE-LEG",
     "PROFILE"
@@ -3467,7 +3714,77 @@
     "of": 30,
     "factor": 1.017
    },
-   "rank": 99,
+   "rank": 103,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Dominick Barlow",
+   "team": "PHI",
+   "opp": "DET",
+   "game": "DET@PHI",
+   "pos": "PF",
+   "stat": "REB",
+   "line": 9.5,
+   "needs": 10,
+   "blended": 0.0186,
+   "season_rate": 0.0,
+   "season_n": 6,
+   "season_joints": 0,
+   "career_rate": 0.026,
+   "career_n": 77,
+   "career_joints": 2,
+   "conditional": 0.5,
+   "pess_rate": 0.0016,
+   "calibration": "calibrated",
+   "tags": [
+    "ROLE BUMP"
+   ],
+   "flags": [],
+   "whos_out": [
+    "out: Jaylen Brown (top 3 REB on team)",
+    "opp C out (+~5pp on 10+ REB — flag, not settled)"
+   ],
+   "matchup": {
+    "rank": 5,
+    "of": 30,
+    "factor": 1.053
+   },
+   "rank": 104,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Brandon Ingram",
+   "team": "LAC",
+   "opp": "HOU",
+   "game": "HOU@LAC",
+   "pos": "SF",
+   "stat": "REB",
+   "line": 9.5,
+   "needs": 10,
+   "blended": 0.0172,
+   "season_rate": 0.0,
+   "season_n": 6,
+   "season_joints": 0,
+   "career_rate": 0.0241,
+   "career_n": 83,
+   "career_joints": 2,
+   "conditional": 1.0,
+   "pess_rate": 0.0014,
+   "calibration": "calibrated",
+   "tags": [
+    "ONE-LEG",
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [],
+   "matchup": {
+    "rank": 19,
+    "of": 30,
+    "factor": 0.983
+   },
+   "rank": 105,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3489,6 +3806,7 @@
    "career_joints": 4,
    "conditional": 1.0,
    "pess_rate": 0.0021,
+   "calibration": "calibrated",
    "tags": [
     "NEW ROLE",
     "ONE-LEG",
@@ -3503,7 +3821,7 @@
     "of": 30,
     "factor": 0.973
    },
-   "rank": 100,
+   "rank": 106,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3525,6 +3843,7 @@
    "career_joints": 3,
    "conditional": 1.0,
    "pess_rate": 0.0021,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -3539,40 +3858,7 @@
     "of": 30,
     "factor": 1.033
    },
-   "rank": 101,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Devin Booker",
-   "team": "PHX",
-   "opp": "OKC",
-   "game": "OKC@PHX",
-   "pos": "PG",
-   "stat": "AST",
-   "line": 9.5,
-   "needs": 10,
-   "blended": 0.0236,
-   "season_rate": 0.0,
-   "season_n": 22,
-   "season_joints": 0,
-   "career_rate": 0.0581,
-   "career_n": 86,
-   "career_joints": 5,
-   "conditional": 1.0,
-   "pess_rate": 0.0038,
-   "tags": [
-    "ONE-LEG",
-    "PROFILE"
-   ],
-   "flags": [],
-   "whos_out": [],
-   "matchup": {
-    "rank": 27,
-    "of": 30,
-    "factor": 0.928
-   },
-   "rank": 102,
+   "rank": 107,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3594,6 +3880,7 @@
    "career_joints": 3,
    "conditional": 0.6,
    "pess_rate": 0.0018,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "NEW ROLE",
@@ -3610,41 +3897,41 @@
     "of": 30,
     "factor": 1.046
    },
-   "rank": 103,
+   "rank": 108,
    "range": "<15%",
    "range_verdict": "within 3"
   },
   {
-   "player": "Gui Santos",
-   "team": "GS",
-   "opp": "DEN",
-   "game": "DEN@GS",
-   "pos": "SF",
-   "stat": "REB",
-   "line": 8.5,
-   "needs": 9,
-   "blended": 0.0152,
+   "player": "Devin Booker",
+   "team": "PHX",
+   "opp": "OKC",
+   "game": "OKC@PHX",
+   "pos": "PG",
+   "stat": "AST",
+   "line": 9.5,
+   "needs": 10,
+   "blended": 0.0236,
    "season_rate": 0.0,
-   "season_n": 19,
+   "season_n": 22,
    "season_joints": 0,
-   "career_rate": 0.0345,
-   "career_n": 87,
-   "career_joints": 3,
-   "conditional": 0.6,
-   "pess_rate": 0.0016,
+   "career_rate": 0.0581,
+   "career_n": 86,
+   "career_joints": 5,
+   "conditional": 1.0,
+   "pess_rate": 0.0038,
+   "calibration": "calibrated",
    "tags": [
+    "ONE-LEG",
     "PROFILE"
    ],
-   "flags": [
-    "non-starter"
-   ],
+   "flags": [],
    "whos_out": [],
    "matchup": {
     "rank": 27,
     "of": 30,
-    "factor": 0.926
+    "factor": 0.928
    },
-   "rank": 104,
+   "rank": 109,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3666,6 +3953,7 @@
    "career_joints": 2,
    "conditional": 0.6667,
    "pess_rate": 0.0013,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "PROFILE"
@@ -3679,7 +3967,7 @@
     "of": 30,
     "factor": 0.979
    },
-   "rank": 105,
+   "rank": 110,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3701,6 +3989,7 @@
    "career_joints": 3,
    "conditional": 1.0,
    "pess_rate": 0.0014,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -3715,7 +4004,42 @@
     "of": 30,
     "factor": 1.025
    },
-   "rank": 106,
+   "rank": 111,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Gui Santos",
+   "team": "GS",
+   "opp": "DEN",
+   "game": "DEN@GS",
+   "pos": "SF",
+   "stat": "REB",
+   "line": 8.5,
+   "needs": 9,
+   "blended": 0.0152,
+   "season_rate": 0.0,
+   "season_n": 19,
+   "season_joints": 0,
+   "career_rate": 0.0345,
+   "career_n": 87,
+   "career_joints": 3,
+   "conditional": 0.6,
+   "pess_rate": 0.0016,
+   "calibration": "calibrated",
+   "tags": [
+    "PROFILE"
+   ],
+   "flags": [
+    "non-starter"
+   ],
+   "whos_out": [],
+   "matchup": {
+    "rank": 27,
+    "of": 30,
+    "factor": 0.926
+   },
+   "rank": 112,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3737,6 +4061,7 @@
    "career_joints": 2,
    "conditional": 0.3333,
    "pess_rate": 0.0011,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "PROFILE"
@@ -3750,7 +4075,7 @@
     "of": 30,
     "factor": 1.003
    },
-   "rank": 107,
+   "rank": 113,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3772,6 +4097,7 @@
    "career_joints": 2,
    "conditional": 0.4,
    "pess_rate": 0.001,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP"
    ],
@@ -3787,7 +4113,7 @@
     "of": 30,
     "factor": 1.062
    },
-   "rank": 108,
+   "rank": 114,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3809,6 +4135,7 @@
    "career_joints": 3,
    "conditional": 0.75,
    "pess_rate": 0.001,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -3819,42 +4146,7 @@
     "of": 30,
     "factor": 1.006
    },
-   "rank": 109,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Dominick Barlow",
-   "team": "PHI",
-   "opp": "DET",
-   "game": "DET@PHI",
-   "pos": "PF",
-   "stat": "REB",
-   "line": 10.5,
-   "needs": 11,
-   "blended": 0.0093,
-   "season_rate": 0.0,
-   "season_n": 6,
-   "season_joints": 0,
-   "career_rate": 0.013,
-   "career_n": 77,
-   "career_joints": 1,
-   "conditional": 0.5,
-   "pess_rate": 0.0004,
-   "tags": [
-    "ROLE BUMP"
-   ],
-   "flags": [],
-   "whos_out": [
-    "out: Jaylen Brown (top 3 REB on team)",
-    "opp C out (+~5pp on 10+ REB — flag, not settled)"
-   ],
-   "matchup": {
-    "rank": 5,
-    "of": 30,
-    "factor": 1.053
-   },
-   "rank": 110,
+   "rank": 115,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3876,6 +4168,7 @@
    "career_joints": 2,
    "conditional": 0.5,
    "pess_rate": 0.0007,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "PROFILE"
@@ -3889,40 +4182,7 @@
     "of": 30,
     "factor": 1.005
    },
-   "rank": 111,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Brandon Ingram",
-   "team": "LAC",
-   "opp": "HOU",
-   "game": "HOU@LAC",
-   "pos": "SF",
-   "stat": "REB",
-   "line": 10.5,
-   "needs": 11,
-   "blended": 0.0086,
-   "season_rate": 0.0,
-   "season_n": 6,
-   "season_joints": 0,
-   "career_rate": 0.012,
-   "career_n": 83,
-   "career_joints": 1,
-   "conditional": 1.0,
-   "pess_rate": 0.0004,
-   "tags": [
-    "ONE-LEG",
-    "PROFILE"
-   ],
-   "flags": [],
-   "whos_out": [],
-   "matchup": {
-    "rank": 19,
-    "of": 30,
-    "factor": 0.983
-   },
-   "rank": 112,
+   "rank": 116,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3944,6 +4204,7 @@
    "career_joints": 2,
    "conditional": 0.4,
    "pess_rate": 0.0006,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "NEW ROLE",
@@ -3960,7 +4221,7 @@
     "of": 30,
     "factor": 0.914
    },
-   "rank": 113,
+   "rank": 117,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -3982,6 +4243,7 @@
    "career_joints": 2,
    "conditional": 0.5,
    "pess_rate": 0.0006,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -3992,7 +4254,7 @@
     "of": 30,
     "factor": 0.929
    },
-   "rank": 114,
+   "rank": 118,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4014,6 +4276,7 @@
    "career_joints": 1,
    "conditional": 1.0,
    "pess_rate": 0.0004,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -4028,43 +4291,7 @@
     "of": 30,
     "factor": 0.939
    },
-   "rank": 115,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Matas Buzelis",
-   "team": "CHI",
-   "opp": "ORL",
-   "game": "CHI@ORL",
-   "pos": "SF",
-   "stat": "REB",
-   "line": 9.5,
-   "needs": 10,
-   "blended": 0.0164,
-   "season_rate": 0.0,
-   "season_n": 22,
-   "season_joints": 0,
-   "career_rate": 0.0404,
-   "career_n": 99,
-   "career_joints": 4,
-   "conditional": 0.8,
-   "pess_rate": 0.002,
-   "tags": [
-    "ROLE BUMP",
-    "ONE-LEG",
-    "PROFILE"
-   ],
-   "flags": [],
-   "whos_out": [
-    "out: Caleb Wilson (top 3 REB on team)"
-   ],
-   "matchup": {
-    "rank": 28,
-    "of": 30,
-    "factor": 0.919
-   },
-   "rank": 116,
+   "rank": 119,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4086,6 +4313,7 @@
    "career_joints": 1,
    "conditional": 0.5,
    "pess_rate": 0.0003,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "PROFILE"
@@ -4101,7 +4329,7 @@
     "of": 30,
     "factor": 1.09
    },
-   "rank": 117,
+   "rank": 120,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4123,6 +4351,7 @@
    "career_joints": 1,
    "conditional": 0.5,
    "pess_rate": 0.0002,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -4133,40 +4362,40 @@
     "of": 30,
     "factor": 1.043
    },
-   "rank": 118,
+   "rank": 121,
    "range": "<15%",
    "range_verdict": "within 3"
   },
   {
-   "player": "Derrick Jones Jr.",
-   "team": "LAC",
-   "opp": "HOU",
-   "game": "HOU@LAC",
+   "player": "Draymond Green",
+   "team": "GS",
+   "opp": "DEN",
+   "game": "DEN@GS",
    "pos": "SF",
    "stat": "REB",
-   "line": 8.5,
-   "needs": 9,
-   "blended": 0.0059,
+   "line": 9.5,
+   "needs": 10,
+   "blended": 0.0051,
    "season_rate": 0.0,
-   "season_n": 21,
+   "season_n": 19,
    "season_joints": 0,
-   "career_rate": 0.0141,
-   "career_n": 71,
+   "career_rate": 0.0115,
+   "career_n": 87,
    "career_joints": 1,
-   "conditional": 1.0,
-   "pess_rate": 0.0003,
+   "conditional": 0.25,
+   "pess_rate": 0.0002,
+   "calibration": "calibrated",
    "tags": [
-    "ONE-LEG",
     "PROFILE"
    ],
    "flags": [],
    "whos_out": [],
    "matchup": {
-    "rank": 19,
+    "rank": 27,
     "of": 30,
-    "factor": 0.983
+    "factor": 0.926
    },
-   "rank": 119,
+   "rank": 122,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4188,6 +4417,7 @@
    "career_joints": 1,
    "conditional": 0.1111,
    "pess_rate": 0.0002,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -4198,7 +4428,80 @@
     "of": 30,
     "factor": 1.016
    },
-   "rank": 120,
+   "rank": 123,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Kenrich Williams",
+   "team": "OKC",
+   "opp": "PHX",
+   "game": "OKC@PHX",
+   "pos": "SG",
+   "stat": "REB",
+   "line": 8.5,
+   "needs": 9,
+   "blended": 0.005,
+   "season_rate": 0.0,
+   "season_n": 23,
+   "season_joints": 0,
+   "career_rate": 0.0127,
+   "career_n": 79,
+   "career_joints": 1,
+   "conditional": 0.25,
+   "pess_rate": 0.0002,
+   "calibration": "calibrated",
+   "tags": [
+    "ROLE BUMP",
+    "PROFILE"
+   ],
+   "flags": [
+    "non-starter"
+   ],
+   "whos_out": [
+    "out: Chet Holmgren (top 3 REB on team)"
+   ],
+   "matchup": {
+    "rank": 5,
+    "of": 30,
+    "factor": 1.056
+   },
+   "rank": 124,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Noah Clowney",
+   "team": "BKN",
+   "opp": "NO",
+   "game": "NO@BKN",
+   "pos": "SF",
+   "stat": "REB",
+   "line": 8.5,
+   "needs": 9,
+   "blended": 0.0046,
+   "season_rate": 0.0,
+   "season_n": 22,
+   "season_joints": 0,
+   "career_rate": 0.0114,
+   "career_n": 88,
+   "career_joints": 1,
+   "conditional": 0.25,
+   "pess_rate": 0.0002,
+   "calibration": "calibrated",
+   "tags": [
+    "PROFILE"
+   ],
+   "flags": [
+    "non-starter"
+   ],
+   "whos_out": [],
+   "matchup": {
+    "rank": 1,
+    "of": 30,
+    "factor": 1.127
+   },
+   "rank": 125,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4220,6 +4523,7 @@
    "career_joints": 1,
    "conditional": 0.5,
    "pess_rate": 0.0002,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -4230,7 +4534,7 @@
     "of": 30,
     "factor": 0.977
    },
-   "rank": 121,
+   "rank": 126,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4252,6 +4556,7 @@
    "career_joints": 1,
    "conditional": 1.0,
    "pess_rate": 0.0001,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "ONE-LEG",
@@ -4266,7 +4571,7 @@
     "of": 30,
     "factor": 1.09
    },
-   "rank": 122,
+   "rank": 127,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4288,6 +4593,7 @@
    "career_joints": 1,
    "conditional": 0.25,
    "pess_rate": 0.0002,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "PROFILE"
@@ -4301,7 +4607,43 @@
     "of": 30,
     "factor": 1.171
    },
-   "rank": 123,
+   "rank": 128,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Matas Buzelis",
+   "team": "CHI",
+   "opp": "ORL",
+   "game": "CHI@ORL",
+   "pos": "SF",
+   "stat": "REB",
+   "line": 10.5,
+   "needs": 11,
+   "blended": 0.0123,
+   "season_rate": 0.0,
+   "season_n": 22,
+   "season_joints": 0,
+   "career_rate": 0.0303,
+   "career_n": 99,
+   "career_joints": 3,
+   "conditional": 0.75,
+   "pess_rate": 0.0012,
+   "calibration": "calibrated",
+   "tags": [
+    "ROLE BUMP",
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [
+    "out: Caleb Wilson (top 3 REB on team)"
+   ],
+   "matchup": {
+    "rank": 28,
+    "of": 30,
+    "factor": 0.919
+   },
+   "rank": 129,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4312,8 +4654,8 @@
    "game": "IND@WSH",
    "pos": "SF",
    "stat": "AST",
-   "line": 8.5,
-   "needs": 9,
+   "line": 9.5,
+   "needs": 10,
    "blended": 0.0,
    "season_rate": 0.0,
    "season_n": 23,
@@ -4323,6 +4665,7 @@
    "career_joints": 0,
    "conditional": 0.0,
    "pess_rate": 0.0,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -4333,7 +4676,114 @@
     "of": 30,
     "factor": 1.101
    },
-   "rank": 124,
+   "rank": 130,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Tyrese Haliburton",
+   "team": "IND",
+   "opp": "WSH",
+   "game": "IND@WSH",
+   "pos": "PG",
+   "stat": "REB",
+   "line": 8.5,
+   "needs": 9,
+   "blended": 0.0,
+   "season_rate": 0.0,
+   "season_n": 6,
+   "season_joints": 0,
+   "career_rate": 0.0,
+   "career_n": 6,
+   "career_joints": 0,
+   "conditional": null,
+   "pess_rate": 0.0,
+   "calibration": "calibrated",
+   "tags": [
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [],
+   "matchup": {
+    "rank": 5,
+    "of": 30,
+    "factor": 1.089
+   },
+   "rank": 131,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Bilal Coulibaly",
+   "team": "WSH",
+   "opp": "IND",
+   "game": "IND@WSH",
+   "pos": "SG",
+   "stat": "REB",
+   "line": 8.5,
+   "needs": 9,
+   "blended": 0.0,
+   "season_rate": 0.0,
+   "season_n": 22,
+   "season_joints": 0,
+   "career_rate": 0.0,
+   "career_n": 78,
+   "career_joints": 0,
+   "conditional": 0.0,
+   "pess_rate": 0.0,
+   "calibration": "calibrated",
+   "tags": [
+    "ROLE BUMP",
+    "PROFILE"
+   ],
+   "flags": [
+    "non-starter"
+   ],
+   "whos_out": [
+    "out: Justin Champagnie (top 3 REB on team)"
+   ],
+   "matchup": {
+    "rank": 13,
+    "of": 30,
+    "factor": 1.013
+   },
+   "rank": 132,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "opp": "PHI",
+   "game": "DET@PHI",
+   "pos": "PG",
+   "stat": "REB",
+   "line": 8.5,
+   "needs": 9,
+   "blended": 0.0,
+   "season_rate": 0.0,
+   "season_n": 22,
+   "season_joints": 0,
+   "career_rate": 0.0,
+   "career_n": 94,
+   "career_joints": 0,
+   "conditional": null,
+   "pess_rate": 0.0,
+   "calibration": "calibrated",
+   "tags": [
+    "ROLE BUMP",
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [
+    "out: Jalen Duren, Paul Reed (top 3 REB on team)"
+   ],
+   "matchup": {
+    "rank": 1,
+    "of": 30,
+    "factor": 1.139
+   },
+   "rank": 133,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4355,6 +4805,7 @@
    "career_joints": 0,
    "conditional": 0.0,
    "pess_rate": 0.0,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -4365,7 +4816,40 @@
     "of": 30,
     "factor": 0.984
    },
-   "rank": 125,
+   "rank": 134,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Kyrie Irving",
+   "team": "DAL",
+   "opp": "POR",
+   "game": "POR@DAL",
+   "pos": "PG",
+   "stat": "REB",
+   "line": 8.5,
+   "needs": 9,
+   "blended": 0.0,
+   "season_rate": 0.0,
+   "season_n": 18,
+   "season_joints": 0,
+   "career_rate": 0.0,
+   "career_n": 18,
+   "career_joints": 0,
+   "conditional": null,
+   "pess_rate": 0.0,
+   "calibration": "calibrated",
+   "tags": [
+    "PROFILE"
+   ],
+   "flags": [],
+   "whos_out": [],
+   "matchup": {
+    "rank": 3,
+    "of": 30,
+    "factor": 1.095
+   },
+   "rank": 135,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4387,6 +4871,7 @@
    "career_joints": 0,
    "conditional": null,
    "pess_rate": 0.0,
+   "calibration": "calibrated",
    "tags": [
     "NEW ROLE",
     "PROFILE"
@@ -4398,107 +4883,41 @@
     "of": 30,
     "factor": 0.921
    },
-   "rank": 126,
+   "rank": 136,
    "range": "<15%",
    "range_verdict": "within 3"
   },
   {
-   "player": "Kyrie Irving",
+   "player": "Zaccharie Risacher",
    "team": "DAL",
    "opp": "POR",
    "game": "POR@DAL",
-   "pos": "PG",
-   "stat": "REB",
-   "line": 8.5,
-   "needs": 9,
-   "blended": 0.0,
-   "season_rate": 0.0,
-   "season_n": 18,
-   "season_joints": 0,
-   "career_rate": 0.0,
-   "career_n": 18,
-   "career_joints": 0,
-   "conditional": null,
-   "pess_rate": 0.0,
-   "tags": [
-    "PROFILE"
-   ],
-   "flags": [],
-   "whos_out": [],
-   "matchup": {
-    "rank": 3,
-    "of": 30,
-    "factor": 1.095
-   },
-   "rank": 127,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Draymond Green",
-   "team": "GS",
-   "opp": "DEN",
-   "game": "DEN@GS",
    "pos": "SF",
    "stat": "REB",
    "line": 9.5,
    "needs": 10,
-   "blended": 0.0051,
-   "season_rate": 0.0,
-   "season_n": 19,
-   "season_joints": 0,
-   "career_rate": 0.0115,
-   "career_n": 87,
-   "career_joints": 1,
-   "conditional": 0.25,
-   "pess_rate": 0.0002,
-   "tags": [
-    "PROFILE"
-   ],
-   "flags": [],
-   "whos_out": [],
-   "matchup": {
-    "rank": 27,
-    "of": 30,
-    "factor": 0.926
-   },
-   "rank": 128,
-   "range": "<15%",
-   "range_verdict": "within 3"
-  },
-  {
-   "player": "Ja'Kobe Walter",
-   "team": "TOR",
-   "opp": "MIL",
-   "game": "TOR@MIL",
-   "pos": "SG",
-   "stat": "REB",
-   "line": 8.5,
-   "needs": 9,
    "blended": 0.0,
    "season_rate": 0.0,
    "season_n": 22,
    "season_joints": 0,
    "career_rate": 0.0,
-   "career_n": 94,
+   "career_n": 89,
    "career_joints": 0,
    "conditional": null,
    "pess_rate": 0.0,
+   "calibration": "calibrated",
    "tags": [
-    "ROLE BUMP",
+    "NEW ROLE",
     "PROFILE"
    ],
    "flags": [],
-   "whos_out": [
-    "out: Kawhi Leonard (top 3 REB on team)",
-    "opp C out (+~5pp on 10+ REB — flag, not settled)"
-   ],
+   "whos_out": [],
    "matchup": {
-    "rank": 7,
+    "rank": 20,
     "of": 30,
-    "factor": 1.038
+    "factor": 0.977
    },
-   "rank": 129,
+   "rank": 137,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4509,8 +4928,8 @@
    "game": "OKC@PHX",
    "pos": "PG",
    "stat": "REB",
-   "line": 8.5,
-   "needs": 9,
+   "line": 9.5,
+   "needs": 10,
    "blended": 0.0,
    "season_rate": 0.0,
    "season_n": 9,
@@ -4520,6 +4939,7 @@
    "career_joints": 0,
    "conditional": null,
    "pess_rate": 0.0,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -4530,7 +4950,7 @@
     "of": 30,
     "factor": 1.095
    },
-   "rank": 130,
+   "rank": 138,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4552,6 +4972,7 @@
    "career_joints": 0,
    "conditional": 0.0,
    "pess_rate": 0.0,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "PROFILE"
@@ -4565,7 +4986,41 @@
     "of": 30,
     "factor": 1.056
    },
-   "rank": 131,
+   "rank": 139,
+   "range": "<15%",
+   "range_verdict": "within 3"
+  },
+  {
+   "player": "Trey Lyles",
+   "team": "MIN",
+   "opp": "SAC",
+   "game": "MIN@SAC",
+   "pos": "PF",
+   "stat": "REB",
+   "line": 10.5,
+   "needs": 11,
+   "blended": 0.0,
+   "season_rate": 0.0,
+   "season_n": 24,
+   "season_joints": 0,
+   "career_rate": 0.0,
+   "career_n": 24,
+   "career_joints": 0,
+   "conditional": 0.0,
+   "pess_rate": 0.0,
+   "calibration": "calibrated",
+   "tags": [],
+   "flags": [
+    "non-starter",
+    "unstable (up: last 5 24.8 min vs season 20.2)"
+   ],
+   "whos_out": [],
+   "matchup": {
+    "rank": 19,
+    "of": 30,
+    "factor": 0.979
+   },
+   "rank": 140,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4576,8 +5031,8 @@
    "game": "MIN@SAC",
    "pos": "PG",
    "stat": "AST",
-   "line": 9.5,
-   "needs": 10,
+   "line": 8.5,
+   "needs": 9,
    "blended": 0.0,
    "season_rate": 0.0,
    "season_n": 24,
@@ -4587,6 +5042,7 @@
    "career_joints": 0,
    "conditional": null,
    "pess_rate": 0.0,
+   "calibration": "calibrated",
    "tags": [
     "ROLE BUMP",
     "NEW ROLE",
@@ -4604,7 +5060,7 @@
     "of": 30,
     "factor": 1.012
    },
-   "rank": 132,
+   "rank": 141,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4626,6 +5082,7 @@
    "career_joints": 0,
    "conditional": null,
    "pess_rate": 0.0,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -4636,7 +5093,7 @@
     "of": 30,
     "factor": 0.976
    },
-   "rank": 133,
+   "rank": 142,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4658,6 +5115,7 @@
    "career_joints": 0,
    "conditional": 0.0,
    "pess_rate": 0.0,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -4668,7 +5126,7 @@
     "of": 30,
     "factor": 0.954
    },
-   "rank": 134,
+   "rank": 143,
    "range": "<15%",
    "range_verdict": "within 3"
   },
@@ -4690,6 +5148,7 @@
    "career_joints": 0,
    "conditional": null,
    "pess_rate": 0.0,
+   "calibration": "calibrated",
    "tags": [
     "PROFILE"
    ],
@@ -4700,7 +5159,7 @@
     "of": 30,
     "factor": 0.865
    },
-   "rank": 135,
+   "rank": 144,
    "range": "<15%",
    "range_verdict": "within 3"
   }
@@ -4720,15 +5179,15 @@
   }
  ],
  "slip_rule": {
-  "top_half_rank": 68,
+  "top_half_rank": 72,
   "floor": 0.25,
   "pool": 6,
-  "qualifying_pairs": 10
+  "qualifying_pairs": 11
  },
  "slips_2": [
   {
    "pairs": [
-    "Trae Young DD+AST 8.5",
+    "Trae Young DD+AST 9.5",
     "Josh Giddey DD+AST 8.5"
    ],
    "ranks": [
@@ -4739,13 +5198,14 @@
    "fair": 7.2,
    "pess_fair": 18.0,
    "tags": [],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
   },
   {
    "pairs": [
-    "Trae Young DD+AST 8.5",
+    "Trae Young DD+AST 9.5",
     "Davion Mitchell DD+AST 9.5"
    ],
    "ranks": [
@@ -4756,14 +5216,15 @@
    "fair": 7.5,
    "pess_fair": 18.7,
    "tags": [],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
   },
   {
    "pairs": [
-    "Trae Young DD+AST 8.5",
-    "Jusuf Nurkić DD+REB 8.5"
+    "Trae Young DD+AST 9.5",
+    "Jusuf Nurkić DD+REB 9.5"
    ],
    "ranks": [
     1,
@@ -4775,13 +5236,14 @@
    "tags": [
     "CENTER REB"
    ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
   },
   {
    "pairs": [
-    "Trae Young DD+AST 8.5",
+    "Trae Young DD+AST 9.5",
     "Moussa Diabaté DD+REB 10.5"
    ],
    "ranks": [
@@ -4791,7 +5253,10 @@
    "combined_rate": 0.118147,
    "fair": 8.5,
    "pess_fair": 22.9,
-   "tags": [],
+   "tags": [
+    "CENTER REB"
+   ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
@@ -4809,6 +5274,7 @@
    "fair": 8.5,
    "pess_fair": 22.6,
    "tags": [],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
@@ -4817,7 +5283,7 @@
  "slips_3": [
   {
    "pairs": [
-    "Trae Young DD+AST 8.5",
+    "Trae Young DD+AST 9.5",
     "Josh Giddey DD+AST 8.5",
     "Davion Mitchell DD+AST 9.5"
    ],
@@ -4830,15 +5296,16 @@
    "fair": 21.3,
    "pess_fair": 87.2,
    "tags": [],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
   },
   {
    "pairs": [
-    "Trae Young DD+AST 8.5",
+    "Trae Young DD+AST 9.5",
     "Josh Giddey DD+AST 8.5",
-    "Jusuf Nurkić DD+REB 8.5"
+    "Jusuf Nurkić DD+REB 9.5"
    ],
    "ranks": [
     1,
@@ -4851,15 +5318,16 @@
    "tags": [
     "CENTER REB"
    ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
   },
   {
    "pairs": [
-    "Trae Young DD+AST 8.5",
+    "Trae Young DD+AST 9.5",
     "Davion Mitchell DD+AST 9.5",
-    "Jusuf Nurkić DD+REB 8.5"
+    "Jusuf Nurkić DD+REB 9.5"
    ],
    "ranks": [
     1,
@@ -4872,13 +5340,14 @@
    "tags": [
     "CENTER REB"
    ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
   },
   {
    "pairs": [
-    "Trae Young DD+AST 8.5",
+    "Trae Young DD+AST 9.5",
     "Josh Giddey DD+AST 8.5",
     "Moussa Diabaté DD+REB 10.5"
    ],
@@ -4890,14 +5359,17 @@
    "combined_rate": 0.041466,
    "fair": 24.1,
    "pess_fair": 106.4,
-   "tags": [],
+   "tags": [
+    "CENTER REB"
+   ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
   },
   {
    "pairs": [
-    "Trae Young DD+AST 8.5",
+    "Trae Young DD+AST 9.5",
     "Davion Mitchell DD+AST 9.5",
     "Moussa Diabaté DD+REB 10.5"
    ],
@@ -4909,7 +5381,10 @@
    "combined_rate": 0.039741,
    "fair": 25.2,
    "pess_fair": 111.0,
-   "tags": [],
+   "tags": [
+    "CENTER REB"
+   ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
@@ -4929,14 +5404,15 @@
    "fair": 25.4,
    "pess_fair": 131.4,
    "tags": [],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
   },
   {
    "pairs": [
-    "Trae Young DD+AST 8.5",
-    "Jusuf Nurkić DD+REB 8.5",
+    "Trae Young DD+AST 9.5",
+    "Jusuf Nurkić DD+REB 9.5",
     "Moussa Diabaté DD+REB 10.5"
    ],
    "ranks": [
@@ -4950,6 +5426,7 @@
    "tags": [
     "CENTER REB"
    ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
@@ -4958,7 +5435,7 @@
    "pairs": [
     "Josh Giddey DD+AST 8.5",
     "Davion Mitchell DD+AST 9.5",
-    "Jusuf Nurkić DD+REB 8.5"
+    "Jusuf Nurkić DD+REB 9.5"
    ],
    "ranks": [
     2,
@@ -4971,6 +5448,7 @@
    "tags": [
     "CENTER REB"
    ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
@@ -4979,7 +5457,7 @@
    "pairs": [
     "Josh Giddey DD+AST 8.5",
     "Tyrese Haliburton DD+AST 9.5",
-    "Jusuf Nurkić DD+REB 8.5"
+    "Jusuf Nurkić DD+REB 9.5"
    ],
    "ranks": [
     2,
@@ -4992,6 +5470,7 @@
    "tags": [
     "CENTER REB"
    ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
@@ -5000,7 +5479,7 @@
    "pairs": [
     "Davion Mitchell DD+AST 9.5",
     "Tyrese Haliburton DD+AST 9.5",
-    "Jusuf Nurkić DD+REB 8.5"
+    "Jusuf Nurkić DD+REB 9.5"
    ],
    "ranks": [
     3,
@@ -5013,6 +5492,7 @@
    "tags": [
     "CENTER REB"
    ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
@@ -5031,7 +5511,10 @@
    "combined_rate": 0.035027,
    "fair": 28.5,
    "pess_fair": 133.7,
-   "tags": [],
+   "tags": [
+    "CENTER REB"
+   ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
@@ -5050,7 +5533,10 @@
    "combined_rate": 0.034711,
    "fair": 28.8,
    "pess_fair": 160.3,
-   "tags": [],
+   "tags": [
+    "CENTER REB"
+   ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
@@ -5058,7 +5544,7 @@
   {
    "pairs": [
     "Josh Giddey DD+AST 8.5",
-    "Jusuf Nurkić DD+REB 8.5",
+    "Jusuf Nurkić DD+REB 9.5",
     "Moussa Diabaté DD+REB 10.5"
    ],
    "ranks": [
@@ -5072,6 +5558,7 @@
    "tags": [
     "CENTER REB"
    ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
@@ -5090,7 +5577,10 @@
    "combined_rate": 0.033267,
    "fair": 30.1,
    "pess_fair": 167.1,
-   "tags": [],
+   "tags": [
+    "CENTER REB"
+   ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
@@ -5098,7 +5588,7 @@
   {
    "pairs": [
     "Davion Mitchell DD+AST 9.5",
-    "Jusuf Nurkić DD+REB 8.5",
+    "Jusuf Nurkić DD+REB 9.5",
     "Moussa Diabaté DD+REB 10.5"
    ],
    "ranks": [
@@ -5112,6 +5602,7 @@
    "tags": [
     "CENTER REB"
    ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
@@ -5119,7 +5610,7 @@
   {
    "pairs": [
     "Tyrese Haliburton DD+AST 9.5",
-    "Jusuf Nurkić DD+REB 8.5",
+    "Jusuf Nurkić DD+REB 9.5",
     "Moussa Diabaté DD+REB 10.5"
    ],
    "ranks": [
@@ -5133,6 +5624,7 @@
    "tags": [
     "CENTER REB"
    ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": null,
    "kalshi_combo": null,
    "kalshi_legs": null
@@ -5141,23 +5633,25 @@
  "priced_slips": [
   {
    "pairs": [
-    "Trae Young DD+AST 8.5",
     "Josh Giddey DD+REB 9.5",
-    "Amen Thompson DD+REB 9.5"
+    "Amen Thompson DD+REB 9.5",
+    "Trae Young DD+AST 8.5"
    ],
    "ranks": [
-    1,
-    11,
-    13
+    12,
+    14,
+    null
    ],
    "combined_rate": 0.022811,
    "fair": 43.8,
    "pess_fair": 229.9,
    "tags": [],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": 300.0,
    "kalshi_combo": 77.5,
    "kalshi_legs": "Trae DD 33%; Trae 10+ AST 36%; Giddey DD 40%; Amen DD 18%; Giddey/Amen 10+ REB unpriced",
-   "on_suggested_list": false
+   "on_suggested_list": false,
+   "note": "priced at a line other than the board's pair line: Trae Young AST 8.5"
   },
   {
    "pairs": [
@@ -5168,7 +5662,7 @@
    "ranks": [
     6,
     7,
-    21
+    null
    ],
    "combined_rate": 0.018493,
    "fair": 54.1,
@@ -5176,21 +5670,23 @@
    "tags": [
     "CENTER REB"
    ],
+   "calibration": "FAILED CALIBRATION 2026-12-10 - rates in this range have hit about 5 points lower",
    "pp_payout": 39.0,
    "kalshi_combo": "legs only",
    "kalshi_legs": "Diabate DD 26%; Allen DD 34%; Ware DD 43%",
-   "on_suggested_list": false
+   "on_suggested_list": false,
+   "note": "priced at a line other than the board's pair line: Kel'el Ware REB 11.5"
   },
   {
    "pairs": [
     "Rudy Gobert DD+REB 10.5",
-    "Andrew Nembhard DD+AST 9.5",
-    "Jalen Smith DD+REB 9.5"
+    "Jalen Smith DD+REB 9.5",
+    "Andrew Nembhard DD+AST 9.5"
    ],
    "ranks": [
-    10,
+    11,
     17,
-    null
+    19
    ],
    "combined_rate": 0.01253,
    "fair": 79.8,
@@ -5198,11 +5694,11 @@
    "tags": [
     "CENTER REB"
    ],
+   "calibration": "calibrated",
    "pp_payout": 545.0,
    "kalshi_combo": "~144 easier-variant, adjusted ~161-180",
    "kalshi_legs": "Gobert DD 37%; Nembhard/Smith DD books never traded. CEO Kalshi build 2026-12-10: combo ~144x with Nembhard 8+ AST (Kalshi has no 10+) and Gobert 10+ REB (no 11+). Adjusted to PP lines from the game log: Nembhard joint@8+ = joint@10+ in both samples (17/17 career) so no step; Gobert 11+/10+ ratio 0.895 career / 0.80 season; Smith identical. Adjusted fair ~161x career / ~180x season; 545x clears the bar (278x) ~2x.",
-   "on_suggested_list": false,
-   "note": "priced at a line other than the board's pair line: Jalen Smith REB 9.5"
+   "on_suggested_list": false
   }
  ]
 }
