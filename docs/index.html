@@ -465,7 +465,7 @@ function cbCalc(){
       row(`Boosted / fair${hasM?` <span class="meta">${b}% boost = ${boostedM.toFixed(2)}x</span>`:""}`, hasM ? boosted.toFixed(3) : "–") +
       (hasM ? "" : `<p class="foot">Type the UD multiple to see the ratios.</p>`)}${
     same && !dup ? `<p class="revNote">Two or more of these legs are in the same game.</p>` : ""}`;
-  if(hasM) CB.line = `${P.date} | ${legs.map(l=>`${l.p.name} ${cbRungLabel(l.n)} P ${l.P.toFixed(4)}`).join("; ")} | UD ${mult}x | boost ${b}% | boosted/fair ${boosted.toFixed(3)} (base/fair ${base.toFixed(3)}, fair ${cbMultFmt(fairM)}) | stake ${stake===""?"–":stake} | ladder build ${P.updated}`;
+  if(hasM) CB.line = `${P.date} | ${legs.map(l=>`${l.p.name} ${cbRungLabel(l.n)} P ${l.P.toFixed(4)}`).join("; ")} | UD ${mult}x | boost ${b}% | boosted/fair ${boosted.toFixed(3)} (base/fair ${base.toFixed(3)}, fair ${cbMultFmt(fairM)}) | stake ${stake} | ladder build ${P.updated}`;
   $("cbLine").textContent = "";
 }
 function renderCombo(){
