@@ -196,6 +196,22 @@ h2{font:700 26px var(--display);margin:28px 0 8px}
     </div>
     <div id="threes" hidden>
     <div class="strip" id="ls3"></div>
+    <div class="fbGame" id="combo">
+      <h2>UD threes combo checker</h2>
+      <p class="foot"><b>Ladder P on 3PM tail rungs checked 2026-12-09 (hit/P 1.03). Points, rebounds and assists rungs are NOT supported — the ladder overstates them.</b></p>
+      <p class="foot" id="cbBuild"></p>
+      <div class="controls" id="cbLegs"></div>
+      <div class="controls">
+        <label class="inline">UD multiple <input type="number" id="cbMult" min="1" step="0.01" style="width:96px" inputmode="decimal"></label>
+        <label class="inline">Boost % <input type="number" id="cbBoost" min="0" step="1" style="width:72px" inputmode="decimal"></label>
+        <label class="inline">Stake <input type="number" id="cbStake" min="0" step="1" style="width:80px" inputmode="decimal"></label>
+        <button class="chip" id="cbLog" aria-pressed="true">Log this ticket</button>
+      </div>
+      <div id="cbOut"></div>
+      <p class="foot">Assumes the legs are independent. Players in the same game are not.</p>
+      <p class="foot"><b>placement threshold: 1.2</b></p>
+      <p class="foot" id="cbLine"></p>
+    </div>
     <div class="controls">
       <input type="search" id="q3" placeholder="Search player" aria-label="Search player">
       <span id="posChips3"></span>
@@ -410,8 +426,57 @@ function ladderStrip(el, stat, rungs){
     <span class="ladder">${rungs.map(n=>{ const v = rung(p,n); return v==null ? "" : `<span class="${n===Math.ceil(ud)?"tgt":""}${isRev(ud,n)?" rev":""}" style="background:${heatColor(v)};color:${v>.55?"#fff":"inherit"}" title="${n}+ ${label}${isRev(ud,n)?" · "+LPL.label:""}"><small>${n}+</small>${pct(v)}</span>`; }).join("")}</span>${revTag(ud, rungs)}</div>`).join("")}</div>`;
 }
 
+// UD threes combo checker (2026-12-09). A tool, like the Pick6 builder: client-side arithmetic on published inputs, nothing is
+// written anywhere. Each leg's P is the ladder's published (shipped) P for a 3PM rung, read from the same projections.json field
+// the 3PT grid reads (player.ladder.tpm[rung].p); only rungs the ladder publishes are offered, and only 3PM. product = the legs'
+// P multiplied; fair multiple = 1 / product; ratios = the typed UD multiple (and that multiple x (1 + boost%)) over the fair multiple.
+const CB = {legs:[{id:"",rung:""},{id:"",rung:""},{id:"",rung:""}], sig:null, line:""};
+const cbPlayers = () => (P?.players||[]).filter(p=>!p.inactive && p.ladder && p.ladder.tpm && cbRungs(p).length).sort((a,b)=>a.name.localeCompare(b.name));
+const cbRungs = p => Object.keys(p.ladder.tpm).map(Number).filter(n=>p.ladder.tpm[n] && p.ladder.tpm[n].p!=null).sort((a,b)=>a-b);
+const cbRungLabel = n => `${n}+ (Higher ${n-0.5})`;      // Underdog wording: "Higher 3.5" IS the 4+ rung
+const cbMultFmt = x => (x>=100 ? x.toFixed(0) : x.toFixed(2)) + "x";
+function cbLegsDraw(){
+  const players = cbPlayers(), byId = Object.fromEntries(players.map(p=>[String(p.id), p]));
+  CB.legs.forEach(l=>{ if(l.id && !byId[l.id]){ l.id=""; l.rung=""; } const p = byId[l.id]; if(p && !cbRungs(p).includes(+l.rung)) l.rung = ""; });
+  $("cbLegs").innerHTML = CB.legs.map((l,i)=>{ const p = byId[l.id];
+    return `<label class="inline" style="flex-wrap:wrap;width:100%">Leg ${i+1} <select data-i="${i}" data-k="id" aria-label="Leg ${i+1} player" style="max-width:min(210px,52vw)"><option value="">no pick</option>${players.map(x=>`<option value="${x.id}"${String(x.id)===l.id?" selected":""}>${x.name} (${x.team})</option>`).join("")}</select>
+      <select data-i="${i}" data-k="rung" aria-label="Leg ${i+1} 3PM rung"${p?"":" disabled"}><option value="">3PM rung</option>${p?cbRungs(p).map(n=>`<option value="${n}"${n===+l.rung&&l.rung!==""?" selected":""}>${cbRungLabel(n)}</option>`).join(""):""}</select></label>`; }).join("");
+  $("cbLegs").querySelectorAll("select").forEach(el=>el.onchange=()=>{ const l = CB.legs[+el.dataset.i]; l[el.dataset.k] = el.value; if(el.dataset.k==="id") l.rung = ""; cbLegsDraw(); cbCalc(); });
+}
+function cbCalc(){
+  const byId = Object.fromEntries(cbPlayers().map(p=>[String(p.id), p]));
+  const legs = CB.legs.filter(l=>l.id && l.rung!=="" && byId[l.id]).map(l=>{ const p = byId[l.id], n = +l.rung; return {p, n, P: +p.ladder.tpm[n].p}; });
+  const built = P && P.updated ? new Date(P.updated).toLocaleString("en-US",{timeZone:"America/Los_Angeles",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}) + " PT" : null;
+  $("cbBuild").innerHTML = built ? `Ladder P from the build of <b>${built}</b> (${ago(P.updated)}), slate ${P.date}. A player ruled out after that build makes the number wrong.` : "No ladder build published yet.";
+  CB.line = "";
+  if(!cbPlayers().length){ $("cbOut").innerHTML = `<p class="stripEmpty">No 3PM ladder rungs published for tonight's slate yet.</p>`; $("cbLine").textContent = ""; return; }
+  if(!legs.length){ $("cbOut").innerHTML = `<p class="stripEmpty">Pick up to 3 legs: a player and a 3PM rung from tonight's ladder.</p>`; $("cbLine").textContent = ""; return; }
+  const dup = new Set(legs.map(l=>l.p.id)).size !== legs.length;
+  const gk = l => [l.p.team, l.p.opp].sort().join("-"), same = legs.some((a,i)=>legs.some((b,j)=>j>i && gk(a)===gk(b)));
+  const mult = parseFloat($("cbMult").value), boost = parseFloat($("cbBoost").value), stake = $("cbStake").value.trim();
+  const product = legs.reduce((a,l)=>a*l.P, 1), fairM = 1/product, hasM = !dup && mult > 0, b = isNaN(boost) ? 0 : boost;
+  const base = hasM ? mult/fairM : null, boostedM = hasM ? mult*(1+b/100) : null, boosted = hasM ? boostedM/fairM : null;
+  const row = (a,v)=>`<p class="fbTop" style="display:flex;justify-content:space-between;gap:12px;max-width:420px;margin:2px 0"><span>${a}</span><b class="big">${v}</b></p>`;
+  $("cbOut").innerHTML = `<table class="fbTable" style="max-width:420px;white-space:normal"><thead><tr><th>Leg</th><th>Ladder P</th></tr></thead><tbody>${
+    legs.map(l=>{ const rv = isRev(S.lines[`${norm(l.p.name)}:tpm`], l.n); return `<tr><td style="white-space:normal;position:static"><span class="name">${l.p.name}</span> ${cbRungLabel(l.n)}<div class="meta">${l.p.pos} ${l.p.team} ${l.p.home?"vs":"@"} ${l.p.opp}</div>${rv?`<span class="revTag" style="white-space:normal">${LPL.label}</span>`:""}</td><td class="big">${l.P.toFixed(4)}</td></tr>`; }).join("")}</tbody></table>${
+    dup ? `<p class="revNote">The same player is picked twice: no product.</p>` :
+      row("Product of the legs' P", product.toPrecision(4)) + row("Fair multiple (1 / product)", cbMultFmt(fairM)) +
+      row(`UD multiple / fair${hasM?` <span class="meta">${mult}x</span>`:""}`, hasM ? base.toFixed(3) : "–") +
+      row(`Boosted / fair${hasM?` <span class="meta">${b}% boost = ${boostedM.toFixed(2)}x</span>`:""}`, hasM ? boosted.toFixed(3) : "–") +
+      (hasM ? "" : `<p class="foot">Type the UD multiple to see the ratios.</p>`)}${
+    same && !dup ? `<p class="revNote">Two or more of these legs are in the same game.</p>` : ""}`;
+  if(hasM) CB.line = `${P.date} | ${legs.map(l=>`${l.p.name} ${cbRungLabel(l.n)} P ${l.P.toFixed(4)}`).join("; ")} | UD ${mult}x | boost ${b}% | boosted/fair ${boosted.toFixed(3)} (base/fair ${base.toFixed(3)}, fair ${cbMultFmt(fairM)}) | stake ${stake===""?"–":stake} | ladder build ${P.updated}`;
+  $("cbLine").textContent = "";
+}
+function renderCombo(){
+  const sig = P ? `${P.updated}|${cbPlayers().length}` : "none";
+  if(sig !== CB.sig){ CB.sig = sig; cbLegsDraw(); }      // rebuild the pickers only when the ladder build changes: a refresh never closes an open dropdown
+  cbCalc();
+}
+
 function renderThrees(){
   ladderStrip($("ls3"), "tpm", [1,2,3,4,5,6,7]);
+  renderCombo();
   const q = norm($("q3").value);
   let rows = active().filter(p => (S.pos3==="all"||p.pos===S.pos3) && (!q||norm(p.name).includes(q)));
   rows = rows.map(p => { const L = lineFor(p,"tpm"); const ud = S.lines[`${norm(p.name)}:tpm`];
@@ -718,6 +783,10 @@ document.querySelector("nav").onclick = e => {
 $("q3").oninput = render; $("qp").oninput = render;
 window.addEventListener("hashchange", () => { route(); render(); });
 $("stat").onchange = e => { S.stat = e.target.value; render(); };
+["cbMult","cbBoost","cbStake"].forEach(id => $(id).oninput = cbCalc);
+$("cbLog").onclick = () => { if(!CB.line){ $("cbLine").textContent = "Nothing to log yet: pick the legs and type the UD multiple."; return; }
+  $("cbLine").textContent = CB.line;
+  if(navigator.clipboard) navigator.clipboard.writeText(CB.line).then(() => { $("cbLog").textContent = "Copied"; setTimeout(() => $("cbLog").textContent = "Log this ticket", 1500); }, () => {}); };
 $("be").value = S.be;
 $("be").onchange = e => { S.be = parseFloat(e.target.value)||55; try{localStorage.setItem("arc_be", S.be);}catch(_){} render(); };
 
