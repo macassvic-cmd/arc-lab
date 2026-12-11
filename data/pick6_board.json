@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-11T18:26:13Z",
+ "captured_at": "2026-12-11T18:56:34Z",
  "source": "pick6.draftkings.com, logged out, visible Chrome with its own profile",
  "category": "Quick Hits",
  "markets": {
@@ -169,7 +169,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 8.7
+       "multiplier": 8.6
       }
      ],
      "paused": false,
@@ -485,7 +485,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 10.7
+       "multiplier": 10.5
       }
      ],
      "paused": false,
@@ -506,7 +506,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.4
+       "multiplier": 3.2
       }
      ],
      "paused": false,
@@ -569,7 +569,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.7
+       "multiplier": 4.5
       }
      ],
      "paused": false,
@@ -611,7 +611,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.0
+       "multiplier": 3.8
       }
      ],
      "paused": false,
@@ -634,7 +634,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 3.2
+       "multiplier": 3.1
       }
      ],
      "paused": false,
@@ -657,7 +657,7 @@
      "sides": [
       {
        "side": "Yes",
-       "multiplier": 4.6
+       "multiplier": 4.9
       }
      ],
      "paused": false,
@@ -1214,7 +1214,7 @@
      ],
      "market": "Points 1st 3 Mins",
      "dk_market": "Points 1st 3 Mins",
-     "line": 1.5,
+     "line": 0.5,
      "sides": [
       {
        "side": "More",
@@ -1457,12 +1457,12 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.5
+       "multiplier": 1.6
       }
      ],
      "paused": false,
      "locked": false,
-     "alt_lines": 1
+     "alt_lines": 0
     },
     {
      "player": "Victor Wembanyama",
@@ -1595,7 +1595,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.1
+       "multiplier": 1.0
       }
      ],
      "paused": false,
@@ -1725,7 +1725,7 @@
      "sides": [
       {
        "side": "More",
-       "multiplier": 1.9
+       "multiplier": 2.0
       }
      ],
      "paused": false,
@@ -1826,7 +1826,7 @@
    ],
    "cards_with_less": 0,
    "multiplier_min": 1.8,
-   "multiplier_max": 8.7,
+   "multiplier_max": 8.6,
    "games": 1,
    "lines": []
   },
@@ -1854,7 +1854,7 @@
    ],
    "cards_with_less": 0,
    "multiplier_min": 3.0,
-   "multiplier_max": 10.7,
+   "multiplier_max": 10.5,
    "games": 1,
    "lines": []
   },
@@ -1900,7 +1900,6 @@
    "games": 1,
    "lines": [
     0.5,
-    1.5,
     2.5
    ]
   },
@@ -1914,7 +1913,7 @@
    ],
    "cards_with_less": 0,
    "multiplier_min": 0.7,
-   "multiplier_max": 1.5,
+   "multiplier_max": 1.6,
    "games": 1,
    "lines": [
     0.5
