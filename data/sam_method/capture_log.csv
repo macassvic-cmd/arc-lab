@@ -30,3 +30,4 @@ slate_date,captured_at,off_schedule,status,kalshi_markets,kalshi_by_series,games
 2026-12-08,2026-12-08T21:00:31Z,0,captured,458,"{""KXNBA3PT"": 126, ""KXNBAPTS"": 108, ""KXNBAREB"": 121, ""KXNBAAST"": 103}",2,0,16,2,2026-12-08T07:20:48.969844Z,33,ok; trigger=push
 2026-12-09,2026-12-09T21:00:40Z,0,skipped_no_kalshi_markets,0,"{""KXNBA3PT"": 0, ""KXNBAPTS"": 0, ""KXNBAREB"": 0, ""KXNBAAST"": 0}",,,,,,,"zero Kalshi markets for the slate: a skipped slate, not an error"
 2026-12-10,2026-12-10T21:00:32Z,0,captured,2584,"{""KXNBA3PT"": 719, ""KXNBAPTS"": 634, ""KXNBAREB"": 691, ""KXNBAAST"": 540}",13,0,104,13,2026-12-10T10:01:18.368728Z,205,ok; trigger=push
+2026-12-11,2026-12-11T21:00:28Z,0,captured,208,"{""KXNBA3PT"": 62, ""KXNBAPTS"": 52, ""KXNBAREB"": 56, ""KXNBAAST"": 38}",1,0,8,1,2026-12-11T11:16:52.122038Z,17,ok; trigger=push
