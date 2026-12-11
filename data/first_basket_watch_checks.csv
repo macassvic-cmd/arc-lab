@@ -291,3 +291,13 @@ date,event_id,matchup,tip,target_min,target_at,actual_at,late_s,missed,result,ro
 2026-12-10,401937108,CHI@ORL,2026-12-11T00:00:00Z,15,2026-12-10T23:45:00Z,2026-12-10T23:46:05Z,65,0,confirmed_already_logged,2026-12-10T23:43:03Z,the last confirmed row has the same ten
 2026-12-10,401937109,IND@WSH,2026-12-11T00:00:00Z,15,2026-12-10T23:45:00Z,2026-12-10T23:46:05Z,65,0,confirmed_row_appended,2026-12-10T23:46:12Z,confirmed ten = the previous snapshot's ten; top pick Ivica Zubac
 2026-12-10,401938680,DET@PHI,2026-12-11T00:00:00Z,15,2026-12-10T23:45:00Z,2026-12-10T23:46:05Z,65,0,confirmed_already_logged,2026-12-10T23:39:13Z,the last confirmed row has the same ten
+2026-12-10,401937107,NY@CHA,2026-12-11T00:00:00Z,8,2026-12-10T23:52:00Z,2026-12-10T23:52:04Z,4,0,confirmed_already_logged,2026-12-10T23:46:05Z,the last confirmed row has the same ten
+2026-12-10,401937108,CHI@ORL,2026-12-11T00:00:00Z,8,2026-12-10T23:52:00Z,2026-12-10T23:52:04Z,4,0,confirmed_already_logged,2026-12-10T23:43:03Z,the last confirmed row has the same ten
+2026-12-10,401937109,IND@WSH,2026-12-11T00:00:00Z,8,2026-12-10T23:52:00Z,2026-12-10T23:52:04Z,4,0,confirmed_already_logged,2026-12-10T23:46:12Z,the last confirmed row has the same ten
+2026-12-10,401938680,DET@PHI,2026-12-11T00:00:00Z,8,2026-12-10T23:52:00Z,2026-12-10T23:52:04Z,4,0,confirmed_already_logged,2026-12-10T23:39:13Z,the last confirmed row has the same ten
+2026-12-10,401937107,NY@CHA,2026-12-11T00:00:00Z,3,2026-12-10T23:57:00Z,2026-12-10T23:58:04Z,64,0,confirmed_already_logged,2026-12-10T23:46:05Z,the last confirmed row has the same ten
+2026-12-10,401937108,CHI@ORL,2026-12-11T00:00:00Z,3,2026-12-10T23:57:00Z,2026-12-10T23:58:04Z,64,0,confirmed_already_logged,2026-12-10T23:43:03Z,the last confirmed row has the same ten
+2026-12-10,401937109,IND@WSH,2026-12-11T00:00:00Z,3,2026-12-10T23:57:00Z,2026-12-10T23:58:04Z,64,0,confirmed_already_logged,2026-12-10T23:46:12Z,the last confirmed row has the same ten
+2026-12-10,401938680,DET@PHI,2026-12-11T00:00:00Z,3,2026-12-10T23:57:00Z,2026-12-10T23:58:04Z,64,0,confirmed_already_logged,2026-12-10T23:39:13Z,the last confirmed row has the same ten
+2026-12-10,401937110,NO@BKN,2026-12-11T00:30:00Z,22,2026-12-11T00:08:00Z,2026-12-11T00:08:05Z,5,0,confirmed_row_appended,2026-12-11T00:08:05Z,confirmed ten = the previous snapshot's ten; top pick Julius Randle
+2026-12-10,401937111,CLE@MIA,2026-12-11T00:30:00Z,22,2026-12-11T00:08:00Z,2026-12-11T00:08:05Z,5,0,confirmed_row_appended,2026-12-11T00:08:13Z,"CLE: out Jaylon Tyson, in Evan Mobley; top pick Jarrett Allen"
